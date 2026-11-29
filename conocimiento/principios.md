@@ -14,6 +14,8 @@ El método completo está en `CLAUDE.md`.
   Ejemplo: Riftbound Radiance pasó de 238 $ en preventa (28-sep-2026) a unos 124 $ (26-oct). En Cardmarket, su trend es de 114,73 € (31-oct), con un PVP europeo de 127,99 €.
 - Lo que sigue imprimiéndose tiende a bajar entre 4 y 10 semanas después de salir.
 - Referencia de precio en Cardmarket: `trend`. `low` sirve para saber hasta dónde se puede negociar, pero no es un precio de mercado.
+  Si el `low` está por encima del `trend`, el trend va con retraso y la entrada real es el `low`.
+- **Regla de entrada (calibración 2026-W48)**: no recomendar sellado reciente, preventas ni productos de sorteo mientras su trend caiga más de un 3 % a 7 días. Si llegan al objetivo todavía cayendo, entrada escalonada: un tercio al llegar y el resto cuando lleve 2 semanas con Δ7d entre -3 % y +3 %. Motivo: en W47-W48, 20 de 23 señales "esperar" acertaron la dirección a 7 días.
 
 ## 3. Singles (80 % orientativo)
 - Gradeadas: preferibles en Pokémon (PSA 10 o CGC 10). La nota define el precio, así que hay que comparar ventas por nota.

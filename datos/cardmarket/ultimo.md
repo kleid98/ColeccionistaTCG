@@ -48,6 +48,7 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | 1050 | 1536.16 | 920 | +0% | +2% | -51% | 🔴 |
 | Aura Seeker JP Booster Box (pokemon) | 63.9 | 80.86 | 45 | -5% | -8% |  | 🔴 |
 | Flowing Fists Booster Bundle (pokemon) | - | 41.99 | 28 | +0% |  |  | 🔴 |
+| Gift of the Rift Bundle (riftbound) | 119.89 | 142.31 | 82 | -3% | -21% | -27% | 🔴 |
 
 ## Riftbound: las 40 singles de más valor
 
