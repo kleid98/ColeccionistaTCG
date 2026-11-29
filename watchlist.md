@@ -194,3 +194,17 @@ Objetivos corregidos: Temporal Forces de 250 a 184 € y 30th Celebration JP de 
 | Vendetta Case (888359) | 711 € trend / 613 € low | +4,3 % / +12,4 % | 🔴 | ≤520 € |
 | Temporal Forces Box (750403) | 242,7 € | +5,9 % | 🔴 | ≤184 € |
 | 30th Celebration JP Box (891464) | 113,2 € | -10 % | 🔴 | ≤58 € |
+
+## Actualización 2026-11-29 (Cardmarket, guía del 29-nov, EUR, trend)
+Alta en el seguimiento: Gift of the Rift Bundle (917164), objetivo ≤82 €.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| Radiance Case (897516) | 564 € (low 549 > trend 547,48; 94 €/display) | +16,5 % | 🟡 casi | ≤500 € |
+| K/DA Couture (920098) | 184 € (low 175 > trend 129,73) | +16,0 % | 🟡 casi | ≤160 € real (el 🟢 del seguimiento sigue siendo por el trend) |
+| Delta Reign ETB (903955) | 66,4 € | +15,9 % | 🟡 casi | ≤55 € |
+| Radiance Display (897515) | 95,4 € | +15,6 % | 🟡 casi | ≤82 € |
+| Delta Reign Booster Bundle (903945) | 35,1 € | +14,9 % | 🟡 casi | ≤29 € |
+| Vendetta Case (888359) | 612 € al low / 695 € a trend | +12,5 % / +5,5 % | 🟡 | ≤520 € |
+| Worlds Bundle 2026 (922931) | 144,8 € | +11,6 % | 🟡 casi | ≤100 € tras la entrega |
+| Gift of the Rift Bundle (917164) | 128,9 € (low 119,89) | +0,7 % | 🔴 | ≤82 €; sale el 04-dic, preventa con prima |
