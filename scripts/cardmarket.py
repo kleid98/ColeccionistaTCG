@@ -34,6 +34,13 @@ def cargar(juego, gid):
         for p in bajar(f"productList/products_{tipo}_{gid}.json")["products"]:
             p["tipo"] = tipo
             prods[p["idProduct"]] = p
+    # Las cartas que solo existen en foil (Overnumbered, Signature, Ultimate de Riftbound) traen trend 0 y
+    # sus precios en los campos "-foil". Se copian a los normales y se marcan con "foil": True.
+    for pid, q in precios.items():
+        if not q.get("trend") and q.get("trend-foil") and prods.get(pid, {}).get("tipo") == "singles":
+            for k in ("low", "trend", "avg1", "avg7", "avg30"):
+                q[k] = q.get(f"{k}-foil")
+            q["foil"] = True
     return pg["createdAt"], precios, prods
 
 
@@ -120,7 +127,7 @@ def main():
           "| Carta | Set | idProduct | Low | Trend | Avg7 | Avg30 | Δ7d | Δ30d |", "|---|---|---|---|---|---|---|---|---|"]
     for t, pid in top:
         q, p, k = precios[pid], prods[pid], ("riftbound", pid)
-        L.append(f"| {p['name']} | {expansiones['riftbound'].get(p['idExpansion'], p['idExpansion'])} | {pid} | "
+        L.append(f"| {p['name']}{' (foil)' if q.get('foil') else ''} | {expansiones['riftbound'].get(p['idExpansion'], p['idExpansion'])} | {pid} | "
                  f"{q.get('low') or '-'} | {t} | {q.get('avg7') or '-'} | {q.get('avg30') or '-'} | "
                  f"{pct(t, hace[7].get(k))} | {pct(t, hace[30].get(k))} |")
 

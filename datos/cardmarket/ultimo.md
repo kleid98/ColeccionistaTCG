@@ -49,51 +49,53 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Aura Seeker JP Booster Box (pokemon) | 63.9 | 80.86 | 45 | -5% | -8% |  | 🔴 |
 | Flowing Fists Booster Bundle (pokemon) | - | 41.99 | 28 | +0% |  |  | 🔴 |
 | Gift of the Rift Bundle (riftbound) | 119.89 | 142.31 | 82 | -3% | -21% | -27% | 🔴 |
+| Packed Amphitheater (Ultimate, Radiance; single foil) (riftbound) | 240 | 209.69 | 195 |  |  |  | 🟡 a ≤10% |
+| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 250 | 300.18 | 266 |  |  |  | 🔴 |
 
 ## Riftbound: las 40 singles de más valor
 
 | Carta | Set | idProduct | Low | Trend | Avg7 | Avg30 | Δ7d | Δ30d |
 |---|---|---|---|---|---|---|---|---|
+| Galio, Indefatigable (foil) | 6705 | 904075 | 2499 | 9089.36 | 8780 | 8780 |  |  |
+| Ahri, Nine-Tailed Fox (foil) | Origins | 907588 | 19900 | 6850 | 6850 | 6850 |  |  |
+| Ahri, Inquisitive (foil) | Spiritforged | 867005 | 1000 | 5611.54 | 4685.71 | 3001.45 |  |  |
+| Miss Fortune, Buccaneer (foil) | 6705 | 904077 | 1000 | 3950.91 | 3987.5 | 3987.5 |  |  |
+| Seraphine, Not Alone (foil) | 6705 | 904080 | 799 | 3038.32 | 3733.33 | 3733.33 |  |  |
+| Teemo, Scout (foil) | Project K Promos | 866422 | 1200 | 2880.86 | 2828.57 | 1118.7 |  |  |
+| Ahri, Nine-Tailed Fox (foil) | Origins | 847508 | 980 | 2572.24 | 2958 | 2548.67 |  |  |
 | Akali, Rogue Assassin | Vendetta | 898161 | 699 | 2299 | 459.86 | 459.86 | +0% | +0% |
+| Vayne, Hunter (foil) | Spiritforged | 867002 | 500 | 2167.25 | 1563.75 | 897.27 |  |  |
+| Xin Zhao, Vigilant (foil) | 6705 | 904073 | 490 | 2059.17 | 2385 | 2385 |  |  |
+| Irelia, Fervent (foil) | Spiritforged | 867004 | 500 | 1729.02 | 1608.67 | 1217.38 |  |  |
+| Ahri, Nine-Tailed Fox (foil) | Origins | 916878 | 1299 | 1500 | 1500 | 1500 |  |  |
+| Jinx, Loose Cannon (foil) | Project K Promos | 871239 | 990 | 1476.05 | 1054.75 | 664.28 |  |  |
+| Baron Nashor (foil) | Unleashed | 884237 | 850 | 1321.32 | 1368.75 | 1881.21 |  |  |
+| Teemo, Strategist (foil) | Spiritforged | 867007 | 247.5 | 1133.14 | 860.71 | 588.99 |  |  |
+| Ambessa, The Wolf (foil) | 6705 | 904071 | 600 | 1113.52 | 2555.71 | 2555.71 |  |  |
 | Kai'Sa, Daughter of the Void | Origins | 847500 | 799 | 1100 | 1100 | 1100 | +0% | +0% |
+| Yasuo, Unforgiven (foil) | Origins | 847512 | 230 | 1040.93 | 1127.25 | 801.08 |  |  |
+| Jhin, Virtuoso (foil) | 6947 | 922622 | 950 | 998 | 998 | 998 |  |  |
+| Teemo, Scout (foil) | Replacement Card | 856102 | 579 | 859.11 | 921.05 | 1181.08 |  |  |
+| Soraka, Wanderer (foil) | Spiritforged | 867013 | 499.99 | 808.33 | 709.38 | 511.37 |  |  |
+| Rengar, Pouncing (foil) | Spiritforged Nexus Night Promo | 891137 | 650 | 773.88 | 482.12 | 482.12 |  |  |
+| Yasuo, Unforgiven (foil) | Project K Promos | 871240 | 650 | 767.76 | 492.71 | 333.87 |  |  |
+| Volibear, Relentless Storm (foil) | Project K Promos | 871236 | 799 | 747.29 | 670.11 | 426.45 |  |  |
+| Rengar, Pridestalker (foil) | Unleashed | 885570 | 299.99 | 702.73 | 536.88 | 346.91 |  |  |
+| Jarvan IV, Exemplar of Demacia (foil) | 6947 | 922471 | 840 | 700 | 700 | 700 |  |  |
+| Vi, Piltover Enforcer (foil) | Unleashed | 885568 | 348.98 | 694.29 | 554.14 | 523.12 |  |  |
+| Riven, The Exile (foil) | Radiance | 917620 | 500 | 669.6 | 1084.38 | 1205.69 |  |  |
+| Seraphine, Starry-Eyed Songstress (foil) | Radiance | 917490 | 640 | 666.87 | 824.38 | 903.38 |  |  |
+| Poppy, Defender of the Meek (foil) | Unleashed Nexus Night Promo | 890066 | 820 | 656.89 | 534.69 | 420.84 |  |  |
+| Zed, Master of Shadows (foil) | Vendetta | 898163 | 540 | 628.76 | 695 | 972.02 |  |  |
 | Jhin, Virtuoso | Unleashed | 885572 | 250 | 599.9 | 599.9 | 599.9 | +0% | +0% |
+| Yone, Blademaster (foil) | Spiritforged | 867009 | 250 | 582.91 | 536.88 | 356.58 |  |  |
+| Pyke, Bloodharbor Ripper (foil) | Unleashed | 885571 | 250 | 580.56 | 493.36 | 511.99 |  |  |
+| Yasuo, Windrider (foil) | Spiritforged | 867010 | 290 | 576.19 | 502.86 | 402.15 |  |  |
 | Jinx, Loose Cannon | Origins | 847504 | 300 | 564.01 | 630.83 | 630.83 | +0% | +0% |
+| Sett, The Boss (foil) | Origins | 847522 | 299.99 | 562.52 | 499.71 | 658.39 |  |  |
 | Diana, Scorn of the Moon | Unleashed | 884230 | 690 | 550 | 550 | 550 | +0% | +0% |
 | Volibear, Relentless Storm | Origins | 847502 | 259.99 | 549.99 | 549.99 | 549.99 | +0% | +0% |
-| Miss Fortune, Bounty Hunter | Origins | 847520 | 399.95 | 495.83 | 485 | 485 | +0% | +0% |
-| Leblanc, Deceiver | Unleashed | 884232 | 345 | 480 | 465 | 465 | +0% | +0% |
-| Lee Sin, Blind Monk | Origins | 847510 | 529 | 454.62 | 436.67 | 436.67 | +0% | +0% |
-| Vex, Gloomist | Unleashed | 884226 | 300 | 420 | 420 | 420 | +0% | +0% |
-| Aphelios, Exalted | Spiritforged | 867003 | 295 | 399.99 | 317.5 | 317.5 | +0% | +0% |
-| Lillia, Bashful Bloom | Unleashed | 885569 | 259 | 385 | 385 | 385 | +0% | +0% |
-| Teemo, Swift Scout | Origins | 847516 | 397 | 375.32 | 405 | 405 | +0% | +0% |
-| Sett, Brawler | Spiritforged | 867008 | 288.99 | 350 | 350 | 350 | +0% | +0% |
-| Leona, Radiant Dawn | Origins | 847514 | 300 | 349.8 | 397.6 | 397.6 | +0% | +0% |
-| Darius, Hand of Noxus | Origins | 847506 | 170 | 325 | 318 | 318 | +0% | +0% |
-| Akali, Rogue Assassin | Vendetta | 898141 | 175 | 312 | 312 | 312 | +0% | +0% |
-| Irelia, Fervent | Spiritforged | 866972 | 128.5 | 249 | 249 | 249 | +0% | +0% |
-| Mel, Newly Awakened | Vendetta Nexus Night Promo | 898211 | 60 | 239.99 | 239.99 | 239.99 | +0% | +0% |
-| Kennen, Heart of the Tempest | Vendetta | 898149 | 116 | 224.99 | 224.99 | 224.99 | +0% | +0% |
-| Kayle, Justified | Vendetta | 898174 | 88 | 202.19 | 207.79 | 207.79 | +0% | +0% |
-| Jayce, Defender of Tomorrow | Vendetta | 898146 | 98 | 198.99 | 198.99 | 198.99 | +0% | +0% |
-| Diana, Scorn of the Moon | Unleashed | 884229 | 100 | 198.76 | 145 | 145 | +0% | +0% |
-| Mel, Soul's Reflection | Vendetta | 898147 | 50 | 193.03 | 195.66 | 195.66 | +0% | +0% |
-| Yasuo, Remorseful | Replacement Card | 900504 | 143 | 173.6 | 204.9 | 287.35 | -3% | -20% |
-| Kayn, Unleashed | Project K Promos | 925889 | 159.99 | 159.99 | 159.99 | 159.99 |  |  |
-| Lonely Poro | Unleashed | 884213 | 79 | 149.95 | 125.3 | 125.3 | +0% | +0% |
-| Jinx, Demolitionist | Vendetta | 898122 | 73.99 | 148.99 | 137 | 137 | +0% | +0% |
-| Vayne, Hunter | Spiritforged | 866970 | 70 | 148.99 | 104.5 | 104.5 | +0% | +0% |
-| Ahri, Nine-Tailed Fox | Origins | 847507 | 100 | 144 | 144 | 144 | +0% | +0% |
-| Daring Poro | Unleashed | 884217 | 40 | 130.4 | 83.21 | 73.24 | +0% | +0% |
-| Irelia, Blade Dancer | Spiritforged Nexus Night Promo | 873230 | 74.5 | 130 | 120 | 120 | +0% | +0% |
-| Plundering Poro | Unleashed | 884214 | 59 | 125 | 125 | 125 | +0% | +0% |
-| Teemo, Strategist | Spiritforged | 866977 | 39.6 | 125 | 125 | 125 | +0% | +0% |
-| Gangplank, Naval | Vendetta | 898135 | 32.93 | 119.99 | 119.99 | 119.99 | +0% | +0% |
-| Ahri, Inquisitive | Vendetta | 897888 | 28.5 | 113.58 | 106.48 | 104.84 | +0% | +0% |
-| Viktor, Leader | Replacement Card | 856006 | 6.95 | 110.03 | 41.83 | 40.06 | +0% | +0% |
-| Miss Fortune, Captain | Project K Promos | 925881 | 159.99 | 100 | 100 | 100 |  |  |
-| Vi, Piltover Enforcer | Unleashed | 884221 | 26.9 | 97.62 | 68.73 | 68.73 | +0% | +0% |
-| Ambessa, Matriarch of War | Vendetta | 898148 | 28.99 | 95 | 92 | 92 | +0% | +0% |
+| Kha'Zix, Voidreaver (foil) | Unleashed | 884234 | 240 | 532.65 | 422.14 | 305.4 |  |  |
 
 ## Pokemon: singles. Caídas (posible oportunidad)
 
@@ -133,15 +135,35 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Carta | Set | Trend | Avg30 | Trend/Avg30 | Low |
 |---|---|---|---|---|---|
-| Yasuo, Remorseful | Replacement Card | 173.6 | 287.35 | 0.60 | 143 |
+| Seraphine, Not Alone | 6705 | 148.94 | 364.38 | 0.41 | 140 |
+| Packed Amphitheater | Radiance | 209.69 | 474.32 | 0.44 | 240 |
+| Riven, The Exile | Radiance | 66.72 | 144.38 | 0.46 | 60 |
+| Evelynn, Agony's Embrace | 6938 | 27.12 | 54.7 | 0.50 | 38 |
+| Galio, Indefatigable | 6705 | 222.13 | 445.29 | 0.50 | 150 |
+| Jinx, Rebel | Replacement Card | 144.51 | 289.05 | 0.50 | 175 |
+| Ahri, Nine-Tailed Fox | Replacement Card | 82.09 | 156.98 | 0.52 | 24.99 |
+| Kennen, Heart of the Tempest | Vendetta | 426.85 | 797.71 | 0.54 | 250 |
+| Akali, Rogue Assassin | 6938 | 20.76 | 37.92 | 0.55 | 28.5 |
+| Kennen, Heart of the Tempest | Vendetta Nexus Night Promo | 41.55 | 75.15 | 0.55 | 45 |
+| Riven, The Exile | Radiance | 669.6 | 1205.69 | 0.56 | 500 |
+| Kai'Sa, Daughter of the Void | 6938 | 32.76 | 56.15 | 0.58 | 40 |
 
 ## Riftbound: singles. Subidas (hype: no perseguir)
 
 | Carta | Set | Trend | Avg30 | Trend/Avg30 | Low |
 |---|---|---|---|---|---|
+| Yasuo, Unforgiven | Project K Promos | 767.76 | 333.87 | 2.30 | 650 |
+| Jinx, Loose Cannon | Project K Promos | 1476.05 | 664.28 | 2.22 | 990 |
+| Rengar, Pridestalker | Unleashed | 702.73 | 346.91 | 2.03 | 299.99 |
 | Daring Poro | Unleashed | 130.4 | 73.24 | 1.78 | 40 |
-| Teemo, Swift Scout | Origins | 63.37 | 51.96 | 1.22 | 25 |
-| Recruit | Replacement Card | 36.75 | 30.47 | 1.21 | 30 |
+| Volibear, Relentless Storm | Project K Promos | 747.29 | 426.45 | 1.75 | 799 |
+| Kha'Zix, Voidreaver | Unleashed | 532.65 | 305.4 | 1.74 | 240 |
+| Yone, Blademaster | Spiritforged | 582.91 | 356.58 | 1.63 | 250 |
+| Viktor, Herald of the Arcane | Project K Promos | 444.25 | 277.9 | 1.60 | 450 |
+| Master Yi, Wuju Master | Unleashed | 507.8 | 320.15 | 1.59 | 290 |
+| Soraka, Wanderer | Spiritforged | 808.33 | 511.37 | 1.58 | 499.99 |
+| Poppy, Defender of the Meek | Unleashed Nexus Night Promo | 656.89 | 420.84 | 1.56 | 820 |
+| Darius, Executioner | Spiritforged | 459.04 | 299.24 | 1.53 | 144.99 |
 
 ## Sellado: mayores cambios a 7 días
 

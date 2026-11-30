@@ -43,6 +43,8 @@
     {"juego": "riftbound", "idProduct": 904026, "nombre": "Riftbound x T1 2025 Worlds Champion Signature Edition", "objetivo_eur": 920},
     {"juego": "pokemon", "idProduct": 918805, "nombre": "Aura Seeker JP Booster Box", "objetivo_eur": 45},
     {"juego": "pokemon", "idProduct": 924646, "nombre": "Flowing Fists Booster Bundle", "objetivo_eur": 28},
-    {"juego": "riftbound", "idProduct": 917164, "nombre": "Gift of the Rift Bundle", "objetivo_eur": 82}
+    {"juego": "riftbound", "idProduct": 917164, "nombre": "Gift of the Rift Bundle", "objetivo_eur": 82},
+    {"juego": "riftbound", "idProduct": 917383, "nombre": "Packed Amphitheater (Ultimate, Radiance; single foil)", "objetivo_eur": 195},
+    {"juego": "riftbound", "idProduct": 866974, "nombre": "Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil)", "objetivo_eur": 266}
   ]
 }
