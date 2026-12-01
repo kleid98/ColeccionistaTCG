@@ -225,3 +225,20 @@ Precios de sellado iguales a los de ayer. Altas en el seguimiento (singles foil,
 | Packed Amphitheater Ultimate (917383) | 245 € (low 240 > trend 209,69) | +8,5 % | 🔴 | ≤195 € |
 | Irelia, Fervent Overnumbered (866972) | 254 € | -13 % | 🔴 | Cardmarket un 39 % más caro que EE. UU. |
 | Riven, The Exile (Radiance, 917444/917620) | — | — | 🔴 evitar | Baneada el 23-nov y variantes sin identificar |
+
+## Actualización 2026-12-01 (Cardmarket, guía del 01-dic, createdAt 02:41)
+Alta en el seguimiento: Baron Nashor Ultimate #238 (884237, objetivo 880 €). Regla de entrada de §2: todo el sellado reciente sigue cayendo más de un 3 % a 7 días, salvo el Radiance Case (-4 %, casi plano en EE. UU.).
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 179 € (low 170 > trend 122,81) | +17,6 % | 🟡 casi (baja) | ≤160 € real; trend -20 % 7d |
+| Radiance Case (897516) | 562,5 € (trend 547,48) | +16,7 % | 🟡 casi | ≤500 € |
+| Radiance Display (897515) | 94,5 € (trend 89,45; low 83,79 → +19,9 %) | +16,3 % | 🟡 casi | ≤82 € de trend; -5 % 7d |
+| Delta Reign Booster Bundle (903945) | 34,9 € | +15,4 % | 🟡 casi | ≤29 € |
+| Ahri, Inquisitive (866974) | 294,9 € (trend foil 289,88) | +15,2 % | 🟡 casi (baja) | ≤266 €, en inglés; EE. UU. sin gradear a 550-600 $ |
+| Delta Reign ETB (903955) | 67,7 € | +14,8 % | 🟡 casi | ≤55 € |
+| Vendetta Case (888359) | 612 € al low | +12,5 % | 🟡 | ≤520 € (EE. UU. -7,8 % 7d) |
+| Worlds Bundle 2026 (922931) | 142,7 € (low 120 → +18 %) | +12,4 % | 🟡 | ≤100 € tras la entrega |
+| Packed Amphitheater Ultimate (917383) | 265 € (low 260 > trend 203) | +4,3 % | 🔴 | ≤195 € |
+| Baron Nashor Ultimate (884237) | 1.326 € | -1,8 % | 🔴 | ≤880 € |
+| Gift of the Rift (917164) | 143,7 € | -4,7 % | 🔴 | ≤82 € |
