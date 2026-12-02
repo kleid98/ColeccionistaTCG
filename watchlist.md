@@ -242,3 +242,22 @@ Alta en el seguimiento: Baron Nashor Ultimate #238 (884237, objetivo 880 €). R
 | Packed Amphitheater Ultimate (917383) | 265 € (low 260 > trend 203) | +4,3 % | 🔴 | ≤195 € |
 | Baron Nashor Ultimate (884237) | 1.326 € | -1,8 % | 🔴 | ≤880 € |
 | Gift of the Rift (917164) | 143,7 € | -4,7 % | 🔴 | ≤82 € |
+
+## Actualización 2026-12-02 (Cardmarket, guía del 02-dic)
+Cambio en el seguimiento: objetivo de la display de Legacy (917595) corregido de 128 € a 90 € (el antiguo era ≈PVP, no el listón). Regla de entrada de §2: todo el sellado reciente de Riftbound sigue cayendo más de un 3 % a 7 días.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 179 € (low 170 > trend 119,63) | +17,6 % | 🟡 casi (baja) | ≤160 € real; trend -20 % 7d; EE. UU. 253 $ |
+| Radiance Display (897515) | 94,0 € (trend 89,04; low 83,79 → +19,9 %) | +16,5 % | 🟡 casi | ≤82 € de trend; -4 % 7d |
+| Radiance Case (897516) | 564 € (low 549 > trend 538) | +16,5 % | 🟡 casi | ≤500 € |
+| Ahri, Inquisitive (866974) | 294,9 € | +15,2 % | 🟡 casi (baja) | ≤266 €, en inglés |
+| Delta Reign Booster Bundle (903945) | 35,1 € | +15,0 % | 🟡 casi | ≤29 € |
+| Delta Reign ETB (903955) | 68,4 € | +14,2 % | 🟡 casi | ≤55 € |
+| Vendetta Case (888359) | 612 € al low | +12,5 % | 🟡 | ≤520 € |
+| Worlds Bundle 2026 (922931) | 143,2 € | +12,2 % | 🟡 | ≤100 € tras la entrega |
+| Riven, The Exile Signature (917620) | 674,6 € | +4,9 % | 🔴 | Baneada; EE. UU. 1.159 $ |
+| Packed Amphitheater Ultimate (917383) | 265 € (low 260) | +4,3 % | 🔴 | ≤195 €; trend +11 % 1d |
+| Legacy Display (917595) | 136 € | +0,2 % | 🔴 | ≤90 € (corregido) |
+| Baron Nashor Ultimate (884237) | 1.326 € | -1,8 % | 🔴 | ≤880 € |
+| Gift of the Rift (917164) | 135,8 € | -1,9 % | 🔴 | ≤82 €; sale el 04-dic |
