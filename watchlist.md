@@ -261,3 +261,6 @@ Cambio en el seguimiento: objetivo de la display de Legacy (917595) corregido de
 | Legacy Display (917595) | 136 € | +0,2 % | 🔴 | ≤90 € (corregido) |
 | Baron Nashor Ultimate (884237) | 1.326 € | -1,8 % | 🔴 | ≤880 € |
 | Gift of the Rift (917164) | 135,8 € | -1,9 % | 🔴 | ≤82 €; sale el 04-dic |
+
+## Actualización 2026-12-03 (sin guía nueva de Cardmarket; precios del 02-dic)
+Sin cambios de estado ni de objetivos. Novedades de EE. UU. (USA): K/DA Couture estable (251 $, -0,8 % 7d) y Radiance display plana por segunda semana (96,58 $). Alta en el análisis: Surging Sparks Booster Box (784949), +6,5 %/año a 250 € (🔴, objetivo ≤190 €; ya en el seguimiento). La lista de "casi" (K/DA, Radiance display y case, Ahri, Delta Reign bundle y ETB, Vendetta case y Worlds Bundle 2026) sigue igual que el 02-dic.

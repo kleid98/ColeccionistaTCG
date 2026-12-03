@@ -13,7 +13,7 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Unleashed Booster Box (riftbound) | 89.99 | 134.31 | 93 | -1% | -5% | -4% | 🔴 |
 | Spiritforged Booster Box (riftbound) | 88 | 128.79 | 94 | -0% | -1% | -10% | 🔴 |
 | Origins Booster Box (riftbound) | 64.97 | 153 | 114 | -2% | -10% | -14% | 🔴 |
-| Legacy Booster Box (riftbound) | 105 | 131.02 | 128 | +1% | -5% |  | 🟡 a ≤10% |
+| Legacy Booster Box (riftbound) | 105 | 131.02 | 90 | +1% | -5% |  | 🔴 |
 | Perfect Order Booster Box (pokemon) | 122.99 | 175.04 | 150 | -0% | +0% | +0% | 🔴 |
 | Chaos Rising Booster Box (pokemon) | 120 | 171.65 | 165 | +1% | -1% | -7% | 🟡 a ≤10% |
 | Pitch Black Booster Box (pokemon) | 129 | 164.76 | 160 | -0% | -2% | -5% | 🟡 a ≤10% |
