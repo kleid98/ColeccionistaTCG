@@ -264,3 +264,6 @@ Cambio en el seguimiento: objetivo de la display de Legacy (917595) corregido de
 
 ## Actualización 2026-12-03 (sin guía nueva de Cardmarket; precios del 02-dic)
 Sin cambios de estado ni de objetivos. Novedades de EE. UU. (USA): K/DA Couture estable (251 $, -0,8 % 7d) y Radiance display plana por segunda semana (96,58 $). Alta en el análisis: Surging Sparks Booster Box (784949), +6,5 %/año a 250 € (🔴, objetivo ≤190 €; ya en el seguimiento). La lista de "casi" (K/DA, Radiance display y case, Ahri, Delta Reign bundle y ETB, Vendetta case y Worlds Bundle 2026) sigue igual que el 02-dic.
+
+## Actualización 2026-12-04 (sin guía nueva de Cardmarket: 2.º día con precios del 02-dic)
+Sin cambios de estado ni de objetivos. Recálculo de dos entradas con el trend + envío (sin cambiar los escenarios): Delta Reign Booster Bundle 35,1 € → **+16,9 %/año** (antes +15,0 %) y Worlds Bundle 2026 139,2 € (trend 134,23 + 5) → **+13,8 %** (antes +12,2 %). En EE. UU. (04-dic): Radiance display 95,35 $ (-1,4 % 7d), Origins display 155,10 $ (-10,6 % 7d), K/DA 250,80 $ (-0,5 % 7d). 30th Celebration JP: reimpresión en enero (ver aprendizajes); EV anual -8,6 %, 🔴. Gift of the Rift: PVP europeo 159,90 € (Play-in), Cardmarket 131,79 €; EV anual -2,3 %, 🔴, objetivo ≤82 €.
