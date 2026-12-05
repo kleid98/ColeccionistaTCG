@@ -267,3 +267,22 @@ Sin cambios de estado ni de objetivos. Novedades de EE. UU. (USA): K/DA Couture 
 
 ## Actualización 2026-12-04 (sin guía nueva de Cardmarket: 2.º día con precios del 02-dic)
 Sin cambios de estado ni de objetivos. Recálculo de dos entradas con el trend + envío (sin cambiar los escenarios): Delta Reign Booster Bundle 35,1 € → **+16,9 %/año** (antes +15,0 %) y Worlds Bundle 2026 139,2 € (trend 134,23 + 5) → **+13,8 %** (antes +12,2 %). En EE. UU. (04-dic): Radiance display 95,35 $ (-1,4 % 7d), Origins display 155,10 $ (-10,6 % 7d), K/DA 250,80 $ (-0,5 % 7d). 30th Celebration JP: reimpresión en enero (ver aprendizajes); EV anual -8,6 %, 🔴. Gift of the Rift: PVP europeo 159,90 € (Play-in), Cardmarket 131,79 €; EV anual -2,3 %, 🔴, objetivo ≤82 €.
+
+## Actualización 2026-12-05 (Cardmarket, guía nueva del 05-dic)
+La guía vuelve a regenerarse (`createdAt` 2026-12-05T00:53). Escenarios sin cambios; solo cambia C. Regla de entrada de §2: el sellado reciente de Riftbound sigue cayendo más de un 3 % a 7 días (Radiance display -4 %, Vendetta case -8 %, K/DA -7 %, Gift of the Rift -16 %). Alta en el seguimiento: Kennen, Heart of the Tempest (898169, ¿Signature #197?, objetivo 330 €).
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| Radiance Display (897515) | 92,5 € (trend 87,45; al low 82,84 → +20,5 %) | +17,5 % | 🟡 casi | ≤82 € de trend con Δ7d ≥ -3 %; hoy -4 % |
+| K/DA Couture (920098) | 182 € (low 177 > trend 124,69) | +16,6 % | 🟡 casi (baja) | ≤160 € real; -7 % 7d; EE. UU. 245,76 $ |
+| Radiance Case (897516) | 564 € (low 549 > trend 537,35) | +16,5 % | 🟡 casi | ≤500 € |
+| Delta Reign Booster Bundle (903945) | 35,9 € | +15,6 % | 🟡 casi | ≤29 € de trend; +2 % 7d |
+| Vendetta Case (888359) | 605 € (low 589,99 + 15) | +13,1 % | 🟡 | ≤520 €; -8 % 7d |
+| Delta Reign ETB (903955) | 70,1 € | +12,8 % | 🟡 | ≤55 €; +6 % 7d |
+| Worlds Bundle 2026 (922931) | 143,3 € | +12,2 % | 🟡 | ≤100 € |
+| Ahri, Inquisitive (866974) | 323 € (trend foil 318,13; +10 % 1d) | +10,0 % | 🟡 (baja) | ≤266 €; EE. UU. 581 $ sin gradear |
+| Surging Sparks (784949) | 250,6 € | +6,4 % | 🔴 | ≤190 € |
+| Kennen Signature (898169, alta) | 432 € | +6,2 % | 🔴 (baja) | ≤330 €; EE. UU. 1.023 $ |
+| Unleashed Display (872923) | 138,2 € | +4,8 % | 🔴 | ≤93 € |
+| Gift of the Rift (917164) | 126,8 € | +1,5 % | 🔴 | ≤82 € |
+| Legacy Display (917595) | 136,1 € | +0,2 % | 🔴 | ≤90 € |
