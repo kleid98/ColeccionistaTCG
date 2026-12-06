@@ -286,3 +286,22 @@ La guía vuelve a regenerarse (`createdAt` 2026-12-05T00:53). Escenarios sin cam
 | Unleashed Display (872923) | 138,2 € | +4,8 % | 🔴 | ≤93 € |
 | Gift of the Rift (917164) | 126,8 € | +1,5 % | 🔴 | ≤82 € |
 | Legacy Display (917595) | 136,1 € | +0,2 % | 🔴 | ≤90 € |
+
+## Actualización 2026-12-06 (Cardmarket, guía del 05-dic a las 21:14 CET)
+Cardmarket regeneró la guía dos veces el 05-dic (00:53 y 21:14). La foto `historico/2026-12-05.csv.gz` queda con la segunda. Escenarios sin cambios; solo cambia C. Regla de §2: Radiance (-3 % 7d) ya está en el límite, Vendetta case (-5 %), Origins (-5 %), Legacy (-5 %) y Gift of the Rift (-15 %) siguen bloqueados. Sin altas en el seguimiento.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 180 € (low 175 > trend 130,84) | +17,3 % | 🟡 casi (baja) | ≤160 € real; trend +1 % 7d; EE. UU. 245,48 $ |
+| Radiance Display (897515) | 93 € (trend 87,98; al low 82,79 → +20,6 %) | +17,2 % | 🟡 casi | ≤82 € de trend con Δ7d ≥ -3 %; hoy -2,7 % (primera vez dentro del rango plano) |
+| Radiance Case (897516) | 564 € (low 549 > trend 532,77) | +16,5 % | 🟡 casi | ≤500 € |
+| Delta Reign Booster Bundle (903945) | 36,3 € | +15,0 % | 🟡 casi | ≤29 € de trend; +4 % 7d |
+| Vendetta Case (888359) | 605 € (low 589,99 + 15) | +13,1 % | 🟡 | ≤520 €; -5 % 7d |
+| Ahri, Inquisitive (866974) | 306 € (trend foil 300,58) | +13,1 % | 🟡 (baja) | ≤266 € |
+| DR ETB (903955) | 70,7 € | +12,4 % | 🟡 | ≤55 €; +7 % 7d |
+| Worlds Bundle 2026 (922931) | 144,6 € | +11,7 % | 🟡 | ≤100 € |
+| Kennen Signature (898169) | 392 € (trend foil 387,34) | +11,4 % | 🟡 (baja) | ≤330 €; EE. UU. 1.023 $ |
+| Surging Sparks (784949) | 247,7 € | +7,1 % | 🔴 | ≤190 € |
+| Unleashed Display (872923) | 137,3 € | +5,1 % | 🔴 | ≤93 € |
+| Gift of the Rift (917164) | 124,5 € | +2,4 % | 🔴 | ≤82 € |
+| Legacy Display (917595) | 136,4 € | +0,1 % | 🔴 | ≤90 € |
