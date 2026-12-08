@@ -305,3 +305,23 @@ Cardmarket regeneró la guía dos veces el 05-dic (00:53 y 21:14). La foto `hist
 | Unleashed Display (872923) | 137,3 € | +5,1 % | 🔴 | ≤93 € |
 | Gift of the Rift (917164) | 124,5 € | +2,4 % | 🔴 | ≤82 € |
 | Legacy Display (917595) | 136,4 € | +0,1 % | 🔴 | ≤90 € |
+
+## Actualización 2026-12-08 (Cardmarket, guía del 08-dic a las 01:24 CET)
+No hubo guía nueva el 06 ni el 07-dic: las Δ7d comparan con la foto del 01-dic. Escenarios sin cambios salvo Kennen Signature (rebajados: EE. UU. pasa de 1.023 $ a 787 $). Regla de §2: **Radiance display suma su segunda semana plana** (-0,3 % 7d, tras -2,7 %), pero el trend (89,14 €) sigue por encima del objetivo de 82 €, así que la entrada escalonada no se activa. Bloqueados por caída >3 %: Radiance case (-4 %), Vendetta case (-5 %), Origins (-8 %; case -19 %) y Gift of the Rift (-13 %). Objetivo de Kennen en el seguimiento: 330 → 285 €.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 181 € (low 176 > trend 149,08) | +16,9 % | 🟡 casi (baja) | ≤160 € real; trend +21 % 7d pero el low no baja; EE. UU. 244,38 $ |
+| Radiance Case (897516) | 564 € (low 549 > trend 524,74) | +16,5 % | 🟡 casi | ≤500 € |
+| Radiance Display (897515) | 94,1 € (trend 89,14; al low 84 → +19,8 %) | +16,4 % | 🟡 casi | ≤82 € de trend; ya 2 semanas planas |
+| Delta Reign Booster Bundle (903945) | 36,4 € | +14,9 % | 🟡 casi | ≤29 €; +5 % 7d |
+| Vendetta Case (888359) | 605 € (low 589,99 + 15) | +13,1 % | 🟡 | ≤520 €; -5 % 7d |
+| Delta Reign ETB (903955) | 70,9 € | +12,2 % | 🟡 | ≤55 €; +5 % 7d |
+| Ahri, Inquisitive (866974) | 311,9 € (trend foil 306,85) | +12,0 % | 🟡 (baja) | ≤266 € |
+| Worlds Bundle 2026 (922931) | 145 € | +11,5 % | 🟡 | ≤100 € |
+| Kennen Signature (898169) | 353 € (trend foil 348,15; -18 % 7d) | +9,1 % (escenarios rebajados) | 🔴 (baja) | ≤285 €; EE. UU. 787 $ (-23 % en 3 días) |
+| Origins Display (845721) | 148,6 € | ~+7 % | 🔴 | -8 % 7d |
+| Surging Sparks (784949) | 248,1 € | +6,9 % | 🔴 | ≤190 € |
+| Unleashed Display (872923) | 134,4 € | +6,3 % | 🔴 | ≤93 € |
+| Gift of the Rift (917164) | 121 € | +3,9 % | 🔴 | ≤82 €; -13 % 7d |
+| Legacy Display (917595) | 136,3 € | +0,1 % | 🔴 | ≤90 € |
