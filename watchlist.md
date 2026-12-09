@@ -325,3 +325,23 @@ No hubo guía nueva el 06 ni el 07-dic: las Δ7d comparan con la foto del 01-dic
 | Unleashed Display (872923) | 134,4 € | +6,3 % | 🔴 | ≤93 € |
 | Gift of the Rift (917164) | 121 € | +3,9 % | 🔴 | ≤82 €; -13 % 7d |
 | Legacy Display (917595) | 136,3 € | +0,1 % | 🔴 | ≤90 € |
+
+## Actualización 2026-12-09 (Cardmarket, guía del 09-dic a las 01:36 CET)
+Escenarios sin cambios salvo Ahri #227 (rebajados: EE. UU. cae a 529 $, -15 % en 8 días). Regla de §2: **Radiance display suma su tercera semana plana** (+0,8 % 7d) y el case, la primera (+0,3 %); ninguna llega al objetivo. Bloqueados por caída >3 %: Origins (-6 %; case -23 %) y Gift of the Rift (-12 %). Objetivo de Ahri en el seguimiento: 266 → 240 €.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 181 € (low 176 > trend 159,46) | +16,9 % | 🟡 casi (baja) | ≤160 € real; trend +33 % 7d, pero el low no baja; EE. UU. 243,31 $ |
+| Radiance Case (897516) | 564 € (low 549 > trend 539,39) | +16,5 % | 🟡 casi | ≤500 € |
+| Radiance Display (897515) | 94,8 € (trend 89,78; al low 84 → +19,8 %) | +16,1 % | 🟡 casi | ≤82 € de trend; 3 semanas planas |
+| Delta Reign Booster Bundle (903945) | 36,0 € | +15,5 % | 🟡 casi | ≤29 €; +3 % 7d |
+| Vendetta Case (888359) | 605 € (low 589,99 + 15) | +13,1 % | 🟡 | ≤520 € |
+| Delta Reign ETB (903955) | 71,1 € | +12,1 % | 🟡 | ≤55 €; +4 % 7d |
+| Worlds Bundle 2026 (922931) | 146 € | +11,1 % | 🟡 | ≤100 € |
+| Kennen Signature (898169) | 353 € | +9,1 % | 🔴 (baja) | ≤285 € |
+| Surging Sparks (784949) | 245 € | +7,6 % | 🔴 | ≤190 € |
+| Ahri, Inquisitive (866974) | 311,9 € | +5,3 % (escenarios rebajados) | 🔴 (baja) | ≤240 €; EE. UU. 529 $ (-15 % en 8 días) |
+| Unleashed Display (872923) | 137,8 € | +5,0 % | 🔴 | ≤93 € |
+| Gift of the Rift (917164) | 119,4 € | +4,6 % | 🔴 | ≤82 €; -12 % 7d |
+| Legacy Display (917595) | 136,3 € | +0,1 % | 🔴 | ≤90 €; en EE. UU. la case ya va al MSRP |
+| Packed Amphitheater (917383) | 294 € (trend foil 289,06; +28 % 7d) | -1,0 % | 🔴 | ≤195 €; no perseguir |
