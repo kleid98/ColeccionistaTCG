@@ -345,3 +345,8 @@ Escenarios sin cambios salvo Ahri #227 (rebajados: EE. UU. cae a 529 $, -15 % en
 | Gift of the Rift (917164) | 119,4 € | +4,6 % | 🔴 | ≤82 €; -12 % 7d |
 | Legacy Display (917595) | 136,3 € | +0,1 % | 🔴 | ≤90 €; en EE. UU. la case ya va al MSRP |
 | Packed Amphitheater (917383) | 294 € (trend foil 289,06; +28 % 7d) | -1,0 % | 🔴 | ≤195 €; no perseguir |
+
+## Actualización 2026-12-10 (sin guía nueva de Cardmarket; precios del 09-dic)
+- La guía sigue con `createdAt` 2026-12-09T01:36 CET: precios y señales en EUR, sin cambios. Objetivos sin cambios.
+- **EE. UU. (tcgindex, 10-dic, USA)**: Radiance display 92,95 $ (-1,4 % 7d; case 555,88 $, plana), Vendetta display 111,88 $ (case 656,59 $), Legacy display 146,33 $ (case 714,57 $, +1,3 % 7d), Origins display 136,81 $ (-5,4 % 7d) y case 884,95 $ (-2,5 %), K/DA 246,80 $ (+0,1 %), Gift of the Rift 114,55 $ (-2 %).
+- **Nueva referencia de gradeadas**: Irelia, Fervent Signature #225 (Spiritforged; en Cardmarket, ¿id 867004? trend foil 1.334,60 €, -23 % 7d). PriceCharting (USA): sin gradear 1.800 $ (última venta 1.505,63 $ el 05-nov), PSA 10 3.534,60 $ (ventas de oct. a 3.992-4.081 $), PSA 9 1.746 $. Candidata a vigilar para gradear si el raw baja de ~1.100 € (falta la tasa de PSA 10).

@@ -50,7 +50,7 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Flowing Fists Booster Bundle (pokemon) | 39.9 | 48.99 | 28 | +0% | +0% |  | 🔴 |
 | Gift of the Rift Bundle (riftbound) | 115 | 115.42 | 82 | -1% | -12% | -47% | 🔴 |
 | Packed Amphitheater (Ultimate, Radiance; single foil) (riftbound) | 260 | 289.06 | 195 | +7% | +28% |  | 🔴 |
-| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 245 | 306.85 | 266 | +0% | +6% |  | 🔴 |
+| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 245 | 306.85 | 240 | +0% | +6% |  | 🔴 |
 | Baron Nashor (Ultimate #238, Unleashed; single foil) (riftbound) | 745 | 1321.32 | 880 | +0% | +0% |  | 🔴 |
 | Kennen, Heart of the Tempest (¿Signature #197?, Vendetta; single foil) (riftbound) | 249.9 | 348.15 | 285 | +0% | -18% |  | 🔴 |
 
