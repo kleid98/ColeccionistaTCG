@@ -350,3 +350,19 @@ Escenarios sin cambios salvo Ahri #227 (rebajados: EE. UU. cae a 529 $, -15 % en
 - La guía sigue con `createdAt` 2026-12-09T01:36 CET: precios y señales en EUR, sin cambios. Objetivos sin cambios.
 - **EE. UU. (tcgindex, 10-dic, USA)**: Radiance display 92,95 $ (-1,4 % 7d; case 555,88 $, plana), Vendetta display 111,88 $ (case 656,59 $), Legacy display 146,33 $ (case 714,57 $, +1,3 % 7d), Origins display 136,81 $ (-5,4 % 7d) y case 884,95 $ (-2,5 %), K/DA 246,80 $ (+0,1 %), Gift of the Rift 114,55 $ (-2 %).
 - **Nueva referencia de gradeadas**: Irelia, Fervent Signature #225 (Spiritforged; en Cardmarket, ¿id 867004? trend foil 1.334,60 €, -23 % 7d). PriceCharting (USA): sin gradear 1.800 $ (última venta 1.505,63 $ el 05-nov), PSA 10 3.534,60 $ (ventas de oct. a 3.992-4.081 $), PSA 9 1.746 $. Candidata a vigilar para gradear si el raw baja de ~1.100 € (falta la tasa de PSA 10).
+
+## Actualización 2026-12-11 (Cardmarket, guía nueva del 11-dic)
+Escenarios sin cambios; solo cambia C. En los cases, si el low queda por debajo del trend, la entrada pasa a ser el trend + 15 € (Radiance) salvo en Vendetta, donde se mantiene el criterio anterior (low + 15) para comparar, y se indica el valor al trend. Regla de §2: **Radiance display y case suben a 7 días (+3 % y +2 %)**: el suelo de corto plazo se confirma, pero ninguno llega al objetivo. Bloqueados por caída >3 %: Origins (display -6 %, **case -16 %: ya bajo el objetivo de 850 €, pero cayendo**), Gift of the Rift (-7 %), T1 Champion Player Bundle (-12 %), T1 Signature Edition (-10 %), Ahri #227 (-8 %) y Kennen #197 (-10 %).
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 177 € (trend 172,08 + 5; low 170) | +18,2 % | 🟡 casi (baja) | ≤160 €; +32 % 7d en Cardmarket, EE. UU. plano (247,51 $): no perseguir |
+| Radiance Case (897516) | 557 € (trend 542,45 + 15; low 500,99) | +17,2 % | 🟡 casi | ≤500 € (a 516 € real daría ~+21 %) |
+| Delta Reign Booster Bundle (903945) | 35,0 € (trend 31,95 + 3) | +17,2 % | 🟡 casi | ≤29 € |
+| Radiance Display (897515) | 94,6 € (trend 90,59 + 4) | +16,2 % | 🟡 casi | ≤82 € |
+| Vendetta Case (888359) | 600 € (low 585 + 15; al trend 643,49 → +8,4 %) | +13,6 % | 🟡 | ≤520 € |
+| Worlds Bundle 2026 (922931) | 141,5 € | +12,9 % | 🟡 | ≤100 € |
+| Delta Reign ETB (903955) | 71,1 € | +12,0 % | 🟡 | ≤55 € |
+| Ahri, Inquisitive (866974) | 282 € (trend foil 277,2 + 5) | +10,7 % | 🟡 casi (baja); §2 la bloquea (-8 % 7d) | ≤240 € |
+| Origins Case (848377) | 819 € (trend 804,34 + 15) | +9,1 % (nuevos escenarios: 25 % → 1.600, 45 % → 1.000, 30 % → 700 €) | 🔴 | -16 % 7d; esperar 2 semanas planas |
+| Kennen Signature (898169) | 353 € | +9,1 % | 🔴 (baja) | ≤285 € |
