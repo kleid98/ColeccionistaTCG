@@ -366,3 +366,19 @@ Escenarios sin cambios; solo cambia C. En los cases, si el low queda por debajo 
 | Ahri, Inquisitive (866974) | 282 € (trend foil 277,2 + 5) | +10,7 % | 🟡 casi (baja); §2 la bloquea (-8 % 7d) | ≤240 € |
 | Origins Case (848377) | 819 € (trend 804,34 + 15) | +9,1 % (nuevos escenarios: 25 % → 1.600, 45 % → 1.000, 30 % → 700 €) | 🔴 | -16 % 7d; esperar 2 semanas planas |
 | Kennen Signature (898169) | 353 € | +9,1 % | 🔴 (baja) | ≤285 € |
+
+## Actualización 2026-12-12 (Cardmarket, guía nueva del 12-dic)
+Escenarios sin cambios; solo cambia C. Regla de §2: Radiance display (+4 % 7d) y case (+3 %) siguen subiendo desde el suelo y se alejan del objetivo. Bloqueados por caída >3 %: Origins (display -7 %, case -15 %), Legacy (-5 %), Unleashed case (-4 %), Worlds Bundle 2026 (-5 %), Gift of the Rift (-7 %), T1 Champion Player Bundle (-21 %), T1 Signature Edition (-10 %) y Kennen #197 (-10 %). Ahri #227 se modera (-4 % 7d) y ya no está en el rango de bloqueo, pero sigue lejos del objetivo.
+
+| Producto | Entrada (C) | EV anual | Estado | Objetivo para +20 %/año |
+|---|---|---|---|---|
+| K/DA Couture (920098) | 178,1 € (trend 173,09 + 5; low 160) | +17,9 % | 🟡 casi (baja) | ≤160 €; el low ya toca el objetivo, pero el trend sube un 32 % 7d |
+| Radiance Case (897516) | 566 € (trend 551,04 + 15; low 500,99) | +16,3 % | 🟡 casi | ≤500 € (al low + 15 = 516 € daría +21,8 %, solo con un vendedor fiable) |
+| Delta Reign Booster Bundle (903945) | 35,5 € (trend 32,48 + 3) | +16,3 % | 🟡 casi | ≤29 € |
+| Radiance Display (897515) | 95,6 € (trend 91,58 + 4) | +15,6 % | 🟡 casi | ≤82 € |
+| Worlds Bundle 2026 (922931) | 137,9 € | +14,3 % | 🟡 | ≤100 €; -5 % 7d |
+| Vendetta Case (888359) | 600 € (low 585 + 15; al trend, +8,4 %) | +13,6 % | 🟡 | ≤520 € |
+| Delta Reign ETB (903955) | 71,1 € | +12,1 % | 🟡 | ≤55 € |
+| Kennen Signature (898169) | 353 € | +9,1 % | 🔴 (baja) | ≤285 € |
+| Ahri, Inquisitive (866974) | 293 € (trend foil 287,81 + 5) | +8,7 % | 🔴 (baja) | ≤240 € |
+| Origins Case (848377) | 826 € (trend 810,6 + 15) | +8,7 % | 🔴 | -15 % 7d; esperar 2 semanas planas |

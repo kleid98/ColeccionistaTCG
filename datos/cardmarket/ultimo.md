@@ -1,4 +1,4 @@
-# Cardmarket: guía de precios del 2026-12-11
+# Cardmarket: guía de precios del 2026-12-12
 
 Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el precio de referencia; `low` puede ser engañoso (otros idiomas, mal estado o vendedores con poca reputación).
 
@@ -6,52 +6,52 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Producto | Low | Trend | Objetivo | Δ1d | Δ7d | Δ30d | Señal |
 |---|---|---|---|---|---|---|---|
-| Radiance Booster Box (riftbound) | 84 | 90.59 | 82 | +1% | +3% | -14% | 🔴 |
-| Radiance Case (6x Booster Box) (riftbound) | 500.99 | 542.45 | 500 | +1% | +2% | -19% | 🟡 a ≤10% |
-| Vendetta Booster Box (riftbound) | 88 | 112.3 | 85 | +0% | +0% | -0% | 🔴 |
+| Radiance Booster Box (riftbound) | 84 | 91.58 | 82 | +1% | +4% | -13% | 🔴 |
+| Radiance Case (6x Booster Box) (riftbound) | 500.99 | 551.04 | 500 | +2% | +3% | -18% | 🔴 |
+| Vendetta Booster Box (riftbound) | 88 | 111.3 | 85 | -1% | -1% | -1% | 🔴 |
 | Vendetta Case (6x Booster Box) (riftbound) | 585 | 643.49 | 520 | +0% | +0% | -19% | 🔴 |
-| Unleashed Booster Box (riftbound) | 92 | 129.54 | 93 | -2% | -2% | -1% | 🔴 |
-| Spiritforged Booster Box (riftbound) | 94 | 132.06 | 94 | +0% | +2% | -3% | 🔴 |
-| Origins Booster Box (riftbound) | 64.97 | 143.41 | 114 | -1% | -6% | -22% | 🔴 |
-| Legacy Booster Box (riftbound) | 109.9 | 128.3 | 90 | -2% | -2% | -13% | 🔴 |
-| Perfect Order Booster Box (pokemon) | 125 | 171.13 | 150 | +0% | -0% | -3% | 🔴 |
-| Chaos Rising Booster Box (pokemon) | 130 | 167.08 | 165 | +0% | -1% | -7% | 🟡 a ≤10% |
-| Pitch Black Booster Box (pokemon) | 138.99 | 166.32 | 160 | +1% | +1% | -4% | 🟡 a ≤10% |
-| 30th Celebration Booster Bundle (pokemon) | 40 | 61.13 | 35 | +1% | +1% | -2% | 🔴 |
-| 30th Celebration Elite Trainer Box (pokemon) | 77.99 | 107.49 | 70 | +1% | +1% | -10% | 🔴 |
-| 30th Celebration JP Booster Box (pokemon) | 71.9 | 106.4 | 58 | +0% | -1% | -27% | 🔴 |
-| Temporal Forces Booster Box (pokemon) | 150 | 235.46 | 184 | +0% | +0% | +1% | 🔴 |
-| Journey Together Booster Box (pokemon) | 100 | 180.05 | 165 | -1% | -2% | -2% | 🟡 a ≤10% |
-| Destined Rivals Booster Box (pokemon) | 179.99 | 275.27 | 220 | +2% | -1% | -6% | 🔴 |
-| Chaos Rising Elite Trainer Box (pokemon) | 42.99 | 61.57 | 55 | +1% | +4% | -1% | 🔴 |
-| Perfect Order Elite Trainer Box (pokemon) | 39.9 | 55.9 | 55 | -3% | -3% | -11% | 🟡 a ≤10% |
-| Pitch Black Elite Trainer Box (pokemon) | 49 | 64.31 | 55 | +1% | +4% | -6% | 🔴 |
-| Ascended Heroes Elite Trainer Box (pokemon) | 68.99 | 112.14 | 75 | +1% | +0% | -10% | 🔴 |
-| Prismatic Evolutions Elite Trainer Box (pokemon) | 89 | 143.68 | 90 | +5% | +5% | -4% | 🔴 |
-| Delta Reign Booster Box (pokemon) | 85 | 162.69 | 150 | +1% | -0% | -17% | 🟡 a ≤10% |
-| Delta Reign Elite Trainer Box (pokemon) | 50 | 66.11 | 55 | +0% | +1% | -18% | 🔴 |
-| Delta Reign Booster Bundle (pokemon) | 28 | 31.95 | 29 | -0% | -1% | -22% | 🔴 |
-| Surging Sparks Booster Box (pokemon) | 144.95 | 241.01 | 190 | +0% | -1% | -2% | 🔴 |
-| Worlds Bundle 2026 (riftbound) | 117 | 136.51 | 100 | -3% | -2% |  | 🔴 |
-| K/DA Couture Collection Box (riftbound) | 170 | 172.08 | 160 | +8% | +32% | -62% | 🟡 a ≤10% |
-| Worlds Bundle 2025 (riftbound) | 300 | 473.41 | 450 | -4% | -4% | -22% | 🟡 a ≤10% |
-| Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | 129.95 | 214.98 | 120 | -12% | -12% |  | 🔴 |
-| Nihil Zero JP Booster Box (pokemon) | 36.95 | 55.89 | 45 | +1% | +6% | +3% | 🔴 |
-| Inferno X JP Booster Box (pokemon) | 43.99 | 60.71 | 50 | +0% | +0% | -12% | 🔴 |
-| Radiance Vault (riftbound) | 23.5 | 28.03 | 25 | -1% | -1% | -10% | 🔴 |
-| Unleashed Vault (riftbound) | 74 | 76.8 | 45 | +0% | +6% | +12% | 🔴 |
-| MEGA Dream ex JP Booster Box (pokemon) | 59.9 | 74.9 | 60 | +1% | +2% | -7% | 🔴 |
-| Legacy Vault (riftbound) | 30 | 36.26 | 30 | +0% | +0% | -9% | 🔴 |
-| Spiritforged Case (6x Booster Box) (riftbound) | 590 | 742.4 | 575 | +0% | +1% | -2% | 🔴 |
-| Unleashed Case (6x Booster Box) (riftbound) | 595.9 | 701.65 | 575 | +2% | -1% | -10% | 🔴 |
-| Origins Case (6x Booster Box) (riftbound) | 600 | 804.34 | 850 | -5% | -16% | -27% | 🟢 en objetivo |
-| Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | 850 | 1354.19 | 920 | -10% | -10% | -50% | 🔴 |
-| Aura Seeker JP Booster Box (pokemon) | 54.99 | 52.7 | 45 | -4% | -12% | -56% | 🔴 |
+| Unleashed Booster Box (riftbound) | 92 | 129.72 | 93 | +0% | -2% | -1% | 🔴 |
+| Spiritforged Booster Box (riftbound) | 94 | 132.11 | 94 | +0% | +2% | -3% | 🔴 |
+| Origins Booster Box (riftbound) | 64.97 | 141.72 | 114 | -1% | -7% | -23% | 🔴 |
+| Legacy Booster Box (riftbound) | 109.9 | 124.68 | 90 | -3% | -5% | -15% | 🔴 |
+| Perfect Order Booster Box (pokemon) | 125 | 170.28 | 150 | -0% | -1% | -3% | 🔴 |
+| Chaos Rising Booster Box (pokemon) | 130 | 168.07 | 165 | +1% | -0% | -6% | 🟡 a ≤10% |
+| Pitch Black Booster Box (pokemon) | 138.99 | 166.43 | 160 | +0% | +2% | -4% | 🟡 a ≤10% |
+| 30th Celebration Booster Bundle (pokemon) | 44 | 61.92 | 35 | +1% | +2% | -1% | 🔴 |
+| 30th Celebration Elite Trainer Box (pokemon) | 78 | 106.76 | 70 | -1% | +1% | -11% | 🔴 |
+| 30th Celebration JP Booster Box (pokemon) | 70.3 | 106.82 | 58 | +0% | -1% | -27% | 🔴 |
+| Temporal Forces Booster Box (pokemon) | 150 | 235.83 | 184 | +0% | +0% | +1% | 🔴 |
+| Journey Together Booster Box (pokemon) | 134 | 179.18 | 165 | -0% | -2% | -3% | 🟡 a ≤10% |
+| Destined Rivals Booster Box (pokemon) | 179.99 | 271.46 | 220 | -1% | -2% | -7% | 🔴 |
+| Chaos Rising Elite Trainer Box (pokemon) | 42.99 | 61.77 | 55 | +0% | +5% | -0% | 🔴 |
+| Perfect Order Elite Trainer Box (pokemon) | 39.9 | 58.47 | 55 | +5% | +1% | -7% | 🟡 a ≤10% |
+| Pitch Black Elite Trainer Box (pokemon) | 49 | 64.67 | 55 | +1% | +4% | -6% | 🔴 |
+| Ascended Heroes Elite Trainer Box (pokemon) | 68.99 | 111.31 | 75 | -1% | -0% | -11% | 🔴 |
+| Prismatic Evolutions Elite Trainer Box (pokemon) | 89 | 144.81 | 90 | +1% | +6% | -3% | 🔴 |
+| Delta Reign Booster Box (pokemon) | 85 | 163.92 | 150 | +1% | +1% | -16% | 🟡 a ≤10% |
+| Delta Reign Elite Trainer Box (pokemon) | 49.5 | 66.06 | 55 | -0% | +1% | -18% | 🔴 |
+| Delta Reign Booster Bundle (pokemon) | 28 | 32.48 | 29 | +2% | +1% | -21% | 🔴 |
+| Surging Sparks Booster Box (pokemon) | 144.95 | 241.25 | 190 | +0% | -1% | -2% | 🔴 |
+| Worlds Bundle 2026 (riftbound) | 117 | 132.92 | 100 | -3% | -5% |  | 🔴 |
+| K/DA Couture Collection Box (riftbound) | 160 | 173.09 | 160 | +1% | +32% | -62% | 🟡 a ≤10% |
+| Worlds Bundle 2025 (riftbound) | 300 | 469.35 | 450 | -1% | -4% | -22% | 🟡 a ≤10% |
+| Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | 90 | 191.32 | 120 | -11% | -21% |  | 🔴 |
+| Nihil Zero JP Booster Box (pokemon) | 36.95 | 55.85 | 45 | -0% | +6% | +3% | 🔴 |
+| Inferno X JP Booster Box (pokemon) | 43.5 | 63.12 | 50 | +4% | +4% | -9% | 🔴 |
+| Radiance Vault (riftbound) | 23.5 | 28.01 | 25 | -0% | -1% | -10% | 🔴 |
+| Unleashed Vault (riftbound) | 72.5 | 78.08 | 45 | +2% | +7% | +14% | 🔴 |
+| MEGA Dream ex JP Booster Box (pokemon) | 67 | 75.7 | 60 | +1% | +3% | -6% | 🔴 |
+| Legacy Vault (riftbound) | 30 | 35.76 | 30 | -1% | -1% | -10% | 🔴 |
+| Spiritforged Case (6x Booster Box) (riftbound) | 590 | 720.74 | 575 | -3% | -2% | -5% | 🔴 |
+| Unleashed Case (6x Booster Box) (riftbound) | 594.99 | 684.44 | 575 | -2% | -4% | -12% | 🔴 |
+| Origins Case (6x Booster Box) (riftbound) | 600 | 810.6 | 850 | +1% | -15% | -26% | 🟢 en objetivo |
+| Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | 200 | 1354.19 | 920 | +0% | -10% | -50% | 🔴 |
+| Aura Seeker JP Booster Box (pokemon) | 55 | 51.74 | 45 | -2% | -13% | -57% | 🔴 |
 | Flowing Fists Booster Bundle (pokemon) | 39.9 | 48.99 | 28 | +0% | +0% |  | 🔴 |
-| Gift of the Rift Bundle (riftbound) | 112.95 | 112.65 | 82 | -2% | -7% | -48% | 🔴 |
+| Gift of the Rift Bundle (riftbound) | 102 | 111.64 | 82 | -1% | -7% | -49% | 🔴 |
 | Packed Amphitheater (Ultimate, Radiance; single foil) (riftbound) | 255 | 289.06 | 195 | +0% | +16% |  | 🔴 |
-| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 245 | 277.2 | 240 | -10% | -8% |  | 🔴 |
-| Baron Nashor (Ultimate #238, Unleashed; single foil) (riftbound) | 745 | 1321.32 | 880 | +0% | +0% |  | 🔴 |
+| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 245 | 287.81 | 240 | +4% | -4% |  | 🔴 |
+| Baron Nashor (Ultimate #238, Unleashed; single foil) (riftbound) | 744.99 | 1321.32 | 880 | +0% | +0% |  | 🔴 |
 | Kennen, Heart of the Tempest (¿Signature #197?, Vendetta; single foil) (riftbound) | 375 | 348.15 | 285 | +0% | -10% |  | 🔴 |
 
 ## Riftbound: las 40 singles de más valor
@@ -66,12 +66,12 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Teemo, Scout (foil) | Project K Promos | 866422 | 2000 | 2957.76 | 2635.71 | 1115.21 | +3% |  |
 | Ahri, Nine-Tailed Fox (foil) | Origins | 847508 | 980 | 2572.24 | 2958 | 2548.67 | +0% |  |
 | Akali, Rogue Assassin | Vendetta | 898161 | 750 | 2299 | 459.86 | 459.86 | +0% | +0% |
-| Vayne, Hunter (foil) | Spiritforged | 867002 | 450 | 2167.25 | 1563.75 | 897.27 | +0% |  |
+| Vayne, Hunter (foil) | Spiritforged | 867002 | 449.95 | 2167.25 | 1563.75 | 897.27 | +0% |  |
 | Xin Zhao, Vigilant (foil) | 6705 | 904073 | 470 | 2059.17 | 2385 | 2385 | +0% |  |
-| Ahri, Nine-Tailed Fox (foil) | Origins | 916878 | 1200 | 1500 | 1500 | 1500 | +0% |  |
+| Ahri, Nine-Tailed Fox (foil) | Origins | 916878 | 890 | 1500 | 1500 | 1500 | +0% |  |
 | Jinx, Loose Cannon (foil) | Project K Promos | 871239 | 990 | 1476.05 | 1054.75 | 664.28 | +0% |  |
 | Irelia, Fervent (foil) | Spiritforged | 867004 | 740 | 1334.6 | 1384.75 | 1212.54 | +0% |  |
-| Baron Nashor (foil) | Unleashed | 884237 | 745 | 1321.32 | 1368.75 | 1881.21 | +0% |  |
+| Baron Nashor (foil) | Unleashed | 884237 | 744.99 | 1321.32 | 1368.75 | 1881.21 | +0% |  |
 | Master Yi, Tempered (foil) | Unleashed Nexus Night Promo | 924950 | 1098 | 1200 | 1149.5 | 1149.5 | +0% |  |
 | Teemo, Strategist (foil) | Spiritforged | 867007 | 250 | 1133.14 | 860.71 | 588.99 | +0% |  |
 | Ambessa, The Wolf (foil) | 6705 | 904071 | 898.99 | 1113.52 | 2555.71 | 2555.71 | +0% |  |
@@ -87,32 +87,32 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Teemo, Scout (foil) | Replacement Card | 856102 | 460 | 701.72 | 710.83 | 1109.1 | -6% |  |
 | Jarvan IV, Exemplar of Demacia (foil) | 6947 | 922471 | 800 | 700 | 700 | 700 | +0% |  |
 | Vi, Piltover Enforcer (foil) | Unleashed | 885568 | 348.98 | 694.29 | 554.14 | 523.12 | +0% |  |
-| Seraphine, Starry-Eyed Songstress (foil) | Radiance | 917490 | 600 | 666.87 | 824.38 | 903.38 | +0% |  |
+| Seraphine, Starry-Eyed Songstress (foil) | Radiance | 917490 | 570 | 666.87 | 824.38 | 903.38 | +0% |  |
 | Poppy, Defender of the Meek (foil) | Unleashed Nexus Night Promo | 890066 | 799.99 | 656.89 | 534.69 | 420.84 | +0% |  |
 | Yasuo, Unforgiven (foil) | Project K Promos | 871240 | 500 | 650.56 | 499 | 331.82 | -15% |  |
 | Yone, Blademaster (foil) | Spiritforged | 867009 | 275 | 615.92 | 486.88 | 359.52 | +6% |  |
 | Jhin, Virtuoso | Unleashed | 885572 | 249 | 599.9 | 599.9 | 599.9 | +0% | +0% |
-| Riven, The Exile (foil) | Radiance | 917620 | 399.99 | 599.34 | 903.13 | 1141.6 | -10% |  |
 | Yasuo, Windrider (foil) | Spiritforged | 867010 | 275 | 576.19 | 502.86 | 402.15 | +0% |  |
 | Zed, Master of Shadows (foil) | Vendetta | 898163 | 540 | 567.54 | 637.38 | 959.37 | +0% |  |
 | Jinx, Loose Cannon | Origins | 847504 | 300 | 564.01 | 630.83 | 630.83 | +0% | +0% |
 | Sett, The Boss (foil) | Origins | 847522 | 299.99 | 562.52 | 499.71 | 658.39 | +0% |  |
 | Diana, Scorn of the Moon | Unleashed | 884230 | 550 | 550 | 550 | 550 | +0% | +0% |
+| Volibear, Relentless Storm | Origins | 847502 | 259.99 | 549.99 | 549.99 | 549.99 | +0% | +0% |
 
 ## Pokemon: singles. Caídas (posible oportunidad)
 
 | Carta | Set | Trend | Avg30 | Trend/Avg30 | Low |
 |---|---|---|---|---|---|
+| Flareon EX [Flash Fire / Blaze Ball] | Generations | 21.24 | 52.84 | 0.40 | 10 |
+| Dark Charizard [Nail Flick / Continuous Fireball] | Rocket Gang | 80.62 | 199.53 | 0.40 | 79.98 |
 | MRayquaza EX [Emerald Break] | 25th Anniversary Edition | 68.7 | 166.8 | 0.41 | 50 |
-| Koffing [Strange Gas] | 3781 | 22.34 | 52.92 | 0.42 | 19.5 |
 | Zoroark [Nasty Plot / Foul Play] | Next Destinies | 30.47 | 70.52 | 0.43 | 24.9 |
 | Abra [Psychic Beam] | 3781 | 23.8 | 54.36 | 0.44 | 13.4 |
-| Arceus VSTAR [Trinity Nova / Starbirth] | Brilliant Stars | 25.17 | 57.31 | 0.44 | 35 |
-| Lillie's Determination | Mega Brave | 24.12 | 54.83 | 0.44 | 25 |
+| Arceus VSTAR [Trinity Nova / Starbirth] | Brilliant Stars | 25.17 | 57.31 | 0.44 | 34.9 |
+| Lillie's Determination | Mega Brave | 24.12 | 54.83 | 0.44 | 20 |
 | Giratina EX [Renegade Pulse / Chaos Wheel] | Ancient Origins | 68.91 | 156.62 | 0.44 | 34.99 |
 | Mallow | Alolan Moonlight | 143.26 | 324.03 | 0.44 | 200 |
 | Klara | Matchless Fighters | 25.18 | 56.78 | 0.44 | 19.45 |
-| Team Magma's Houndoom [Roasting Heat / Magma Spurt] | Magma VS Aqua: Two Ambitions | 27.98 | 63.02 | 0.44 | 22.99 |
 | Metagross ex [Magnetic Redraw / Scanblast] | EX Power Keepers | 34.5 | 77.58 | 0.44 | 19.98 |
 | Umbreon [Bite / Feint Attack] | Neo Discovery | 217.41 | 487.95 | 0.45 | 75 |
 
@@ -120,7 +120,7 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Carta | Set | Trend | Avg30 | Trend/Avg30 | Low |
 |---|---|---|---|---|---|
-| Pokémon Ranger | Fever-Burst Fighter | 85.63 | 34.64 | 2.47 | 70 |
+| Pokémon Ranger | Fever-Burst Fighter | 85.63 | 34.64 | 2.47 | 100 |
 | Pikachu [Nuzzle / Quick Attack] | 4089 | 109.88 | 45.52 | 2.41 | 95 |
 | Mew [Psyshot] | 4246 | 68.72 | 28.96 | 2.37 | 44.99 |
 | Umbreon VMAX [Dark Signal / Max Darkness] | Play! Pokémon Prize Pack Series One | 352.79 | 150.25 | 2.35 | 159.95 |
@@ -137,17 +137,17 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Carta | Set | Trend | Avg30 | Trend/Avg30 | Low |
 |---|---|---|---|---|---|
+| Xin Zhao, Vigilant | 6705 | 83.77 | 187.34 | 0.45 | 58.99 |
 | Kennen, Heart of the Tempest | Vendetta | 348.15 | 768.75 | 0.45 | 375 |
-| Kayn, Unleashed | Radiance | 135.11 | 286.11 | 0.47 | 165 |
-| Xin Zhao, Vigilant | 6705 | 95.47 | 194.68 | 0.49 | 58.99 |
+| Riven, The Exile | Radiance | 500.71 | 1088.94 | 0.46 | 399.99 |
+| Kayn, Unleashed | Radiance | 135.11 | 286.11 | 0.47 | 160 |
 | Miss Fortune, Buccaneer | 6705 | 218.93 | 422.27 | 0.52 | 119.9 |
-| Riven, The Exile | Radiance | 599.34 | 1141.6 | 0.53 | 399.99 |
-| Yasuo, Remorseful | Replacement Card | 148.7 | 265.2 | 0.56 | 140 |
-| Kai'Sa, Daughter of the Void | 6938 | 31.12 | 52.83 | 0.59 | 41.99 |
+| Ahri, Nine-Tailed Fox | 6938 | 22.93 | 42.43 | 0.54 | 31.99 |
+| Yasuo, Remorseful | Replacement Card | 149.75 | 261.06 | 0.57 | 140 |
 | Zed, Master of Shadows | Vendetta | 567.54 | 959.37 | 0.59 | 540 |
 | Ahri, Nine-Tailed Fox | Replacement Card | 78.49 | 131.81 | 0.60 | 24.78 |
 | Mordekaiser, Iron Revenant | Radiance | 329.76 | 552.89 | 0.60 | 390 |
-| Riven, The Exile | Radiance | 57 | 93.62 | 0.61 | 50 |
+| Kai'Sa, Daughter of the Void | 6938 | 31.97 | 52.81 | 0.61 | 41.99 |
 | Guardian Angel | Spiritforged Nexus Night Promo | 34.2 | 55.85 | 0.61 | 30 |
 
 ## Riftbound: singles. Subidas (hype: no perseguir)
@@ -171,16 +171,16 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Producto | Hace 7 días | Hoy | Δ |
 |---|---|---|---|
-| Pokémon TCG Valentine’s Box (pokemon) | 89.99 | 39.53 | -56% |
-| 30th Celebration JP Starter Set: Bulbasaur, Charmander & Squirtle (pokemon) | 53.12 | 36.29 | -32% |
+| Pokémon TCG Valentine’s Box (pokemon) | 89.99 | 33.36 | -63% |
 | Viktor Trial Deck (riftbound) | 140.38 | 104.38 | -26% |
+| 30th Celebration Pokémon Center Elite Trainer Box (pokemon) | 275.36 | 207.24 | -25% |
 | Spiritforged: Pre-Rift Event Kit (riftbound) | 48.36 | 36.53 | -24% |
 | Mega Gengar ex, Mega Dragonite ex & Mega Feraligatr ex Special Deck Set (pokemon) | 70.0 | 55 | -21% |
+| Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | 242.93 | 191.32 | -21% |
 | Volibear Trial Deck (riftbound) | 115.48 | 93.91 | -19% |
 | Jinx Trial Deck (riftbound) | 183.78 | 149.5 | -19% |
-| 30th Celebration Pokémon Center Elite Trainer Box (pokemon) | 275.36 | 224.13 | -19% |
-| Shining Legends: Premium Powers Collection (pokemon) | 695.98 | 847.73 | +22% |
-| K/DA Couture Collection Box (riftbound) | 130.84 | 172.08 | +32% |
+| Mimikyu ex Box (pokemon) | 40.6 | 53.01 | +31% |
+| K/DA Couture Collection Box (riftbound) | 130.84 | 173.09 | +32% |
 | Charizard VSTAR Collection Set Gift Box (pokemon) | 102.24 | 135.44 | +32% |
 | Red & Blue Collections: Pikachu EX Collection (pokemon) | 1694.79 | 2318.6 | +37% |
 | Collect 151 Jigsaw Magnet Set (pokemon) | 24.52 | 36.23 | +48% |
