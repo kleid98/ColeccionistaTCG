@@ -16,7 +16,7 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
 | Juegos | Riftbound primero y con más detalle, pero sin descartar nada de Pokémon |
 | Idiomas | Riftbound: **solo inglés**. Pokémon: **inglés y japonés**. Otros, solo si la carta tiene un mercado propio muy claro |
 | Horizonte del EV | **24 meses** |
-| Listón | **≥ +20 %/año de rentabilidad esperada neta** (≈ +44 % en 24 meses, ya descontados comisiones, envío e impuestos) |
+| Listón (bajado del 20 % al 15 % el 2026-12-13) | **≥ +15 %/año de rentabilidad esperada neta** (≈ +32 % en 24 meses, ya descontados comisiones, envío e impuestos) |
 | Canales | Cardmarket (principal), tiendas españolas y europeas (sellado), eBay (gradeadas; sumar aduanas e IVA si la compra es de fuera de la UE). **Nada de Wallapop ni Vinted** |
 | Avisos | Informe diario, con el resultado en el mensaje final, y resumen semanal los domingos |
 
@@ -39,15 +39,15 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
 5. **Revisar predicciones vencidas o maduras** de `predicciones.md` (sobre todo los domingos): comparar con el precio actual,
    anotar el acierto o el error y **calibrar las probabilidades** (si fallan siempre en la misma dirección, ajustarlas).
 6. **Calcular el EV por escenarios** (método abajo) de los candidatos, que serán al menos 8-10 al día, priorizando Riftbound.
-7. **Seleccionar**: solo las que tengan EV anual neto ≥ +20 %, ordenadas de mayor a menor. Si ninguna llega,
-   decirlo claramente: "hoy nada supera el listón" es una respuesta válida. Las que se queden cerca (entre +10 % y +20 %) van a la watchlist.
+7. **Seleccionar**: solo las que tengan EV anual neto ≥ +15 %, ordenadas de mayor a menor. Si ninguna llega,
+   decirlo claramente: "hoy nada supera el listón" es una respuesta válida. Las que se queden cerca (entre +10 % y +15 %) van a la watchlist.
 8. **Registrar** cada oportunidad que se recomiende en `predicciones.md` (con fecha, precio, escenarios y EV).
 9. **Actualizar** `watchlist.md`, y `datos/cardmarket/seguimiento.json` si hay altas.
 10. **Escribir `informes/AAAA-MM-DD.md`** con la plantilla de abajo.
 11. **Commit y push** a la rama `main` (`git push -u origin main`), con el mensaje `Informe diario AAAA-MM-DD`.
 12. **Mensaje final** (es lo que le llega a Ale en la notificación). La primera línea tiene que ser una de estas:
-    - `Hoy: N oportunidades ≥20%/año. Mejor: <producto> a <precio> €, EV +<x>%/año (peor caso <y>%).`
-    - `Hoy nada supera el listón del 20%/año. Más cerca: <producto> (+<x>%/año).`
+    - `Hoy: N oportunidades ≥15%/año. Mejor: <producto> a <precio> €, EV +<x>%/año (peor caso <y>%).`
+    - `Hoy nada supera el listón del 15%/año. Más cerca: <producto> (+<x>%/año).`
 
     Después, 3-5 líneas con las demás oportunidades y las noticias clave.
 
@@ -78,10 +78,10 @@ para valorar el sellado: si EV de apertura/precio es ≥ 1, el precio del sellad
 # Informe AAAA-MM-DD
 ## Resultado del día
 (una línea igual que el mensaje final)
-## Oportunidades ≥ +20 %/año (ordenadas por EV anual)
+## Oportunidades ≥ +15 %/año (ordenadas por EV anual)
 | # | Juego | Producto/carta (idioma, estado o nota) | Dónde y precio (C) | EV 24m | EV anual | Peor caso | Confianza |
 (debajo de la tabla, para cada una: la tabla de escenarios (prob. | precio a 24m | motivo), la tesis, el riesgo principal y los catalizadores)
-## Casi (entre +10 % y +20 %/año): a vigilar
+## Casi (entre +10 % y +15 %/año): a vigilar
 ## Mercado Riftbound (noticias, precios clave y metajuego)
 ## Mercado Pokémon (noticias y precios clave)
 ## Lo aprendido hoy

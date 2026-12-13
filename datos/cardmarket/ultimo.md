@@ -6,10 +6,10 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 
 | Producto | Low | Trend | Objetivo | Δ1d | Δ7d | Δ30d | Señal |
 |---|---|---|---|---|---|---|---|
-| Radiance Booster Box (riftbound) | 84 | 91.58 | 82 | +1% | +4% | -13% | 🔴 |
-| Radiance Case (6x Booster Box) (riftbound) | 500.99 | 551.04 | 500 | +2% | +3% | -18% | 🔴 |
+| Radiance Booster Box (riftbound) | 84 | 91.58 | 92 | +1% | +4% | -13% | 🟢 en objetivo |
+| Radiance Case (6x Booster Box) (riftbound) | 500.99 | 551.04 | 564 | +2% | +3% | -18% | 🟢 en objetivo |
 | Vendetta Booster Box (riftbound) | 88 | 111.3 | 85 | -1% | -1% | -1% | 🔴 |
-| Vendetta Case (6x Booster Box) (riftbound) | 585 | 643.49 | 520 | +0% | +0% | -19% | 🔴 |
+| Vendetta Case (6x Booster Box) (riftbound) | 585 | 643.49 | 570 | +0% | +0% | -19% | 🔴 |
 | Unleashed Booster Box (riftbound) | 92 | 129.72 | 93 | +0% | -2% | -1% | 🔴 |
 | Spiritforged Booster Box (riftbound) | 94 | 132.11 | 94 | +0% | +2% | -3% | 🔴 |
 | Origins Booster Box (riftbound) | 64.97 | 141.72 | 114 | -1% | -7% | -23% | 🔴 |
@@ -29,11 +29,11 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Ascended Heroes Elite Trainer Box (pokemon) | 68.99 | 111.31 | 75 | -1% | -0% | -11% | 🔴 |
 | Prismatic Evolutions Elite Trainer Box (pokemon) | 89 | 144.81 | 90 | +1% | +6% | -3% | 🔴 |
 | Delta Reign Booster Box (pokemon) | 85 | 163.92 | 150 | +1% | +1% | -16% | 🟡 a ≤10% |
-| Delta Reign Elite Trainer Box (pokemon) | 49.5 | 66.06 | 55 | -0% | +1% | -18% | 🔴 |
-| Delta Reign Booster Bundle (pokemon) | 28 | 32.48 | 29 | +2% | +1% | -21% | 🔴 |
+| Delta Reign Elite Trainer Box (pokemon) | 49.5 | 66.06 | 62 | -0% | +1% | -18% | 🟡 a ≤10% |
+| Delta Reign Booster Bundle (pokemon) | 28 | 32.48 | 33 | +2% | +1% | -21% | 🟢 en objetivo |
 | Surging Sparks Booster Box (pokemon) | 144.95 | 241.25 | 190 | +0% | -1% | -2% | 🔴 |
-| Worlds Bundle 2026 (riftbound) | 117 | 132.92 | 100 | -3% | -5% |  | 🔴 |
-| K/DA Couture Collection Box (riftbound) | 160 | 173.09 | 160 | +1% | +32% | -62% | 🟡 a ≤10% |
+| Worlds Bundle 2026 (riftbound) | 117 | 132.92 | 131 | -3% | -5% |  | 🟡 a ≤10% |
+| K/DA Couture Collection Box (riftbound) | 160 | 173.09 | 182 | +1% | +32% | -62% | 🟢 en objetivo |
 | Worlds Bundle 2025 (riftbound) | 300 | 469.35 | 450 | -1% | -4% | -22% | 🟡 a ≤10% |
 | Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | 90 | 191.32 | 120 | -11% | -21% |  | 🔴 |
 | Nihil Zero JP Booster Box (pokemon) | 36.95 | 55.85 | 45 | -0% | +6% | +3% | 🔴 |
@@ -44,7 +44,7 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Legacy Vault (riftbound) | 30 | 35.76 | 30 | -1% | -1% | -10% | 🔴 |
 | Spiritforged Case (6x Booster Box) (riftbound) | 590 | 720.74 | 575 | -3% | -2% | -5% | 🔴 |
 | Unleashed Case (6x Booster Box) (riftbound) | 594.99 | 684.44 | 575 | -2% | -4% | -12% | 🔴 |
-| Origins Case (6x Booster Box) (riftbound) | 600 | 810.6 | 850 | +1% | -15% | -26% | 🟢 en objetivo |
+| Origins Case (6x Booster Box) (riftbound) | 600 | 810.6 | 722 | +1% | -15% | -26% | 🔴 |
 | Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | 200 | 1354.19 | 920 | +0% | -10% | -50% | 🔴 |
 | Aura Seeker JP Booster Box (pokemon) | 55 | 51.74 | 45 | -2% | -13% | -57% | 🔴 |
 | Flowing Fists Booster Bundle (pokemon) | 39.9 | 48.99 | 28 | +0% | +0% |  | 🔴 |

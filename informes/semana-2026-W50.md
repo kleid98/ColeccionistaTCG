@@ -5,6 +5,9 @@
 ## Resultado de la semana
 Cuarta semana seguida sin ninguna oportunidad por encima del listón del +20 %/año. La mejor con el precio de hoy sigue siendo la **K/DA Couture Collection Box (Riftbound EN, id 920098): +17,9 %/año a 178 €**, con confianza baja (producto de sorteo, +32 % en 7 días en Cardmarket). Con datos más fiables, la que más se acerca es la **Radiance Case (+16,3 %)**. Comprada al low de un vendedor fiable (≈516 € puesta en casa) daría +21,8 %/año, pero el low no es un precio de mercado.
 
+## Actualización del 13-dic: el listón baja al +15 %/año
+Por decisión de Ale, desde hoy el listón es **+15 %/año neto** (≈ +32 % en 24 meses). Con los precios de hoy y los mismos escenarios, **4 productos del top 5 lo superan**: K/DA Couture (+17,9 %, confianza baja y +32 % en 7 días), Radiance Case (+16,3 %), Delta Reign Booster Bundle (+16,3 %) y Radiance Display (+15,6 %). El Worlds Bundle 2026 (+14,3 %) se queda fuera, y además lo bloquea §2. Las tres últimas cumplen la regla de suelo de §2 (productos maduros y planos). Ojo: ninguna llega al +20 % y los cuatro peores casos están entre -12 % y -23 %. El próximo informe diario los registrará en `predicciones.md` si siguen por encima. Objetivos del seguimiento recalculados para +15 %: Radiance Display 92 €, Radiance Case 564 €, K/DA 182 €, Delta Reign Bundle 33 € y ETB 62 €, Worlds Bundle 2026 131 €, Vendetta Case 570 € y Origins Case 722 €.
+
 ## 1. Top 5 de la semana con el precio de hoy (ninguno pasa el +20 %/año)
 Entrada (C) = trend + envío (4-5 € por display, ETB o bundle y 15 € por case), o el low si está por encima del trend. Costes de venta: 8 %. Escenarios sin cambios respecto a los informes diarios.
 

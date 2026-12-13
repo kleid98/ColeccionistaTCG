@@ -1,11 +1,11 @@
 # Principios del inversor (v2, 2026-11-01)
 
 Perfil acordado con Ale en la sesión del 2026-11-01: 100 % inversión y presupuesto ilimitado.
-El foco es Riftbound, se buscan las mejores oportunidades de cualquier tamaño, con EV a 24 meses ≥ +20 %/año neto, y Ale decide.
+El foco es Riftbound, se buscan las mejores oportunidades de cualquier tamaño, con EV a 24 meses ≥ +15 %/año neto, y Ale decide.
 El método completo está en `CLAUDE.md`.
 
 ## 1. El EV manda
-- Solo se recomienda lo que supera **+20 %/año neto a 24 meses**, calculado por escenarios con probabilidades justificadas.
+- Solo se recomienda lo que supera **+15 %/año neto a 24 meses** (≈ +32 % en 24 meses), calculado por escenarios con probabilidades justificadas. Listón bajado del +20 % al +15 % por decisión de Ale el 2026-12-13.
 - Siempre se muestra el **peor caso** y la **confianza**. Un EV alto con confianza baja se dice tal cual.
 - Las probabilidades se calibran con el registro de `predicciones.md`. Si las predicciones fallan en una dirección de forma sistemática, se corrigen.
 
