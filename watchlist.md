@@ -382,3 +382,6 @@ Escenarios sin cambios; solo cambia C. Regla de §2: Radiance display (+4 % 7d) 
 | Kennen Signature (898169) | 353 € | +9,1 % | 🔴 (baja) | ≤285 € |
 | Ahri, Inquisitive (866974) | 293 € (trend foil 287,81 + 5) | +8,7 % | 🔴 (baja) | ≤240 € |
 | Origins Case (848377) | 826 € (trend 810,6 + 15) | +8,7 % | 🔴 | -15 % 7d; esperar 2 semanas planas |
+
+## Actualización 2026-12-13 (sin guía nueva de Cardmarket; precios del 12-dic)
+Sin cambios de estado, de objetivos ni de EV (la tabla del 12-dic sigue vigente). EE. UU. (tcgindex, 13-dic, USA): Spiritforged display 155,03 $ (-3,4 % 7d), Origins 133,99 $ (-3,0 %), Vendetta 107,86 $ (-2,9 %), Radiance 93,89 $ (+0,2 %), Legacy 146,33 $ (-0,5 %); K/DA 246,66 $ (+0,3 %). **30th Celebration JP (891464)**: segunda reimpresión anunciada (lotería del 16 al 21-dic, envíos del 10 al 25-abr-2027, 7.200 ¥): se mantiene 🔴 y el objetivo de 58 €, y no se reevalúa antes de mayo de 2027.
