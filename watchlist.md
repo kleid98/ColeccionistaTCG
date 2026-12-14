@@ -385,3 +385,15 @@ Escenarios sin cambios; solo cambia C. Regla de §2: Radiance display (+4 % 7d) 
 
 ## Actualización 2026-12-13 (sin guía nueva de Cardmarket; precios del 12-dic)
 Sin cambios de estado, de objetivos ni de EV (la tabla del 12-dic sigue vigente). EE. UU. (tcgindex, 13-dic, USA): Spiritforged display 155,03 $ (-3,4 % 7d), Origins 133,99 $ (-3,0 %), Vendetta 107,86 $ (-2,9 %), Radiance 93,89 $ (+0,2 %), Legacy 146,33 $ (-0,5 %); K/DA 246,66 $ (+0,3 %). **30th Celebration JP (891464)**: segunda reimpresión anunciada (lotería del 16 al 21-dic, envíos del 10 al 25-abr-2027, 7.200 ¥): se mantiene 🔴 y el objetivo de 58 €, y no se reevalúa antes de mayo de 2027.
+
+## Actualización 2026-12-14 (Cardmarket, EUR, trend; guía del 12-dic, sin regenerar; listón +15 %)
+| Producto | Trend | EV anual | Estado | Nota |
+|---|---|---|---|---|
+| K/DA Couture Collection Box (id 920098) | 173,09 € (low 160) | +17,9 % | 🟢 baja confianza | Supera el listón nuevo. Mejor al low de un vendedor fiable (~165 € entregada, +22 %/año). Trend +32 % 7d frente a EE. UU. plano (245,67 $) |
+| Radiance Case (id 897516) | 551,04 € (low 500,99) | +16,3 % | 🟢 | Producto maduro y plano (§2 W50). Es la misma apuesta que la display, pero un 1 % más barata por display |
+| Delta Reign Booster Bundle (id 903945) | 32,48 € | +16,3 % | 🟢 baja confianza | Maduro y plano (+1 % 7d) |
+| Radiance Display (id 897515) | 91,58 € (low 84) | +15,6 % | 🟢 | Alternativa a la case |
+| Worlds Bundle 2026 (id 922931) | 132,92 € | +14,4 % | 🟡 casi | -5 % 7d: bloqueado por §2 |
+| Vendetta Case (id 888359) | 643,49 € (low 585) | +13,6 % al low | 🟡 casi | |
+| Delta Reign ETB (id 903955) | 66,06 € | +12,0 % | 🟡 casi | |
+| Kennen Signature #197 (id 898169) | 348,15 € | +9,1 % | 🔴/revisar | Posible victoria de Kennen en el NA RC (sin confirmar): revisar con la guía nueva |

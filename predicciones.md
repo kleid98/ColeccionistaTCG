@@ -5,6 +5,10 @@ Precios en EUR (Cardmarket `trend`, salvo que se indique otra cosa). Horizonte: 
 
 | Fecha | Juego | Producto/carta (idProduct) | Precio entrada | Escenarios (prob → precio 24m) | EV anual | Peor caso | Confianza | Revisión (fecha: precio, Δ) |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-14 | Riftbound | K/DA Couture Collection Box EN (920098) | 178,1 € (trend 173,09 + 5) | 25 % → 450 · 40 % → 260 · 35 % → 150 | +17,9 % | -22,5 % | Baja | |
+| 2026-12-14 | Riftbound | Radiance Case EN (897516) | 566 € (trend 551,04 + 15) | 20 % → 1.260 · 45 % → 870 · 35 % → 540 | +16,3 % | -12,2 % | Media-baja | |
+| 2026-12-14 | Pokémon | Delta Reign Booster Bundle EN (903945) | 35,5 € (trend 32,48 + 3) | 25 % → 70 · 45 % → 55 · 30 % → 33 | +16,3 % | -14,5 % | Baja | |
+| 2026-12-14 | Riftbound | Radiance Booster Display EN (897515) | 95,6 € (trend 91,58 + 4) | 20 % → 210 · 45 % → 145 · 35 % → 90 | +15,6 % | -13,4 % | Media-baja | |
 
 ## Calibración
 _(La calibración formal se hará cuando haya predicciones con al menos 3 meses de antigüedad.)_
@@ -25,3 +29,4 @@ _(La calibración formal se hará cuando haya predicciones con al menos 3 meses 
 - **2026-12-12**: 0 predicciones registradas. Hay guía nueva (12-dic), pero como no hubo guía el 06 ni el 07-dic, la base a 7 días sigue siendo la foto del 05-dic, que ya se revisó ayer: no hay una ventana nueva que puntuar. Acumulado sin cambios: **76 de 104 (73 %)**. Reglas sin cambios.
 - **2026-12-13**: 0 predicciones registradas. Sin guía nueva de Cardmarket (sigue la del 12-dic), así que no hay ventana nueva a 7 días que puntuar. Acumulado sin cambios: **76 de 104 (73 %)**. Reglas sin cambios.
 - **2026-W50 (resumen semanal del 13-dic)**: 0 predicciones registradas, así que **0/0**; la tabla sigue vacía (cuatro semanas sin nada por encima del listón). Señales "casi"/"esperar" de la semana: 5/10 (08-dic), 3/10 (09-dic) y 8/12 (11-dic) = **16 de 32 (50 %)**, frente al 83 % de las semanas anteriores. Acumulado de cinco semanas: **76 de 104 (73 %)**. **Sesgo sistemático detectado**: en los productos con más de ~6 semanas a la venta que ya llevaban ≥2 semanas planos (Radiance display y case, Vendetta, Delta Reign), la señal "esperar" acertó solo 4 de 14 (0 de 4 en la ventana del 11-dic): se quedaron planos o subieron. En lo que cae con un motivo concreto (Origins por la reimpresión, Legacy en preventa, productos de evento) acertó 11 de 15, sin contar K/DA (0 de 3, se disparó). Ajuste en `conocimiento/principios.md` §2: en esos productos maduros y planos, el trend se toma como suelo y se decide solo por el EV al precio actual, sin esperar más bajadas. Probabilidades de los escenarios sin cambios (no hay predicciones de ≥3 meses).
+- **2026-12-14**: primeras 4 predicciones registradas (K/DA Couture, Radiance case, Delta Reign bundle y Radiance display), todas por la bajada del listón al +15 %, con los escenarios de días anteriores; no hay cambios de escenarios. Sin guía nueva de Cardmarket (sigue la del 12-dic), así que no hay ventana nueva a 7 días que puntuar. Acumulado de señales: **76 de 104 (73 %)**. Reglas sin cambios.
