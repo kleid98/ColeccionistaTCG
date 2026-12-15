@@ -397,3 +397,18 @@ Sin cambios de estado, de objetivos ni de EV (la tabla del 12-dic sigue vigente)
 | Vendetta Case (id 888359) | 643,49 € (low 585) | +13,6 % al low | 🟡 casi | |
 | Delta Reign ETB (id 903955) | 66,06 € | +12,0 % | 🟡 casi | |
 | Kennen Signature #197 (id 898169) | 348,15 € | +9,1 % | 🔴/revisar | Posible victoria de Kennen en el NA RC (sin confirmar): revisar con la guía nueva |
+
+## Actualización 2026-12-15 (Cardmarket, EUR, trend; guía nueva del 15-dic; listón +15 %)
+Escenarios sin cambios; solo cambia C. Las 4 oportunidades siguen, con menos margen.
+
+| Producto | Trend | EV anual | Estado | Nota |
+|---|---|---|---|---|
+| K/DA Couture Collection Box (id 920098) | 176,37 € (low 170) | +16,8 % | 🟢 baja confianza | Máximo para +15 %: 187 € entregada. Al low fiable (175 €), +18,9 % |
+| Radiance Case (id 897516) | 551,04 € (low 520) | +16,3 % | 🟢 | Mejor que la display (94,3 €/display). Al low fiable (535 €), +19,6 % |
+| Delta Reign Booster Bundle (id 903945) | 33,08 € | +15,3 % | 🟢 baja confianza | En el límite: máximo ~36,5 € entregado |
+| Radiance Display (id 897515) | 92,35 € (low 84) | +15,1 % | 🟢 (límite) | Máximo ~96,5 € entregada; +4 % 7d |
+| Worlds Bundle 2026 (id 922931) | 128,13 € (low 115) | +16,4 % | 🟡 bloqueado §2 | -9 % 7d; entra si se estabiliza 2 semanas |
+| Vendetta Case (id 888359) | 623,19 € (low 584,99) | +13,6 % al low | 🟡 casi | |
+| Delta Reign ETB (id 903955) | 66,26 € | +11,9 % | 🟡 casi | |
+| Kennen Signature #197 (id 898169) | 336,85 € (low 375) | +5,1 % | 🔴 | Ganó el NA RC; EE. UU. 963,71 $; idioma de la oferta EU sin verificar; riesgo de ban |
+| Origins Case (id 848377) | 878,88 € | ~+4 % | 🔴 | §2 ya no la bloquea (-1 % 7d), pero no da EV |
