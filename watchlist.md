@@ -428,3 +428,19 @@ Escenarios sin cambios; solo cambia C. Radiance Display y Delta Reign Bundle baj
 | Worlds Bundle 2025 (id 862801) | 437,71 € | ~+5 % | 🔴 | -11 % 7d, -29 % 30d; EE. UU. 620-650 $ (USA) |
 | Kennen Signature #197 (id 898169) | 336,85 € (low 375) | +5,1 % | 🔴 | Sin cambios |
 | Origins Case (id 848377) | 882,30 € | ~+3 % | 🔴 | +4 % 7d; EE. UU. 1.063 $ (+17 %, USA, 2.º día de subida en tcgindex) |
+
+## Actualización 2026-12-17 (Cardmarket, EUR, trend; guía nueva del 17-dic; listón +15 %)
+Escenarios sin cambios; solo cambia C. Mercado casi plano (Δ1d entre -1 % y +2 % en todo el seguimiento de Riftbound).
+
+| Producto | Trend | EV anual | Estado | Nota |
+|---|---|---|---|---|
+| K/DA Couture Collection Box (id 920098) | 177,23 € (low 170) | +16,5 % | 🟢 baja confianza | Máximo para +15 %: 187 € entregada. EE. UU. plano (245,95 $, USA) |
+| Radiance Case (id 897516) | 551,04 € (low 500,99) | +16,3 % | 🟢 | Al low de un vendedor fiable (~516 € entregada), +21,8 % |
+| Radiance Display (id 897515) | 93,58 € (low 84) | +14,4 % | 🟡 casi | +4 % 7d. Mejor la case (91,9 €/display) |
+| Delta Reign Booster Bundle (id 903945) | 33,47 € | +14,7 % | 🟡 casi | +5 % 7d |
+| Worlds Bundle 2026 (id 922931) | 123,16 € (low 115) | +18,6 % | 🟡 bloqueado §2 | -13 % 7d; sigue cayendo |
+| Vendetta Case (id 888359) | 614,11 € (low 584,99) | +13,6 % al low | 🟡 casi | -5 % 7d |
+| Delta Reign ETB (id 903955) | 66,15 € | +12,0 % | 🟡 casi | |
+| Worlds Bundle 2025 (id 862801) | 437,71 € | +5,2 % | 🔴 | |
+| Kennen Signature #197 (id 898169) | 322,22 € (low 375) | ~+5 % | 🔴 | Entrada real al low |
+| Origins Case (id 848377) | 901,82 € | +3,0 % | 🔴 | +6 % 7d; EE. UU. 1.058 $ (+13,7 %, USA, 3.er día). Revisar escenarios el domingo si sigue |
