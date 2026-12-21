@@ -33,7 +33,7 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - Promete no reimprimir una Overnumbered con el mismo arte y marco; no aclara si las nuevas tiradas de Origins traen las mismas.
 - Overnumbered: ~1 cada 3 displays (Origins y Radiance), ~1 cada 2 en Vendetta (muestra pequeña). 1 de cada 10 es Signature. Ultimate: 1 de cada 4.000 sobres.
 - EV de apertura de Radiance: 0,65-0,9 del precio de la display (muestra pequeña). No pone suelo.
-- **Riftbound en chino** (Cardmarket, 21-dic-2026): displays Slim a 38-55 € y Jumbo a 49-69 €, planas entre sets (Origins, con más de un año: 40 y 69 €). Lunar Revel Bundle, de sorteo y solo en chino: PVP 39,99 $ y 142,58 € en Cardmarket a los 9 meses.
+- **Riftbound en chino** (Cardmarket, 21-dic-2026): displays Slim a 38-55 € y Jumbo a 49-69 €, planas entre sets (Origins, con más de un año: 40 y 69 €). Lunar Revel Bundle, de sorteo y solo en chino: PVP 39,99 $, 126,47 € hoy en Cardmarket (llegó a verse a 142,58 €).
 - **Riftbound no existe en español**: Riot no lo ha anunciado, y en agosto de 2026 dijo que pausaba los idiomas nuevos (collexstash.com, dic-2026; sin confirmar en Riot).
 - Desde Radiance salen también en francés: el precio de las cartas en Cardmarket mezcla idiomas.
 - En Cardmarket la case sale más barata por display que la display suelta (salvo Origins); en EE. UU. es al revés.
