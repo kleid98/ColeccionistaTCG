@@ -11,59 +11,74 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
 |---|---|
 | Objetivo | 100 % inversión (sin apartado de colección) |
 | Presupuesto | **Ilimitado**: no filtrar por precio ni por tamaño. Mostrar la mejor oportunidad sea cual sea |
-| Reparto orientativo | 80 % singles (se guardan mejor) y 20 % sellado |
+| Cartas y sellado | **Recomendar tanto cartas como sellado** (2026-12-21). El 80/20 (cartas/sellado) es solo una orientación para la cartera, no un filtro |
 | Estado | Gradeadas (PSA, CGC o Beckett) y sin gradear. Sin gradear: solo vendedores fiables con fotos claras, y el riesgo de estado se descuenta del EV |
 | Juegos | Riftbound primero y con más detalle, pero sin descartar nada de Pokémon |
 | Idiomas | Riftbound: **solo inglés**. Pokémon: **inglés y japonés**. Otros, solo si la carta tiene un mercado propio muy claro |
 | Horizonte del EV | **24 meses** |
-| Listón (bajado del 20 % al 15 % el 2026-12-13) | **≥ +15 %/año de rentabilidad esperada neta** (≈ +32 % en 24 meses, ya descontados comisiones, envío e impuestos) |
+| Listón (bajado del 20 % al 15 % el 2026-12-13) | **≥ +15 %/año de rentabilidad esperada neta** (≈ +32 % en 24 meses, ya descontados comisiones, envío e impuestos), y tiene que aguantar la prueba de prudencia (ver método) |
 | Canales | Cardmarket (principal), tiendas españolas y europeas (sellado), eBay (gradeadas; sumar aduanas e IVA si la compra es de fuera de la UE). **Nada de Wallapop ni Vinted** |
-| Avisos | Informe diario, con el resultado en el mensaje final, y resumen semanal los domingos |
+| Avisos | Destacar solo lo que cambia: el mensaje final es de una línea los días sin novedades. Informe diario y resumen semanal los domingos |
+
+## Archivos
+
+| Archivo | Qué es | Quién lo escribe |
+|---|---|---|
+| `datos/cardmarket/seguimiento.json` | Productos vigilados y **sus escenarios** (propios en `esc` o compartidos por `clase`) | Claude, a mano |
+| `watchlist.md`, `cartera.md`, `datos/cardmarket/ultimo.md`, `datos/ev_historico.csv` | EV, señales, cartera y precios del día | **El script: no editar a mano** |
+| `datos/cartera.json` | Compras y ventas de Ale | Claude, cuando Ale las comunica |
+| `predicciones.md` | Lo recomendado (🟢) y su revisión | Claude |
+| `conocimiento/aprendizajes.md` | Lo aprendido, **por temas** y sin repetir | Claude |
+| `archivo/` | Versiones antiguas. No leer a diario; solo para buscar algo concreto | Nadie |
 
 ## Qué hacer en cada ejecución diaria
 
-1. **Leer antes de buscar**: `conocimiento/principios.md`, `conocimiento/aprendizajes.md`, `watchlist.md`,
-   `predicciones.md` y el informe más reciente de `informes/`. No repetir trabajo ya hecho.
-2. **Datos de Cardmarket (siempre lo primero)**: ejecutar `python3 scripts/cardmarket.py`.
-   Descarga la guía de precios **oficial y pública** de Cardmarket (EUR, se regenera cada noche hacia las 02:45 CET),
-   guarda una foto en `datos/cardmarket/historico/AAAA-MM-DD.csv.gz` y genera `datos/cardmarket/ultimo.md`, que incluye:
-   el seguimiento con su señal y sus cambios a 1, 7 y 30 días, las singles de Riftbound de más valor con su variación,
-   y las singles que más caen o suben.
-   Para vigilar un producto o carta nueva, añadir su `idProduct` a `datos/cardmarket/seguimiento.json`
-   (se busca en `.cache/cardmarket/productList_products_*_<6|22>.json`).
-3. **Formarse** (de 5 a 10 minutos): aprender algo nuevo y concreto que mejore las estimaciones (tasas de apertura,
-   reimpresiones, población PSA o CGC, precedentes de revalorización, calendario, banlist y metajuego de Riftbound,
-   mercado japonés, aduanas, etc.). Apuntarlo en `conocimiento/aprendizajes.md` con su fecha y su fuente.
-4. **Mercado** (de las últimas 24-72 h): noticias, lanzamientos, reimpresiones, torneos y metajuego, cartas chase, ventas
+1. **Leer antes de buscar**: `conocimiento/principios.md`, `conocimiento/aprendizajes.md`, `predicciones.md`
+   y el informe más reciente de `informes/`. No repetir trabajo ya hecho.
+2. **Datos de Cardmarket**: ejecutar `python3 scripts/cardmarket.py` y leer `datos/cardmarket/ultimo.md` y `watchlist.md`.
+   Descarga la guía de precios **oficial y pública** (EUR, se regenera casi todas las noches hacia las 02:45 CET), guarda una foto en
+   `datos/cardmarket/historico/`, **calcula el EV y la señal de cada producto** y lista los **cambios de señal**.
+   Si avisa de que la guía ya estaba procesada, los precios no son nuevos: no reescribir el análisis.
+3. **Mercado** (últimas 24-72 h): noticias, lanzamientos, reimpresiones, torneos y metajuego, bans, cartas chase, ventas
    de gradeadas (PriceCharting, eBay y 130point) y ofertas de tiendas españolas y europeas.
-5. **Revisar predicciones vencidas o maduras** de `predicciones.md` (sobre todo los domingos): comparar con el precio actual,
-   anotar el acierto o el error y **calibrar las probabilidades** (si fallan siempre en la misma dirección, ajustarlas).
-6. **Calcular el EV por escenarios** (método abajo) de los candidatos, que serán al menos 8-10 al día, priorizando Riftbound.
-7. **Seleccionar**: solo las que tengan EV anual neto ≥ +15 %, ordenadas de mayor a menor. Si ninguna llega,
-   decirlo claramente: "hoy nada supera el listón" es una respuesta válida. Las que se queden cerca (entre +10 % y +15 %) van a la watchlist.
-8. **Registrar** cada oportunidad que se recomiende en `predicciones.md` (con fecha, precio, escenarios y EV).
-9. **Actualizar** `watchlist.md`, y `datos/cardmarket/seguimiento.json` si hay altas.
-10. **Escribir `informes/AAAA-MM-DD.md`** con la plantilla de abajo.
-11. **Commit y push** a la rama `main` (`git push -u origin main`), con el mensaje `Informe diario AAAA-MM-DD`.
-12. **Mensaje final** (es lo que le llega a Ale en la notificación). La primera línea tiene que ser una de estas:
-    - `Hoy: N oportunidades ≥15%/año. Mejor: <producto> a <precio> €, EV +<x>%/año (peor caso <y>%).`
-    - `Hoy nada supera el listón del 15%/año. Más cerca: <producto> (+<x>%/año).`
+4. **Buscar oportunidades nuevas, cartas y sellado**: estudiar cada día al menos **2 cartas y 2 productos sellados que no tengan escenarios**
+   (Riftbound primero, pero también Pokémon; salen de `ultimo.md`, de las noticias o de tiendas). A los que tengan sentido, ponerles escenarios
+   en `seguimiento.json`. Si se descarta uno, decir por qué en una línea del informe.
+   El `idProduct` se busca en `.cache/cardmarket/productList_products_{singles,nonsingles}_<6|22>.json`.
+5. **Revisar escenarios** cuando haya un motivo (noticia, reimpresión, ban, precedente nuevo) y, como mínimo, los que lleven más de 30 días sin
+   tocarse (`revisado`). No cambiarlos solo porque se mueva el precio, y **nunca para que algo pase el listón**. Explicar cada cambio en el informe.
+6. **Volver a ejecutar el script** si se ha tocado `seguimiento.json`. El EV que se publica es siempre el del script, nunca uno calculado a mano.
+7. **Formarse**: aprender algo concreto que mejore las estimaciones, sobre todo precedentes en EUR de cartas y sellado, e integrarlo en su tema
+   de `aprendizajes.md` (1-3 líneas, con fecha y fuente, sustituyendo lo que quede viejo).
+8. **Registrar** en `predicciones.md` cada producto que pase a 🟢 comprar (una sola fila por recomendación, no una por día).
+9. **Escribir `informes/AAAA-MM-DD.md`**. Si no hay cambios de señal ni noticias que afecten a un producto vigilado, informe corto:
+   resultado del día, candidatos nuevos estudiados y lo aprendido. No copiar tablas que ya están en `watchlist.md`.
+10. **Commit y push** a la rama `main` (`git push -u origin main`), con el mensaje `Informe diario AAAA-MM-DD`.
+11. **Mensaje final** (es lo que le llega a Ale en la notificación). La primera línea es una de estas:
+    - Si algo pasa a 🟢: `COMPRAR: <producto> hasta <precio> €. EV +<x> %/año (peor caso <y> %).`
+    - Si algo deja de estar en 🟢: `YA NO COMPRAR: <producto>, <motivo en pocas palabras>.`
+    - Si hay una noticia que afecta a su cartera o a un producto 🟢 o 🟡: `OJO: <noticia y qué implica>.`
+    - Si no: `Sin cambios. Carta más cerca: <carta> (<x> %/año). Sellado más cerca: <producto> (<y> %/año).`
 
-    Después, 3-5 líneas con las demás oportunidades y las noticias clave.
+    En el último caso, **el mensaje acaba ahí**. En los demás, 3-5 líneas breves con el motivo, el riesgo principal y las demás novedades.
 
 ## Método: EV por escenarios a 24 meses
 
-Para cada candidato:
+Las cuentas las hace `scripts/ev.py`; lo que hay que pensar bien son los escenarios. Para cada candidato:
 1. **Precio de entrada real (C)**: el precio de compra más el envío. Si es de fuera de la UE, además el 21 % de IVA, la gestión aduanera y los aranceles que correspondan.
-   Para las singles, la referencia es `trend` de Cardmarket (no `low`) o las ventas recientes. Para las gradeadas, las ventas recientes por nota.
+   La referencia es el `trend` de Cardmarket, o el `low` si está por encima. En cartas, comprobar que el precio no es viejo (comparar con avg7 y avg30). Para las gradeadas, las ventas recientes por nota.
 2. **Escenarios** (3, o 4 si hace falta), cada uno con su **probabilidad** (que sumen 100 %), su **precio a 24 meses (P)** y su **motivo**:
    - Muy bueno: catalizadores a favor (deja de imprimirse, nuevo meta, aniversario, crecimiento del juego, precedente tipo Origins).
    - Normal: comportamiento típico de productos parecidos.
    - Malo: reimpresión, prohibición en torneos, el juego pierde fuerza, se corrige el hype.
    Las probabilidades se basan en precedentes y datos, nunca en intuición sin justificar. Hay que citar el precedente.
+   **Los precios a 24 meses salen de precedentes en EUR** (Cardmarket también publica One Piece = 18, Lorcana = 19 y Star Wars Unlimited = 21), no de EE. UU.
+   **El caso malo tiene que quedar por debajo del precio de compra** y apoyarse en un precedente que saliera mal; si es un supuesto, decirlo.
 3. **Valor de salida neto** = Σ (probabilidad × P) × (1 − costes de venta).
    Costes de venta por defecto: Cardmarket ~5 % de comisión + envío asegurado, que en total supone un **8 % de los ingresos**
    para el sellado y las singles de más de 100 €, y hasta un 15 % para singles baratas. eBay: ~13 %.
+   **Prueba de prudencia**: se repite el cálculo pasando 5 puntos de probabilidad del mejor escenario al peor. Solo es 🟢 si también así llega al +15 %/año
+   y no cae más de un 3 % en 7 días.
 4. **EV a 24 meses** = valor de salida neto / C − 1. **EV anual** = (1 + EV a 24 meses)^(1/2) − 1.
 5. **Peor caso** = rentabilidad neta del escenario malo. Mostrarlo siempre.
 6. **Confianza**: alta, media o baja, según la cantidad de datos (número de ventas, histórico, precedentes) y la liquidez.
@@ -77,24 +92,28 @@ para valorar el sellado: si EV de apertura/precio es ≥ 1, el precio del sellad
 ```
 # Informe AAAA-MM-DD
 ## Resultado del día
-(una línea igual que el mensaje final)
-## Oportunidades ≥ +15 %/año (ordenadas por EV anual)
-| # | Juego | Producto/carta (idioma, estado o nota) | Dónde y precio (C) | EV 24m | EV anual | Peor caso | Confianza |
-(debajo de la tabla, para cada una: la tabla de escenarios (prob. | precio a 24m | motivo), la tesis, el riesgo principal y los catalizadores)
-## Casi (entre +10 % y +15 %/año): a vigilar
-## Mercado Riftbound (noticias, precios clave y metajuego)
-## Mercado Pokémon (noticias y precios clave)
+(la primera línea del mensaje final)
+## Comprar (🟢)
+### Cartas
+### Sellado
+(para cada una: hasta qué precio, EV, peor caso, tabla de escenarios, tesis, riesgo principal y catalizadores. Si no hay, decirlo)
+## Cambios desde ayer (señales y escenarios, con su motivo)
+## Candidatos nuevos estudiados (al menos 2 cartas y 2 sellados)
+## Noticias de Riftbound y Pokémon (solo si cambian algo)
+## Cartera (solo si hay compras y algo relevante)
 ## Lo aprendido hoy
-## Predicciones revisadas (si las hay)
-## Evitar o esperar
 ## Fuentes
 ```
 
+## Cuando Ale comunica una compra o una venta
+
+Añadirla a `datos/cartera.json` (en una venta, rellenar `venta_neta_eur`), ejecutar el script y hacer commit. Si falta el precio o la cantidad, preguntar.
+
 ## Resumen semanal (domingos)
 
-Lo escribe otra tarea programada en `informes/semana-AAAA-Www.md`: el top 5 de la semana por EV anual que siga vigente,
-los cambios de precio de la watchlist a 7 días, el estado de las predicciones (aciertos y errores, y calibración)
-y lo más importante aprendido en la semana.
+Lo escribe otra tarea programada en `informes/semana-AAAA-Www.md`: las cartas y el sellado con mejor EV, los cambios de precio y de señal en
+7 días, el estado de las predicciones y de la cartera, y lo más importante aprendido en la semana. También hace limpieza: revisa que
+`aprendizajes.md` no tenga repeticiones ni datos caducados y que no pase de unos 15 KB.
 
 ## Fuentes útiles
 

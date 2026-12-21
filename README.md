@@ -1,11 +1,18 @@
 # ColeccionistaTCG
 
-Diario de formación y mercado para coleccionar **Pokémon TCG** y **Riftbound** a medio y largo plazo.
+Analista de inversión en **Riftbound** y **Pokémon TCG**: revisa el mercado cada día y avisa de las compras con mejor valor esperado a 24 meses.
 
-- `CLAUDE.md`: la rutina diaria que sigue Claude.
-- `conocimiento/principios.md`: reglas de compra y de mantenimiento (van evolucionando).
-- `conocimiento/aprendizajes.md`: lo aprendido cada día, con su fuente.
-- `watchlist.md`: productos y cartas vigilados, con precio objetivo.
-- `informes/`: un informe por día (`AAAA-MM-DD.md`).
+**Para leer**
+- `watchlist.md`: cartas y sellado vigilados, con su EV, hasta qué precio comprar y la señal de hoy.
+- `cartera.md`: las compras registradas y cuánto valen.
+- `informes/`: el informe de cada día y el resumen de cada semana.
+- `predicciones.md`: lo recomendado y cómo ha salido.
+
+**Cómo funciona**
+- `CLAUDE.md`: la rutina diaria.
+- `conocimiento/`: las reglas de compra y lo aprendido.
+- `scripts/`: descarga los precios oficiales de Cardmarket y calcula el EV.
+- `datos/`: escenarios de cada producto (`cardmarket/seguimiento.json`), compras (`cartera.json`) e histórico de precios.
+- `archivo/`: versiones antiguas y detalle de 2026.
 
 Esto no es asesoramiento financiero.

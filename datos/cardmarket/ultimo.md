@@ -1,58 +1,64 @@
 # Cardmarket: guía de precios del 2026-12-21
 
+**Guía ya procesada en una ejecución anterior**: los precios y los cambios de señal no son nuevos.
+
 Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el precio de referencia; `low` puede ser engañoso (otros idiomas, mal estado o vendedores con poca reputación).
 
-## Seguimiento
+## Cambios de señal
 
-| Producto | Low | Trend | Objetivo | Δ1d | Δ7d | Δ30d | Señal |
-|---|---|---|---|---|---|---|---|
-| Radiance Booster Box (riftbound) | 83 | 94.74 | 92 | +0% | +3% | -3% | 🟡 a ≤10% |
-| Radiance Case (6x Booster Box) (riftbound) | 500.98 | 520.68 | 564 | +0% | -6% | -11% | 🟢 en objetivo |
-| Vendetta Booster Box (riftbound) | 87 | 113.13 | 85 | -1% | -1% | -13% | 🔴 |
-| Vendetta Case (6x Booster Box) (riftbound) | 569 | 617.06 | 570 | +0% | -1% | -17% | 🟡 a ≤10% |
-| Unleashed Booster Box (riftbound) | 92 | 131.01 | 93 | -0% | +3% | -6% | 🔴 |
-| Spiritforged Booster Box (riftbound) | 89.9 | 135.56 | 94 | +0% | +2% | +0% | 🔴 |
-| Origins Booster Box (riftbound) | 64.97 | 149.63 | 114 | +2% | +3% | -16% | 🔴 |
-| Legacy Booster Box (riftbound) | 109.9 | 124.3 | 90 | +0% | -0% | -10% | 🔴 |
-| Perfect Order Booster Box (pokemon) | 127.9 | 170.67 | 150 | +1% | +1% | -3% | 🔴 |
-| Chaos Rising Booster Box (pokemon) | 120 | 167.9 | 165 | +0% | -1% | -5% | 🟡 a ≤10% |
-| Pitch Black Booster Box (pokemon) | 134 | 169.7 | 160 | -0% | +1% | -2% | 🟡 a ≤10% |
-| 30th Celebration Booster Bundle (pokemon) | 40 | 61.04 | 35 | -1% | -2% | -4% | 🔴 |
-| 30th Celebration Elite Trainer Box (pokemon) | 74.98 | 102.36 | 70 | -1% | -4% | -12% | 🔴 |
-| 30th Celebration JP Booster Box (pokemon) | 72.99 | 103.08 | 58 | -1% | -1% | -10% | 🔴 |
-| Temporal Forces Booster Box (pokemon) | 150 | 232.21 | 184 | -2% | -2% | -1% | 🔴 |
-| Journey Together Booster Box (pokemon) | 130 | 182.7 | 165 | +1% | +2% | -1% | 🔴 |
-| Destined Rivals Booster Box (pokemon) | 179.99 | 271.37 | 220 | -0% | +0% | -6% | 🔴 |
-| Chaos Rising Elite Trainer Box (pokemon) | 42.99 | 63.84 | 55 | +0% | +1% | +2% | 🔴 |
-| Perfect Order Elite Trainer Box (pokemon) | 39 | 60.96 | 55 | +0% | +2% | -6% | 🔴 |
-| Pitch Black Elite Trainer Box (pokemon) | 49.8 | 66.21 | 55 | +1% | +2% | +0% | 🔴 |
-| Ascended Heroes Elite Trainer Box (pokemon) | 72 | 113.59 | 75 | -0% | -1% | -10% | 🔴 |
-| Prismatic Evolutions Elite Trainer Box (pokemon) | 90 | 141.81 | 90 | -2% | -2% | +1% | 🔴 |
-| Delta Reign Booster Box (pokemon) | 85 | 164.46 | 150 | +0% | +0% | -5% | 🟡 a ≤10% |
-| Delta Reign Elite Trainer Box (pokemon) | 49.25 | 66.51 | 62 | +1% | +0% | -0% | 🟡 a ≤10% |
-| Delta Reign Booster Bundle (pokemon) | 30 | 34.8 | 33 | +2% | +5% | +3% | 🟡 a ≤10% |
-| Surging Sparks Booster Box (pokemon) | 144.95 | 228.34 | 190 | +1% | -3% | +0% | 🔴 |
-| Worlds Bundle 2026 (riftbound) | 114.95 | 117.93 | 131 | -1% | -8% | -10% | 🟢 en objetivo |
-| K/DA Couture Collection Box (riftbound) | 173 | 178.61 | 182 | +1% | +1% | -8% | 🟢 en objetivo |
-| Worlds Bundle 2025 (riftbound) | 300 | 425.33 | 450 | +0% | -9% | -27% | 🟢 en objetivo |
-| Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | 110 | 113.59 | 120 | -7% | -30% | -55% | 🟢 en objetivo |
-| Nihil Zero JP Booster Box (pokemon) | 36.95 | 54.55 | 45 | -2% | -4% | -1% | 🔴 |
-| Inferno X JP Booster Box (pokemon) | 42.99 | 58.57 | 50 | -5% | -12% | -18% | 🔴 |
-| Radiance Vault (riftbound) | 22.99 | 26.29 | 25 | -0% | -3% | -14% | 🟡 a ≤10% |
-| Unleashed Vault (riftbound) | 74 | 80.09 | 45 | +0% | +3% | +17% | 🔴 |
-| MEGA Dream ex JP Booster Box (pokemon) | 62.9 | 79.05 | 60 | +1% | +2% | -0% | 🔴 |
-| Legacy Vault (riftbound) | 30 | 34.09 | 30 | -3% | -5% | -13% | 🔴 |
-| Spiritforged Case (6x Booster Box) (riftbound) | 597.9 | 744.3 | 575 | +0% | +1% | +3% | 🔴 |
-| Unleashed Case (6x Booster Box) (riftbound) | 593.99 | 695.31 | 575 | +0% | +2% | -10% | 🔴 |
-| Origins Case (6x Booster Box) (riftbound) | 585 | 923.91 | 722 | +0% | +5% | -17% | 🔴 |
-| Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | 750 | 1229.16 | 920 | +0% | -9% | -22% | 🔴 |
-| Aura Seeker JP Booster Box (pokemon) | 49.99 | 46.75 | 45 | -1% | -4% | -48% | 🟡 a ≤10% |
-| Flowing Fists Booster Bundle (pokemon) | 36.9 | 48.99 | 28 | +0% | +0% |  | 🔴 |
-| Gift of the Rift Bundle (riftbound) | 107 | 112.55 | 82 | +11% | +4% | -41% | 🔴 |
-| Packed Amphitheater (Ultimate, Radiance; single foil) (riftbound) | 245 | 290.71 | 195 | +0% | +1% |  | 🔴 |
-| Ahri, Inquisitive (¿Overnumbered #227?, Spiritforged; single foil) (riftbound) | 245 | 293.55 | 240 | +0% | +2% |  | 🔴 |
-| Baron Nashor (Ultimate #238, Unleashed; single foil) (riftbound) | 744.99 | 1321.32 | 880 | +0% | +0% |  | 🔴 |
-| Kennen, Heart of the Tempest (¿Signature #197?, Vendetta; single foil) (riftbound) | 360 | 322.22 | 285 | +0% | -4% |  | 🔴 |
+- Sin día anterior con el que comparar.
+
+## Seguimiento (ordenado por EV anual; detalle en watchlist.md)
+
+| Producto | Tipo | Low | Trend | Δ1d | Δ7d | Δ30d | EV anual | EV prudente | Señal |
+|---|---|---|---|---|---|---|---|---|---|
+| Worlds Bundle 2026 (riftbound) | sellado | 114.95 | 117.93 | -1% | -8% | -10% | +12.4% | +7.0% | 🟡 cerca |
+| Journey Together Booster Box (pokemon) | sellado | 130 | 182.7 | +1% | +2% | -1% | +11.9% | +9.4% | 🟡 cerca |
+| Perfect Order Elite Trainer Box (pokemon) | sellado | 39 | 60.96 | +0% | +2% | -6% | +11.8% | +8.9% | 🟡 cerca |
+| Delta Reign Booster Bundle (pokemon) | sellado | 30 | 34.8 | +2% | +5% | +3% | +11.7% | +8.3% | 🟡 cerca |
+| Radiance Case (6x Booster Box) (riftbound) | sellado | 500.98 | 520.68 | +0% | -6% | -11% | +10.4% | +5.3% | 🟡 cerca |
+| Chaos Rising Elite Trainer Box (pokemon) | sellado | 42.99 | 63.84 | +0% | +1% | +2% | +9.4% | +6.6% | 🔴 no |
+| Radiance Booster Box (riftbound) | sellado | 83 | 94.74 | +0% | +3% | -3% | +7.8% | +3.1% | 🔴 no |
+| Pitch Black Elite Trainer Box (pokemon) | sellado | 49.8 | 66.21 | +1% | +2% | +0% | +7.6% | +4.9% | 🔴 no |
+| Delta Reign Elite Trainer Box (pokemon) | sellado | 49.25 | 66.51 | +1% | +0% | -0% | +7.4% | +4.6% | 🔴 no |
+| Radiance Vault (riftbound) | sellado | 22.99 | 26.29 | -0% | -3% | -14% | +7.3% | +3.1% | 🔴 no |
+| K/DA Couture Collection Box (riftbound) | sellado | 173 | 178.61 | +1% | +1% | -8% | +6.3% | +1.8% | 🔴 no |
+| Ascended Heroes Elite Trainer Box (pokemon) | sellado | 72 | 113.59 | -0% | -1% | -10% | +5.7% | +2.1% | 🔴 no |
+| Delta Reign Booster Box (pokemon) | sellado | 85 | 164.46 | +0% | +0% | -5% | +5.4% | +3.4% | 🔴 no |
+| Chaos Rising Booster Box (pokemon) | sellado | 120 | 167.9 | +0% | -1% | -5% | +4.3% | +2.4% | 🔴 no |
+| Origins Booster Box (riftbound) | sellado | 64.97 | 149.63 | +2% | +3% | -16% | +4.2% | -0.7% | 🔴 no |
+| Pitch Black Booster Box (pokemon) | sellado | 134 | 169.7 | -0% | +1% | -2% | +3.8% | +1.9% | 🔴 no |
+| Perfect Order Booster Box (pokemon) | sellado | 127.9 | 170.67 | +1% | +1% | -3% | +3.5% | +1.6% | 🔴 no |
+| Vendetta Case (6x Booster Box) (riftbound) | sellado | 569 | 617.06 | +0% | -1% | -17% | +1.7% | -3.1% | 🔴 no |
+| Surging Sparks Booster Box (pokemon) | sellado | 144.95 | 228.34 | +1% | -3% | +0% | +0.4% | -1.9% | 🔴 no |
+| Origins Case (6x Booster Box) (riftbound) | sellado | 585 | 923.91 | +0% | +5% | -17% | +0.1% | -4.4% | 🔴 no |
+| Temporal Forces Booster Box (pokemon) | sellado | 150 | 232.21 | -2% | -2% | -1% | -0.5% | -2.7% | 🔴 no |
+| Gift of the Rift Bundle (riftbound) | sellado | 107 | 112.55 | +11% | +4% | -41% | -0.5% | -3.7% | 🔴 no |
+| Ahri, Inquisitive (Overnumbered #227, Spiritforged) (riftbound) | carta | 245 | 293.55 | +0% | +2% |  | -0.6% | -4.2% | 🔴 no |
+| Vendetta Booster Box (riftbound) | sellado | 87 | 113.13 | -1% | -1% | -13% | -1.0% | -5.3% | 🔴 no |
+| MEGA Dream ex JP Booster Box (pokemon) | sellado | 62.9 | 79.05 | +1% | +2% | -0% | -1.4% | -3.8% | 🔴 no |
+| Aura Seeker JP Booster Box (pokemon) | sellado | 49.99 | 46.75 | -1% | -4% | -48% | -1.7% | -3.6% | 🔴 no |
+| Kennen, Heart of the Tempest (Signature #197, Vendetta) (riftbound) | carta | 360 | 322.22 | +0% | -4% |  | -4.1% | -8.5% | 🔴 no |
+| Unleashed Case (6x Booster Box) (riftbound) | sellado | 593.99 | 695.31 | +0% | +2% | -10% | -4.1% | -8.6% | 🔴 no |
+| Legacy Booster Box (riftbound) | sellado | 109.9 | 124.3 | +0% | -0% | -10% | -5.4% | -9.5% | 🔴 no |
+| Nihil Zero JP Booster Box (pokemon) | sellado | 36.95 | 54.55 | -2% | -4% | -1% | -5.6% | -7.5% | 🔴 no |
+| Worlds Bundle 2025 (riftbound) | sellado | 300 | 425.33 | +0% | -9% | -27% | -6.7% | -10.2% | 🔴 no |
+| Packed Amphitheater (Ultimate, Radiance) (riftbound) | carta | 245 | 290.71 | +0% | +1% |  | -7.1% | -10.8% | 🔴 no |
+| Spiritforged Case (6x Booster Box) (riftbound) | sellado | 597.9 | 744.3 | +0% | +1% | +3% | -7.2% | -11.6% | 🔴 no |
+| Destined Rivals Booster Box (pokemon) | sellado | 179.99 | 271.37 | -0% | +0% | -6% | -7.8% | -9.9% | 🔴 no |
+| Unleashed Booster Box (riftbound) | sellado | 92 | 131.01 | -0% | +3% | -6% | -7.8% | -11.8% | 🔴 no |
+| Baron Nashor (Ultimate #238, Unleashed) (riftbound) | carta | 744.99 | 1321.32 | +0% | +0% |  | -8.2% | -11.3% | 🔴 no |
+| Inferno X JP Booster Box (pokemon) | sellado | 42.99 | 58.57 | -5% | -12% | -18% | -8.7% | -10.5% | 🔴 no |
+| Spiritforged Booster Box (riftbound) | sellado | 89.9 | 135.56 | +0% | +2% | +0% | -9.3% | -13.3% | 🔴 no |
+| 30th Celebration Booster Bundle (pokemon) | sellado | 40 | 61.04 | -1% | -2% | -4% | - | - | ⚪ sin escenarios |
+| 30th Celebration Elite Trainer Box (pokemon) | sellado | 74.98 | 102.36 | -1% | -4% | -12% | - | - | ⚪ sin escenarios |
+| 30th Celebration JP Booster Box (pokemon) | sellado | 72.99 | 103.08 | -1% | -1% | -10% | - | - | ⚪ sin escenarios |
+| Prismatic Evolutions Elite Trainer Box (pokemon) | sellado | 90 | 141.81 | -2% | -2% | +1% | - | - | ⚪ sin escenarios |
+| Riftbound x T1 Worlds 2025 Champion Player Bundle (riftbound) | sellado | 110 | 113.59 | -7% | -30% | -55% | - | - | ⚪ sin escenarios |
+| Unleashed Vault (riftbound) | sellado | 74 | 80.09 | +0% | +3% | +17% | - | - | ⚪ sin escenarios |
+| Legacy Vault (riftbound) | sellado | 30 | 34.09 | -3% | -5% | -13% | - | - | ⚪ sin escenarios |
+| Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | sellado | 750 | 1229.16 | +0% | -9% | -22% | - | - | ⚪ sin escenarios |
+| Flowing Fists Booster Bundle (pokemon) | sellado | 36.9 | 48.99 | +0% | +0% |  | - | - | ⚪ sin escenarios |
 
 ## Riftbound: las 40 singles de más valor
 

@@ -1,0 +1,4 @@
+{
+  "_nota": "Compras de Ale. Campos: fecha, juego (riftbound o pokemon), idProduct, nombre, tipo (carta o sellado), unidades, coste_total_eur (con envio). Opcionales: valor_manual_eur (por unidad, para gradeadas) y venta_neta_eur (al vender).",
+  "compras": []
+}

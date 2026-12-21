@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
 """Descarga la guía de precios oficial y pública de Cardmarket (Pokémon y Riftbound),
-guarda una foto diaria en datos/cardmarket/historico/ y genera datos/cardmarket/ultimo.md.
+guarda una foto diaria en datos/cardmarket/historico/, calcula el EV de cada producto vigilado (scripts/ev.py)
+y genera datos/cardmarket/ultimo.md, watchlist.md y cartera.md.
 
 Fuente: https://www.cardmarket.com/Data/Download (archivos públicos que se regeneran cada noche, ~02:45 CET).
 Uso: python3 scripts/cardmarket.py
 """
 import csv, datetime as dt, gzip, json, os, sys, urllib.request
 
+import ev
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, ".cache", "cardmarket")
 HIST = os.path.join(ROOT, "datos", "cardmarket", "historico")
 OUT_MD = os.path.join(ROOT, "datos", "cardmarket", "ultimo.md")
 SEG = os.path.join(ROOT, "datos", "cardmarket", "seguimiento.json")
+CARTERA = os.path.join(ROOT, "datos", "cartera.json")
 BASE = "https://downloads.s3.cardmarket.com/productCatalog"
 JUEGOS = {"pokemon": 6, "riftbound": 22}
 CATS_SELLADO_POKEMON = {"Pokémon Display", "Pokémon Elite Trainer Boxes", "Pokémon Box Set"}
@@ -84,6 +88,7 @@ def main():
 
     # 1) Foto diaria (csv.gz): sellado relevante y singles con trend >= 5 € (Riftbound) o >= 50 € (Pokémon)
     os.makedirs(HIST, exist_ok=True)
+    guia_nueva = not os.path.exists(os.path.join(HIST, f"{fecha}.csv.gz"))
     filas = []
     for juego, (precios, prods) in datos.items():
         for pid, p in prods.items():
@@ -104,20 +109,27 @@ def main():
         w.writerows(sorted(filas, key=lambda r: (r["juego"], r["idProduct"])))
 
     hace = {d: foto_previa(fecha, d) for d in (1, 7, 30)}
-    L = [f"# Cardmarket: guía de precios del {fecha}", "",
+    with open(SEG, encoding="utf-8") as fh:
+        res = ev.evaluar_todo(json.load(fh), datos, hace[7])
+    cambios, comparable = ev.guardar_y_comparar(fecha, res)
+    ev.escribir_watchlist(fecha, res, cambios, comparable, os.path.join(ROOT, "watchlist.md"))
+    with open(CARTERA, encoding="utf-8") as fh:
+        ev.escribir_cartera(fecha, json.load(fh)["compras"], datos, os.path.join(ROOT, "cartera.md"))
+
+    estado = ("Guía nueva: no se había procesado antes." if guia_nueva else
+              "**Guía ya procesada en una ejecución anterior**: los precios y los cambios de señal no son nuevos.")
+    L = [f"# Cardmarket: guía de precios del {fecha}", "", estado, "",
          "Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el precio de referencia; "
          "`low` puede ser engañoso (otros idiomas, mal estado o vendedores con poca reputación).", "",
-         "## Seguimiento", "",
-         "| Producto | Low | Trend | Objetivo | Δ1d | Δ7d | Δ30d | Señal |", "|---|---|---|---|---|---|---|---|"]
-    seg = json.load(open(SEG, encoding="utf-8"))["productos"]
-    for s in seg:
-        precios, _ = datos[s["juego"]]
-        q = precios.get(s["idProduct"], {})
-        t, lo, obj = q.get("trend"), q.get("low"), s["objetivo_eur"]
-        k = (s["juego"], s["idProduct"])
-        senal = "🟢 en objetivo" if t and t <= obj else ("🟡 a ≤10%" if t and t <= obj * 1.10 else "🔴")
-        L.append(f"| {s['nombre']} ({s['juego']}) | {lo or '-'} | {t or '-'} | {obj} | "
-                 f"{pct(t, hace[1].get(k))} | {pct(t, hace[7].get(k))} | {pct(t, hace[30].get(k))} | {senal} |")
+         "## Cambios de señal", ""]
+    L += [f"- {c}" for c in cambios] or ["- Ninguno." if comparable else "- Sin día anterior con el que comparar."]
+    L += ["", "## Seguimiento (ordenado por EV anual; detalle en watchlist.md)", "",
+          "| Producto | Tipo | Low | Trend | Δ1d | Δ7d | Δ30d | EV anual | EV prudente | Señal |", "|---|---|---|---|---|---|---|---|---|---|"]
+    for r in res:
+        t, k = r["trend"], (r["juego"], r["idProduct"])
+        evs = f"{r['ev']:+.1%} | {r['ev_p']:+.1%}" if "ev" in r else "- | -"
+        L.append(f"| {r['nombre']} ({r['juego']}) | {r['tipo']} | {r['low'] or '-'} | {t or '-'} | {pct(t, hace[1].get(k))} | "
+                 f"{pct(t, hace[7].get(k))} | {pct(t, hace[30].get(k))} | {evs} | {r['senal']} |")
 
     # 2a) Riftbound: las 40 singles de más valor, con su variación (sirven para buscar candidatos con EV)
     precios, prods = datos["riftbound"]
