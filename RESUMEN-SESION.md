@@ -18,9 +18,9 @@ El perfil completo (presupuesto ilimitado, idiomas, canales, listón, horizonte)
 
 - **Listón del +15 %/año**: Ale lo bajó desde el 20 % el 13-dic.
 - **Se recomiendan tanto cartas como sellado** (Ale, 21-dic). El 80/20 es orientación para la cartera, no un filtro.
-- **Solo inglés y español, y todo EV con su idioma** (Ale, 21-dic por la noche). Se quitaron los 5 productos japoneses. Riftbound no existe en
-  español. En Pokémon el precio de Cardmarket mezcla idiomas (marcado con `*`). **Aún no hay ningún producto en español con EV**: faltan precios de
-  reventa en español en EUR; cuando los haya, se usa `precio_manual_eur` en `seguimiento.json`.
+- **Idiomas: inglés, español, japonés y chino, y todo EV con su idioma** (Ale, 21-dic por la noche; primero dijo solo inglés y español, y después
+  añadió japonés y chino). Riftbound no existe en español. Con `*`, el precio de Cardmarket mezcla o puede mezclar idiomas. **En chino se siguen 5
+  productos, aún sin EV, y en español no hay ninguno**: faltan precedentes de reventa en EUR. Para el español se usa `precio_manual_eur`.
 - **La mejora 3 no se aplicó porque Ale la rechazó** ("quiero que me recomiendes tanto cartas como sellado"). Consistía en filtrar las cartas
   con precios sin movimiento y buscar ventas reales, también de gradeadas. No aplicarla sin que lo pida.
 - **Escenarios con precedentes en EUR, no de EE. UU.**: el EV anterior era demasiado optimista. Lorcana sets 2-6 están a 0,8-1,2 veces su PVP en

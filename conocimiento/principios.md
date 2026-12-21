@@ -35,7 +35,7 @@ El método completo está en `CLAUDE.md`.
 - Riftbound en Cardmarket (21-dic-2026): Origins va un +17 % sobre su PVP a los 14 meses; Spiritforged +6 % y Unleashed +2 %; Vendetta -12 % y Radiance -26 %. Más precedentes en `aprendizajes.md`.
 
 ## 5. Idiomas y canales
-- Solo inglés y español (Ale, 2026-12-21). Riftbound no existe en español: siempre inglés. Todo EV se da con su idioma.
+- Inglés, español, japonés y chino (Ale, 2026-12-21). Riftbound no existe en español ni en japonés: inglés o chino. Todo EV se da con su idioma.
 - En Pokémon, el precio de Cardmarket mezcla idiomas: antes de recomendar, comprobar el precio real en el idioma recomendado.
 - Canales: Cardmarket, tiendas españolas y europeas, y eBay (gradeadas; con aduanas e IVA del 21 % si es de fuera de la UE). Nada de Wallapop ni Vinted.
 

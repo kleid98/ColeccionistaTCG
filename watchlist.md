@@ -4,7 +4,7 @@ _La genera `scripts/cardmarket.py`: no se edita a mano. Los productos, los escen
 
 - **🟢 comprar**: pasa el +15 %/año incluso en la versión prudente (5 puntos de probabilidad del mejor escenario al peor) y no cae más de un 3 % en 7 días.
 - **Entrada**: trend (o low, si está por encima) + envío. **Comprar hasta**: precio máximo con envío que mantiene el 🟢.
-- **Idioma**: el EV es para la versión en ese idioma (EN = inglés, ES = español). Con **\***, el precio de Cardmarket mezcla idiomas y la versión inglesa puede costar más: comprobar el precio real en ese idioma antes de comprar.
+- **Idioma**: el EV es para la versión en ese idioma (EN = inglés, ES = español, JP = japonés, ZH = chino). Con **\***, el precio de Cardmarket mezcla o puede mezclar idiomas, y el de la versión indicada puede ser otro: comprobar el precio real en ese idioma antes de comprar.
 
 ## Cambios de señal
 
@@ -46,12 +46,16 @@ _La genera `scripts/cardmarket.py`: no se edita a mano. Los productos, los escen
 | Temporal Forces Booster Box (pokemon, 750403) | EN* | 237,21 € | -2 % | -0,5 % | -2,7 % | -38 % | 169,74 € | 🔴 no | baja |  |
 | Gift of the Rift Bundle (riftbound, 917164) | EN | 117,55 € | +4 % | -0,5 % | -3,7 % | -53 % | 82,43 € | 🔴 no | baja |  |
 | Vendetta Booster Box (riftbound, 888358) | EN | 117,13 € | -1 % | -1,0 % | -5,3 % | -65 % | 79,41 € | 🔴 no | media-baja |  |
+| MEGA Dream ex JP Booster Box (pokemon, 858380) | JP* | 83,05 € | +2 % | -1,4 % | -3,8 % | -39 % | 58,09 € | 🔴 no | baja |  |
+| Aura Seeker JP Booster Box (pokemon, 918805) | JP* | 53,99 € | -4 % | -1,7 % | -3,6 % | -35 % | 37,91 € | 🔴 no | media-baja |  |
 | Unleashed Case (6x Booster Box) (riftbound, 879290) | EN | 710,31 € | +2 % | -4,1 % | -8,6 % | -68 % | 449,04 € | 🔴 no | media-baja |  |
 | Legacy Booster Box (riftbound, 917595) | EN | 128,30 € | -0 % | -5,4 % | -9,5 % | -68 % | 79,41 € | 🔴 no | media-baja | Preventa: sale el 29-ene-2027 |
+| Nihil Zero JP Booster Box (pokemon, 864283) | JP* | 58,55 € | -4 % | -5,6 % | -7,5 % | -40 % | 37,91 € | 🔴 no | media-baja |  |
 | Worlds Bundle 2025 (riftbound, 862801) | EN | 430,33 € | -9 % | -6,7 % | -10,2 % | -68 % | 262,26 € | 🔴 no | baja |  |
 | Spiritforged Case (6x Booster Box) (riftbound, 860998) | EN | 759,30 € | +1 % | -7,2 % | -11,6 % | -70 % | 449,04 € | 🔴 no | media-baja |  |
 | Destined Rivals Booster Box (pokemon, 818574) | EN* | 276,37 € | +0 % | -7,8 % | -9,9 % | -47 % | 169,74 € | 🔴 no | baja |  |
 | Unleashed Booster Box (riftbound, 872923) | EN | 135,01 € | +3 % | -7,8 % | -11,8 % | -69 % | 79,41 € | 🔴 no | media-baja |  |
+| Inferno X JP Booster Box (pokemon, 845910) | JP* | 62,57 € | -12 % | -8,7 % | -10,5 % | -44 % | 37,91 € | 🔴 no | media-baja | Reimpresión con envíos en diciembre |
 | Spiritforged Booster Box (riftbound, 860997) | EN | 139,56 € | +2 % | -9,3 % | -13,3 % | -70 % | 79,41 € | 🔴 no | media-baja |  |
 
 ## Solo seguimiento de precio (sin escenarios)
@@ -66,3 +70,9 @@ _La genera `scripts/cardmarket.py`: no se edita a mano. Los productos, los escen
 | Legacy Vault (riftbound, 917596) | EN | 30,00 € | 34,09 € | -5 % |  |
 | Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound, 904026) | EN* | 750,00 € | 1.229,16 € | -9 % | 10.125 copias por idioma (inglés, chino y coreano); cayendo tras la entrega |
 | Flowing Fists Booster Bundle (pokemon, 924646) | EN* | 36,90 € | 48,99 € | +0 % | Sale el 06-feb-2027 |
+| 30th Celebration JP Booster Box (pokemon, 891464) | JP | 72,99 € | 103,08 € | -1 % | Dos reimpresiones: enero y abril de 2027. No antes de mayo |
+| Radiance Booster Box (Chinese, Slim) (riftbound, 926401) | ZH | 50,00 € | 55,00 € | +0 % | Faltan escenarios: buscar precedentes en chino |
+| Vendetta Booster Box (Chinese, Jumbo) (riftbound, 901070) | ZH | 65,89 € | 69,09 € | -5 % | Faltan escenarios: buscar precedentes en chino |
+| 1 Year Anniversary Box (Chinese) (riftbound, 916926) | ZH | 94,00 € | 106,87 € | -6 % | Faltan escenarios: buscar precedentes en chino |
+| Lunar Revel Bundle (riftbound, 873304) | ZH | 120,00 € | 126,47 € | -2 % | De sorteo, PVP 39,99 $; solo salió en chino. Faltan escenarios: buscar precedentes en chino |
+| 30th Celebration Simplified Chinese Booster Box (pokemon, 908934) | ZH | 63,00 € | 64,79 € | -2 % | Faltan escenarios: buscar precedentes en chino |

@@ -36,15 +36,19 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Gift of the Rift Bundle (riftbound) | EN | sellado | 107 | 112.55 | +11% | +4% | -41% | -0.5% | -3.7% | 🔴 no |
 | Ahri, Inquisitive (Overnumbered #227, Spiritforged) (riftbound) | EN* | carta | 245 | 293.55 | +0% | +2% |  | -0.6% | -4.2% | 🔴 no |
 | Vendetta Booster Box (riftbound) | EN | sellado | 87 | 113.13 | -1% | -1% | -13% | -1.0% | -5.3% | 🔴 no |
+| MEGA Dream ex JP Booster Box (pokemon) | JP* | sellado | 62.9 | 79.05 | +1% | +2% | -0% | -1.4% | -3.8% | 🔴 no |
+| Aura Seeker JP Booster Box (pokemon) | JP* | sellado | 49.99 | 46.75 | -1% | -4% | -48% | -1.7% | -3.6% | 🔴 no |
 | Kennen, Heart of the Tempest (Signature #197, Vendetta) (riftbound) | EN* | carta | 360 | 322.22 | +0% | -4% |  | -4.1% | -8.5% | 🔴 no |
 | Unleashed Case (6x Booster Box) (riftbound) | EN | sellado | 593.99 | 695.31 | +0% | +2% | -10% | -4.1% | -8.6% | 🔴 no |
 | Legacy Booster Box (riftbound) | EN | sellado | 109.9 | 124.3 | +0% | -0% | -10% | -5.4% | -9.5% | 🔴 no |
+| Nihil Zero JP Booster Box (pokemon) | JP* | sellado | 36.95 | 54.55 | -2% | -4% | -1% | -5.6% | -7.5% | 🔴 no |
 | Worlds Bundle 2025 (riftbound) | EN | sellado | 300 | 425.33 | +0% | -9% | -27% | -6.7% | -10.2% | 🔴 no |
 | Packed Amphitheater (Ultimate, Radiance) (riftbound) | EN* | carta | 245 | 290.71 | +0% | +1% |  | -7.1% | -10.8% | 🔴 no |
 | Spiritforged Case (6x Booster Box) (riftbound) | EN | sellado | 597.9 | 744.3 | +0% | +1% | +3% | -7.2% | -11.6% | 🔴 no |
 | Destined Rivals Booster Box (pokemon) | EN* | sellado | 179.99 | 271.37 | -0% | +0% | -6% | -7.8% | -9.9% | 🔴 no |
 | Unleashed Booster Box (riftbound) | EN | sellado | 92 | 131.01 | -0% | +3% | -6% | -7.8% | -11.8% | 🔴 no |
 | Baron Nashor (Ultimate #238, Unleashed) (riftbound) | EN* | carta | 744.99 | 1321.32 | +0% | +0% |  | -8.2% | -11.3% | 🔴 no |
+| Inferno X JP Booster Box (pokemon) | JP* | sellado | 42.99 | 58.57 | -5% | -12% | -18% | -8.7% | -10.5% | 🔴 no |
 | Spiritforged Booster Box (riftbound) | EN | sellado | 89.9 | 135.56 | +0% | +2% | +0% | -9.3% | -13.3% | 🔴 no |
 | 30th Celebration Booster Bundle (pokemon) | EN* | sellado | 40 | 61.04 | -1% | -2% | -4% | - | - | ⚪ sin escenarios |
 | 30th Celebration Elite Trainer Box (pokemon) | EN* | sellado | 74.98 | 102.36 | -1% | -4% | -12% | - | - | ⚪ sin escenarios |
@@ -54,6 +58,12 @@ Fuente: guía de precios pública y oficial de Cardmarket (EUR). `trend` es el p
 | Legacy Vault (riftbound) | EN | sellado | 30 | 34.09 | -3% | -5% | -13% | - | - | ⚪ sin escenarios |
 | Riftbound x T1 2025 Worlds Champion Signature Edition (riftbound) | EN* | sellado | 750 | 1229.16 | +0% | -9% | -22% | - | - | ⚪ sin escenarios |
 | Flowing Fists Booster Bundle (pokemon) | EN* | sellado | 36.9 | 48.99 | +0% | +0% |  | - | - | ⚪ sin escenarios |
+| 30th Celebration JP Booster Box (pokemon) | JP | sellado | 72.99 | 103.08 | -1% | -1% | -10% | - | - | ⚪ sin escenarios |
+| Radiance Booster Box (Chinese, Slim) (riftbound) | ZH | sellado | 50 | 55 | +0% | +0% |  | - | - | ⚪ sin escenarios |
+| Vendetta Booster Box (Chinese, Jumbo) (riftbound) | ZH | sellado | 65.89 | 69.09 | +0% | -5% | -13% | - | - | ⚪ sin escenarios |
+| 1 Year Anniversary Box (Chinese) (riftbound) | ZH | sellado | 94 | 106.87 | -2% | -6% | -15% | - | - | ⚪ sin escenarios |
+| Lunar Revel Bundle (riftbound) | ZH | sellado | 120 | 126.47 | +0% | -2% | -11% | - | - | ⚪ sin escenarios |
+| 30th Celebration Simplified Chinese Booster Box (pokemon) | ZH | sellado | 63 | 64.79 | -0% | -2% | -18% | - | - | ⚪ sin escenarios |
 
 ## Riftbound: las 40 singles de más valor
 

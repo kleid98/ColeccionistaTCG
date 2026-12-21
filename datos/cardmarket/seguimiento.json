@@ -1,5 +1,5 @@
 {
-  "_nota": "Productos vigilados. idProduct sale de products_{singles,nonsingles}_<juego>.json. tipo: carta o sellado. idioma (obligatorio): EN o ES, los únicos que compra Ale. Si el precio de Cardmarket no sirve para ese idioma (p. ej. Pokémon en español), poner \"precio_manual_eur\" con el precio de compra real, y la tienda y la fecha en \"nota\". Escenarios: \"esc\" propio, o \"clase\" para compartir los de la clase; formato [probabilidad, precio a 24 meses en EUR, motivo]. Sin ninguno de los dos, solo se sigue el precio. Los precios a 24 meses salen de precedentes en EUR (Cardmarket), no de EE. UU. Cartas gradeadas: \"gradeada\": true. Al cambiar un escenario, poner la fecha en \"revisado\".",
+  "_nota": "Productos vigilados. idProduct sale de products_{singles,nonsingles}_<juego>.json. tipo: carta o sellado. idioma (obligatorio): EN, ES, JP o ZH (inglés, español, japonés o chino), los únicos que compra Ale. mezcla_idiomas: solo si no vale la regla general (el sellado de Riftbound tiene un producto por idioma; el resto mezcla). Si el precio de Cardmarket no sirve para ese idioma (p. ej. Pokémon en español), poner \"precio_manual_eur\" con el precio de compra real, y la tienda y la fecha en \"nota\". Escenarios: \"esc\" propio, o \"clase\" para compartir los de la clase; formato [probabilidad, precio a 24 meses en EUR, motivo]. Sin ninguno de los dos, solo se sigue el precio. Los precios a 24 meses salen de precedentes en EUR (Cardmarket), no de EE. UU. Cartas gradeadas: \"gradeada\": true. Al cambiar un escenario, poner la fecha en \"revisado\".",
   "clases": {
     "rb_display": {"confianza": "media-baja", "envio": 4, "esc": [
       [0.15, 256, "≈2× el PVP (127,99 €): tirada corta y juego en crecimiento, como One Piece sets 2-8 (170-650 € en Cardmarket)"],
@@ -26,7 +26,11 @@
     "pkm_bundle": {"confianza": "media-baja", "envio": 3, "esc": [
       [0.2, 90, "Entre los de 2-2,5 años (49-61 €) y los de 3,5 años (100-142 €)"],
       [0.45, 53, "Bundles con 2-2,5 años hoy: Surging Sparks 49 €, Temporal Forces 53 €, Stellar Crown 61 €"],
-      [0.35, 27, "Vuelve al PVP; Paradox Rift sigue a 36 € tras 3 años"]]}
+      [0.35, 27, "Vuelve al PVP; Paradox Rift sigue a 36 € tras 3 años"]]},
+    "jp_display": {"confianza": "media-baja", "envio": 4, "esc": [
+      [0.2, 82, "Ruler of the Black Flame 83 €, Raging Surf 80 € (3 años)"],
+      [0.45, 60, "Mediana de los sets japoneses normales con 2-4 años (43-83 €)"],
+      [0.35, 38, "Reimpresión de TPC Japón a 5.400 ¥ (≈30 €)"]]}
   },
   "productos": [
     {"juego": "riftbound", "idProduct": 897515, "nombre": "Radiance Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "rb_display", "nota": "Mejor la case si buscas cantidad", "revisado": "2026-12-21"},
@@ -70,6 +74,16 @@
     {"juego": "riftbound", "idProduct": 917383, "nombre": "Packed Amphitheater (Ultimate, Radiance)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 550, "Única Ultimate del set; Baron Nashor subió hasta el mes 3-4"], [0.4, 330, "≈ su precio en EE. UU. (376 $)"], [0.25, 170, "Corrige como Baron Nashor (-45 % desde el máximo)"], [0.15, 90, "El juego pierde fuerza"]], "nota": "Confirmar idioma inglés", "revisado": "2026-12-21"},
     {"juego": "riftbound", "idProduct": 866974, "nombre": "Ahri, Inquisitive (Overnumbered #227, Spiritforged)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 600, "Converge con EE. UU. (529 $ el 09-dic) y el juego crece"], [0.4, 400, "≈ su media de 30 días (370-440 €)"], [0.25, 200, "Sigue la corrección"], [0.15, 100, "El juego pierde fuerza (-65 %)"]], "nota": "Confirmar variante #227 e idioma inglés en la oferta", "revisado": "2026-12-21"},
     {"juego": "riftbound", "idProduct": 884237, "nombre": "Baron Nashor (Ultimate #238, Unleashed)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 2200, "Vuelve hacia el máximo de agosto (2.500-3.300 $)"], [0.4, 1500, "≈ su precio en EE. UU. (1.684 $)"], [0.25, 800, "Sigue la caída"], [0.15, 450, "El juego pierde fuerza"]], "nota": "Trend sin moverse desde el 29-nov: mirar ofertas reales", "revisado": "2026-12-21"},
-    {"juego": "riftbound", "idProduct": 898169, "nombre": "Kennen, Heart of the Tempest (Signature #197, Vendetta)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 800, "Converge con EE. UU. (787-964 $ en diciembre)"], [0.35, 450, "Recupera parte de la caída"], [0.3, 200, "Ban o cambio de metajuego: Riven cayó a la mitad"], [0.15, 100, "El juego pierde fuerza"]], "nota": "Muy jugada: riesgo de ban. Confirmar variante e idioma", "revisado": "2026-12-21"}
+    {"juego": "riftbound", "idProduct": 898169, "nombre": "Kennen, Heart of the Tempest (Signature #197, Vendetta)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 800, "Converge con EE. UU. (787-964 $ en diciembre)"], [0.35, 450, "Recupera parte de la caída"], [0.3, 200, "Ban o cambio de metajuego: Riven cayó a la mitad"], [0.15, 100, "El juego pierde fuerza"]], "nota": "Muy jugada: riesgo de ban. Confirmar variante e idioma", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 891464, "nombre": "30th Celebration JP Booster Box", "idioma": "JP", "tipo": "sellado", "mezcla_idiomas": false, "nota": "Dos reimpresiones: enero y abril de 2027. No antes de mayo", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 864283, "nombre": "Nihil Zero JP Booster Box", "idioma": "JP", "tipo": "sellado", "clase": "jp_display", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 845910, "nombre": "Inferno X JP Booster Box", "idioma": "JP", "tipo": "sellado", "clase": "jp_display", "nota": "Reimpresión con envíos en diciembre", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 858380, "nombre": "MEGA Dream ex JP Booster Box", "idioma": "JP", "tipo": "sellado", "envio": 4, "confianza": "baja", "esc": [[0.2, 140, "VSTAR Universe 140 € (4 años)"], [0.45, 90, "Shiny Treasure 91 € (3 años), Terastal Festival 87 € (2 años)"], [0.35, 55, "Reimpresión"]], "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 918805, "nombre": "Aura Seeker JP Booster Box", "idioma": "JP", "tipo": "sellado", "clase": "jp_display", "revisado": "2026-12-21"},
+    {"juego": "riftbound", "idProduct": 926401, "nombre": "Radiance Booster Box (Chinese, Slim)", "idioma": "ZH", "tipo": "sellado", "nota": "Faltan escenarios: buscar precedentes en chino", "revisado": "2026-12-21"},
+    {"juego": "riftbound", "idProduct": 901070, "nombre": "Vendetta Booster Box (Chinese, Jumbo)", "idioma": "ZH", "tipo": "sellado", "nota": "Faltan escenarios: buscar precedentes en chino", "revisado": "2026-12-21"},
+    {"juego": "riftbound", "idProduct": 916926, "nombre": "1 Year Anniversary Box (Chinese)", "idioma": "ZH", "tipo": "sellado", "nota": "Faltan escenarios: buscar precedentes en chino", "revisado": "2026-12-21"},
+    {"juego": "riftbound", "idProduct": 873304, "nombre": "Lunar Revel Bundle", "idioma": "ZH", "tipo": "sellado", "nota": "De sorteo, PVP 39,99 $; solo salió en chino. Faltan escenarios: buscar precedentes en chino", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 908934, "nombre": "30th Celebration Simplified Chinese Booster Box", "idioma": "ZH", "tipo": "sellado", "mezcla_idiomas": false, "nota": "Faltan escenarios: buscar precedentes en chino", "revisado": "2026-12-21"}
   ]
 }

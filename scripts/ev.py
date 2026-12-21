@@ -15,19 +15,18 @@ CAIDA_7D = -0.03      # si cae más que esto en 7 días, se espera (principios.m
 TRASPASO = 0.05       # prueba de prudencia: 5 puntos de probabilidad del mejor escenario al peor
 COSTE_VENTA, COSTE_VENTA_BARATA, UMBRAL_BARATA = 0.08, 0.15, 100
 RIESGO_ESTADO = 0.07  # cartas sin gradear
-IDIOMAS = ("EN", "ES")  # los únicos que compra Ale
+IDIOMAS = ("EN", "ES", "JP", "ZH")  # los únicos que compra Ale
 
 COMPRAR, ESPERAR, CERCA_S, NO, SIN = "🟢 comprar", "🟠 pasa, pero cae: esperar", "🟡 cerca", "🔴 no", "⚪ sin escenarios"
 
 
 def idioma(p):
-    """Idioma al que se refiere el EV. Lleva * si el precio de Cardmarket mezcla idiomas: solo el sellado de Riftbound
-    tiene un producto aparte para cada uno (excepciones: "mezcla_idiomas": true)."""
+    """Idioma al que se refiere el EV. Lleva * si el precio de Cardmarket mezcla (o puede mezclar) idiomas: por
+    regla general, solo el sellado de Riftbound tiene un producto por idioma. "mezcla_idiomas" marca las excepciones."""
     if p.get("idioma") not in IDIOMAS:
         raise ValueError(f"{p['nombre']}: falta el idioma o no es uno de {IDIOMAS}")
-    propio = p.get("precio_manual_eur") or (
-        p["juego"] == "riftbound" and p["tipo"] == "sellado" and not p.get("mezcla_idiomas"))
-    return p["idioma"] + ("" if propio else "*")
+    mezcla = p.get("mezcla_idiomas", not (p["juego"] == "riftbound" and p["tipo"] == "sellado"))
+    return p["idioma"] + ("*" if mezcla and not p.get("precio_manual_eur") else "")
 
 
 def anual(ev24):
@@ -127,8 +126,8 @@ def escribir_watchlist(fecha, res, cambios, comparable, ruta):
          f"- **🟢 comprar**: pasa el +{LISTON * 100:.0f} %/año incluso en la versión prudente (5 puntos de probabilidad del mejor "
          "escenario al peor) y no cae más de un 3 % en 7 días.",
          "- **Entrada**: trend (o low, si está por encima) + envío. **Comprar hasta**: precio máximo con envío que mantiene el 🟢.",
-         "- **Idioma**: el EV es para la versión en ese idioma (EN = inglés, ES = español). Con **\\***, el precio de Cardmarket mezcla "
-         "idiomas y la versión inglesa puede costar más: comprobar el precio real en ese idioma antes de comprar.", ""]
+         "- **Idioma**: el EV es para la versión en ese idioma (EN = inglés, ES = español, JP = japonés, ZH = chino). Con **\\***, el "
+         "precio de Cardmarket mezcla o puede mezclar idiomas, y el de la versión indicada puede ser otro: comprobar el precio real en ese idioma antes de comprar.", ""]
     L += ["## Cambios de señal", ""]
     L += [f"- {c}" for c in cambios] or ["- Ninguno." if comparable else "- Primer día con este cálculo: no hay con qué comparar."]
     for tipo, titulo in (("carta", "Cartas"), ("sellado", "Sellado")):
