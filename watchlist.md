@@ -492,3 +492,19 @@ Escenarios sin cambios; solo cambia C.
 | Worlds Bundle 2025 (id 862801) | 425,33 € | +6,7 % | 🔴 | -9 % 7d |
 | Origins Case (id 848377) | 923,91 € | +1,8 % | 🔴 | +14 % 7d; EE. UU. 973 $ |
 | T1 Signature Edition (id del seguimiento) | 1.229,16 € (low 850) | n/c | 🔴 | -18 % en el día; EE. UU. -17,6 % 7d; esperar |
+
+## Actualización 2026-12-21 (Cardmarket, EUR, trend; guía nueva del 21-dic; listón +15 %)
+Escenarios sin cambios; solo cambia C. La Radiance case tiene ahora el low (500,98 €) por debajo del trend, así que la entrada es el trend + envío (535,7 €).
+
+| Producto | Trend | EV anual | Estado | Nota |
+|---|---|---|---|---|
+| Radiance Case (id 897516) | 520,68 € (low 500,98) | +19,6 % | 🟢 escalonar | -6 % 7d (0 % en el día; EE. UU. plano): un tercio ahora (≤536 € entregada) |
+| K/DA Couture Collection Box (id 920098) | 178,61 € (low 173) | +16,1 % | 🟢 baja confianza | Máximo para +15 %: 187 € entregada |
+| Worlds Bundle 2026 (id 922931) | 117,93 € (low 114,95) | +21,1 % | 🟡 bloqueado §2 | -8 % 7d; sigue cayendo (EE. UU. -7,9 %) |
+| Vendetta Case (id 888359) | 617,06 € (low 569) | +15,1 % al low / +10,7 % a trend | 🟡 casi | -1 % 7d; ya plana |
+| Radiance Display (id 897515) | 94,74 € (low 83) | +13,7 % | 🟡 casi | Mejor la case |
+| Delta Reign Booster Bundle (id 903945) | 34,80 € | +12,7 % | 🟡 casi | +5 % 7d |
+| Delta Reign ETB (id 903955) | 66,51 € | +11,7 % | 🟡 casi | |
+| Worlds Bundle 2025 (id 862801) | 425,33 € | +6,7 % | 🔴 | -9 % 7d |
+| Origins Case (id 848377) | 923,91 € | +1,8 % | 🔴 | +5 % 7d |
+| T1 Signature Edition | 1.229,16 € (low 750) | n/c | 🔴 | -9 % 7d; esperar |
