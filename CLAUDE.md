@@ -14,7 +14,7 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
 | Cartas y sellado | **Recomendar tanto cartas como sellado** (2026-12-21). El 80/20 (cartas/sellado) es solo una orientación para la cartera, no un filtro |
 | Estado | Gradeadas (PSA, CGC o Beckett) y sin gradear. Sin gradear: solo vendedores fiables con fotos claras, y el riesgo de estado se descuenta del EV |
 | Juegos | Riftbound primero y con más detalle, pero sin descartar nada de Pokémon |
-| Idiomas | Riftbound: **solo inglés**. Pokémon: **inglés y japonés**. Otros, solo si la carta tiene un mercado propio muy claro |
+| Idiomas | **Solo inglés y español** (Ale, 2026-12-21); nada de japonés, francés ni otros. Riftbound no se imprime en español, así que ahí es siempre inglés. **Todo EV que se dé lleva su idioma** |
 | Horizonte del EV | **24 meses** |
 | Listón (bajado del 20 % al 15 % el 2026-12-13) | **≥ +15 %/año de rentabilidad esperada neta** (≈ +32 % en 24 meses, ya descontados comisiones, envío e impuestos), y tiene que aguantar la prueba de prudencia (ver método) |
 | Canales | Cardmarket (principal), tiendas españolas y europeas (sellado), eBay (gradeadas; sumar aduanas e IVA si la compra es de fuera de la UE). **Nada de Wallapop ni Vinted** |
@@ -45,6 +45,8 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
    (Riftbound primero, pero también Pokémon; salen de `ultimo.md`, de las noticias o de tiendas). A los que tengan sentido, ponerles escenarios
    en `seguimiento.json`. Si se descarta uno, decir por qué en una línea del informe.
    El `idProduct` se busca en `.cache/cardmarket/productList_products_{singles,nonsingles}_<6|22>.json`.
+   Todo producto lleva `"idioma": "EN"` o `"ES"`. Si un producto de Pokémon se estudia en español, va en una entrada propia, con el precio real de
+   una tienda en `precio_manual_eur` y escenarios basados en precios de reventa **en español**: no valen los del inglés.
 5. **Revisar escenarios** cuando haya un motivo (noticia, reimpresión, ban, precedente nuevo) y, como mínimo, los que lleven más de 30 días sin
    tocarse (`revisado`). No cambiarlos solo porque se mueva el precio, y **nunca para que algo pase el listón**. Explicar cada cambio en el informe.
 6. **Volver a ejecutar el script** si se ha tocado `seguimiento.json`. El EV que se publica es siempre el del script, nunca uno calculado a mano.
@@ -55,10 +57,10 @@ superen el listón. Ale decide qué compra y cuándo vende; aquí no se planific
    resultado del día, candidatos nuevos estudiados y lo aprendido. No copiar tablas que ya están en `watchlist.md`.
 10. **Commit y push** a la rama `main` (`git push -u origin main`), con el mensaje `Informe diario AAAA-MM-DD`.
 11. **Mensaje final** (es lo que le llega a Ale en la notificación). La primera línea es una de estas:
-    - Si algo pasa a 🟢: `COMPRAR: <producto> hasta <precio> €. EV +<x> %/año (peor caso <y> %).`
-    - Si algo deja de estar en 🟢: `YA NO COMPRAR: <producto>, <motivo en pocas palabras>.`
+    - Si algo pasa a 🟢: `COMPRAR: <producto> (<inglés o español>) hasta <precio> €. EV +<x> %/año (peor caso <y> %).`
+    - Si algo deja de estar en 🟢: `YA NO COMPRAR: <producto> (<idioma>), <motivo en pocas palabras>.`
     - Si hay una noticia que afecta a su cartera o a un producto 🟢 o 🟡: `OJO: <noticia y qué implica>.`
-    - Si no: `Sin cambios. Carta más cerca: <carta> (<x> %/año). Sellado más cerca: <producto> (<y> %/año).`
+    - Si no: `Sin cambios. Carta más cerca: <carta> (<idioma>, <x> %/año). Sellado más cerca: <producto> (<idioma>, <y> %/año).`
 
     En el último caso, **el mensaje acaba ahí**. En los demás, 3-5 líneas breves con el motivo, el riesgo principal y las demás novedades.
 
@@ -96,7 +98,7 @@ para valorar el sellado: si EV de apertura/precio es ≥ 1, el precio del sellad
 ## Comprar (🟢)
 ### Cartas
 ### Sellado
-(para cada una: hasta qué precio, EV, peor caso, tabla de escenarios, tesis, riesgo principal y catalizadores. Si no hay, decirlo)
+(para cada una: idioma, hasta qué precio, EV, peor caso, tabla de escenarios, tesis, riesgo principal y catalizadores. Si no hay, decirlo)
 ## Cambios desde ayer (señales y escenarios, con su motivo)
 ## Candidatos nuevos estudiados (al menos 2 cartas y 2 sellados)
 ## Noticias de Riftbound y Pokémon (solo si cambian algo)
@@ -107,7 +109,7 @@ para valorar el sellado: si EV de apertura/precio es ≥ 1, el precio del sellad
 
 ## Cuando Ale comunica una compra o una venta
 
-Añadirla a `datos/cartera.json` (en una venta, rellenar `venta_neta_eur`), ejecutar el script y hacer commit. Si falta el precio o la cantidad, preguntar.
+Añadirla a `datos/cartera.json` (en una venta, rellenar `venta_neta_eur`), ejecutar el script y hacer commit. Si falta el precio, la cantidad o el idioma, preguntar.
 
 ## Resumen semanal (domingos)
 
@@ -120,14 +122,15 @@ Lo escribe otra tarea programada en `informes/semana-AAAA-Www.md`: las cartas y 
 - **Cardmarket**: la web bloquea los accesos automáticos (403), así que **no se intenta saltar ese bloqueo** (nada de suplantar un navegador ni de scraping).
   Se usan solo los archivos oficiales de https://www.cardmarket.com/Data/Download, que trae `scripts/cardmarket.py`
   (`downloads.s3.cardmarket.com/productCatalog/...`, juego 6 = Pokémon y 22 = Riftbound).
-  Limitaciones: el precio no distingue idioma ni estado (salvo los productos que Cardmarket separa por idioma); el sellado no trae avg7 ni avg30
+  Limitaciones: el precio no distingue idioma ni estado (salvo los productos que Cardmarket separa por idioma: el
+  sellado de Riftbound sí; el de Pokémon mezcla inglés, español y otros occidentales, y la watchlist lo marca con `*`); el sellado no trae avg7 ni avg30
   (por eso guardamos histórico propio); `low` puede ser de vendedores poco fiables (la referencia es `trend`);
   y los nombres de las singles se repiten entre variantes (Overnumbered, Alt Art...), así que hay que identificarlas por `idProduct`.
   La API de Cardmarket está cerrada a nuevas solicitudes (2026); se volverá a evaluar cuando salga la API 3.0.
 - Riftbound: riftwatch.gg (precios y contenido de sobres), riftcompare.com, nerdsnack.com, tcgcompare.com,
   pricecharting.com/game/riftbound-*, riftbound.gg, y los anuncios oficiales de Riot.
 - Pokémon: pokemonpricetracker.com/sets (EV por caja), pricecharting.com, tcgplayer.com, pokebeach.com, icv2.com,
-  samuraiswordtokyo.com (mercado japonés), thepricedex.com (tasas de apertura), y la población de PSA y CGC.
+  thepricedex.com (tasas de apertura), y la población de PSA y CGC.
 - Gradeadas: PriceCharting (ventas por nota), 130point.com (ventas de eBay).
 - Datos de EE. UU. (TCGplayer, PriceCharting): convertirlos a EUR y marcarlos como "USA".
 - Desconfiar de blogs autogenerados (p. ej. "cardcenteringtool" con 10 posts contradictorios por mes).

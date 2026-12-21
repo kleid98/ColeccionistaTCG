@@ -7,7 +7,7 @@ import csv, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST_EV = os.path.join(ROOT, "datos", "ev_historico.csv")
-CAMPOS = ["fecha", "juego", "idProduct", "nombre", "tipo", "C", "ev_anual", "ev_prudente", "peor", "senal"]
+CAMPOS = ["fecha", "juego", "idProduct", "idioma", "nombre", "tipo", "C", "ev_anual", "ev_prudente", "peor", "senal"]
 
 LISTON = 0.15         # rentabilidad anual neta mínima
 CERCA = 0.10          # a partir de aquí, "cerca"
@@ -15,8 +15,19 @@ CAIDA_7D = -0.03      # si cae más que esto en 7 días, se espera (principios.m
 TRASPASO = 0.05       # prueba de prudencia: 5 puntos de probabilidad del mejor escenario al peor
 COSTE_VENTA, COSTE_VENTA_BARATA, UMBRAL_BARATA = 0.08, 0.15, 100
 RIESGO_ESTADO = 0.07  # cartas sin gradear
+IDIOMAS = ("EN", "ES")  # los únicos que compra Ale
 
 COMPRAR, ESPERAR, CERCA_S, NO, SIN = "🟢 comprar", "🟠 pasa, pero cae: esperar", "🟡 cerca", "🔴 no", "⚪ sin escenarios"
+
+
+def idioma(p):
+    """Idioma al que se refiere el EV. Lleva * si el precio de Cardmarket mezcla idiomas: solo el sellado de Riftbound
+    tiene un producto aparte para cada uno (excepciones: "mezcla_idiomas": true)."""
+    if p.get("idioma") not in IDIOMAS:
+        raise ValueError(f"{p['nombre']}: falta el idioma o no es uno de {IDIOMAS}")
+    propio = p.get("precio_manual_eur") or (
+        p["juego"] == "riftbound" and p["tipo"] == "sellado" and not p.get("mezcla_idiomas"))
+    return p["idioma"] + ("" if propio else "*")
 
 
 def anual(ev24):
@@ -40,8 +51,10 @@ def prudente(esc):
 
 def evaluar(p, clases, q, d7):
     """p = producto del seguimiento, q = precios de Cardmarket, d7 = variación a 7 días (o None)."""
+    if p.get("precio_manual_eur"):  # precio real de ese idioma: el de Cardmarket no sirve, ni su variación
+        q, d7 = {"trend": p["precio_manual_eur"]}, None
     trend, low = q.get("trend"), q.get("low")
-    r = {**p, "trend": trend, "low": low, "d7": d7, "senal": SIN}
+    r = {**p, "idioma_txt": idioma(p), "trend": trend, "low": low, "d7": d7, "senal": SIN}
     base = clases.get(p.get("clase"), {})
     esc = p.get("esc") or base.get("esc")
     r["confianza"] = p.get("confianza") or base.get("confianza", "baja")
@@ -81,15 +94,15 @@ def guardar_y_comparar(fecha, res):
         with open(HIST_EV, encoding="utf-8") as fh:
             filas = [f for f in csv.DictReader(fh) if f["fecha"] != str(fecha)]
     previas = [f["fecha"] for f in filas if f["fecha"] < str(fecha)]
-    ant = {(f["juego"], f["idProduct"]): f for f in filas if previas and f["fecha"] == max(previas)}
+    ant = {(f["juego"], f["idProduct"], f["idioma"]): f for f in filas if previas and f["fecha"] == max(previas)}
     cambios = []
     for r in res:
         if "ev" not in r:
             continue
-        a = ant.get((r["juego"], str(r["idProduct"])))
+        a = ant.get((r["juego"], str(r["idProduct"]), r["idioma"]))
         if ant and (a["senal"] != r["senal"] if a else r["senal"] != NO):
-            cambios.append(f"{r['nombre']} ({r['tipo']}): {a['senal'] if a else 'nuevo'} → {r['senal']} (EV {_pct(r['ev'], 1)}/año)")
-        filas.append({"fecha": str(fecha), "juego": r["juego"], "idProduct": r["idProduct"], "nombre": r["nombre"],
+            cambios.append(f"{r['nombre']} ({r['tipo']}, {r['idioma_txt']}): {a['senal'] if a else 'nuevo'} → {r['senal']} (EV {_pct(r['ev'], 1)}/año)")
+        filas.append({"fecha": str(fecha), "juego": r["juego"], "idProduct": r["idProduct"], "idioma": r["idioma"], "nombre": r["nombre"],
                       "tipo": r["tipo"], "C": round(r["C"], 2), "ev_anual": round(r["ev"], 4),
                       "ev_prudente": round(r["ev_p"], 4), "peor": round(r["peor"], 4), "senal": r["senal"]})
     with open(HIST_EV, "w", newline="", encoding="utf-8") as fh:
@@ -113,19 +126,21 @@ def escribir_watchlist(fecha, res, cambios, comparable, ruta):
          "`datos/cardmarket/seguimiento.json`._", "",
          f"- **🟢 comprar**: pasa el +{LISTON * 100:.0f} %/año incluso en la versión prudente (5 puntos de probabilidad del mejor "
          "escenario al peor) y no cae más de un 3 % en 7 días.",
-         "- **Entrada**: trend (o low, si está por encima) + envío. **Comprar hasta**: precio máximo con envío que mantiene el 🟢.", ""]
+         "- **Entrada**: trend (o low, si está por encima) + envío. **Comprar hasta**: precio máximo con envío que mantiene el 🟢.",
+         "- **Idioma**: el EV es para la versión en ese idioma (EN = inglés, ES = español). Con **\\***, el precio de Cardmarket mezcla "
+         "idiomas y la versión inglesa puede costar más: comprobar el precio real en ese idioma antes de comprar.", ""]
     L += ["## Cambios de señal", ""]
     L += [f"- {c}" for c in cambios] or ["- Ninguno." if comparable else "- Primer día con este cálculo: no hay con qué comparar."]
     for tipo, titulo in (("carta", "Cartas"), ("sellado", "Sellado")):
         L += ["", f"## {titulo}", "",
-              "| Producto | Entrada | Δ7d | EV anual | EV prudente | Peor caso | Comprar hasta | Señal | Confianza | Nota |",
-              "|---|---|---|---|---|---|---|---|---|---|"]
+              "| Producto | Idioma | Entrada | Δ7d | EV anual | EV prudente | Peor caso | Comprar hasta | Señal | Confianza | Nota |",
+              "|---|---|---|---|---|---|---|---|---|---|---|"]
         for r in res:
             if r["tipo"] == tipo and "ev" in r:
-                L.append(f"| {r['nombre']} ({r['juego']}, {r['idProduct']}) | {_eur(r['C'])} | {_pct(r['d7'])} | {_pct(r['ev'], 1)} | "
+                L.append(f"| {r['nombre']} ({r['juego']}, {r['idProduct']}) | {r['idioma_txt']} | {_eur(r['C'])} | {_pct(r['d7'])} | {_pct(r['ev'], 1)} | "
                          f"{_pct(r['ev_p'], 1)} | {_pct(r['peor'])} | {_eur(r['maximo'])} | {r['senal']} | {r['confianza']} | {r.get('nota', '')} |")
-    L += ["", "## Solo seguimiento de precio (sin escenarios)", "", "| Producto | Low | Trend | Δ7d | Nota |", "|---|---|---|---|---|"]
-    L += [f"| {r['nombre']} ({r['juego']}, {r['idProduct']}) | {_eur(r['low'])} | {_eur(r['trend'])} | {_pct(r['d7'])} | {r.get('nota', '')} |"
+    L += ["", "## Solo seguimiento de precio (sin escenarios)", "", "| Producto | Idioma | Low | Trend | Δ7d | Nota |", "|---|---|---|---|---|---|"]
+    L += [f"| {r['nombre']} ({r['juego']}, {r['idProduct']}) | {r['idioma_txt']} | {_eur(r['low'])} | {_eur(r['trend'])} | {_pct(r['d7'])} | {r.get('nota', '')} |"
           for r in res if "ev" not in r]
     with open(ruta, "w", encoding="utf-8") as fh:
         fh.write("\n".join(L) + "\n")

@@ -23,8 +23,8 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 
 - **Los precios de EE. UU. inflan los escenarios**: Lorcana sets 2-6 están a 0,8-1,2× el PVP en EE. UU. y a ≈0,6× en Cardmarket. Vendemos en Europa: los escenarios van con precios en EUR.
 - El éxito de One Piece vino de la escasez de cajas inglesas en 2023. Riot imprime en abundancia y reimprime Origins: no subir el escenario muy bueno sin datos de tirada corta.
-- **Pokémon inglés**: displays con 2-4 años a 196-293 € (mediana ≈235); ETB normales a 74-210 € (mediana ≈100); bundles de 2-2,5 años a 49-61 €. Ojo: son precios tras un periodo muy alcista.
-- **Pokémon japonés**: los sets normales se estancan en 43-83 € tras el primer año porque TPC Japón reimprime. Los especiales suben más, despacio (Terastal Festival 87 €, Shiny Treasure 91 €, VSTAR Universe 140 €).
+- **Pokémon en español**: parece valer menos que en inglés (una display de Surging Sparks, 219 $ frente a 254 $ del mismo vendedor de eBay; un solo dato, 21-dic-2026). Falta un precedente de reventa en EUR.
+- **Pokémon (Cardmarket, mezcla idiomas occidentales)**: displays con 2-4 años a 196-293 € (mediana ≈235); ETB normales a 74-210 € (mediana ≈100); bundles de 2-2,5 años a 49-61 €. Ojo: son precios tras un periodo muy alcista.
 
 ## Riftbound: oferta y producto
 - Display de 24 sobres; PVP 127,99 €. Vault: PVP 34,99 $. Los mazos preconstruidos no se revalorizan.
@@ -32,6 +32,7 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - Promete no reimprimir una Overnumbered con el mismo arte y marco; no aclara si las nuevas tiradas de Origins traen las mismas.
 - Overnumbered: ~1 cada 3 displays (Origins y Radiance), ~1 cada 2 en Vendetta (muestra pequeña). 1 de cada 10 es Signature. Ultimate: 1 de cada 4.000 sobres.
 - EV de apertura de Radiance: 0,65-0,9 del precio de la display (muestra pequeña). No pone suelo.
+- **Riftbound no existe en español**: Riot no lo ha anunciado, y en agosto de 2026 dijo que pausaba los idiomas nuevos (collexstash.com, dic-2026; sin confirmar en Riot).
 - Desde Radiance salen también en francés: el precio de las cartas en Cardmarket mezcla idiomas.
 - En Cardmarket la case sale más barata por display que la display suelta (salvo Origins); en EE. UU. es al revés.
 - El precio del primer mes no anticipa el posterior: Unleashed subió un 37 % después y Vendetta bajó un 36 %.
@@ -54,9 +55,7 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - Gradear para revender no compensa: PSA Frankfurt cuesta unos 50 € por carta (hasta 900 € de valor), más envíos y el 13 % de eBay.
 
 ## Pokémon: calendario
-- Flowing Fists (EN): 06-feb-2027. MEGA x MEGA Parade (JP, high-class): 19-feb-2027. Pokémon Day Collection: 29-ene-2027.
-- 30th Celebration JP: dos reimpresiones, con envíos en enero y abril de 2027. No entra antes de mayo.
-- Inferno X JP: reimpresión enviada en diciembre de 2026. En Japón el sobre sube de 200 a 230 yenes en mayo de 2027.
+- Flowing Fists (EN): 06-feb-2027. Pokémon Day Collection: 29-ene-2027.
 
 ## Compras fuera de la UE
 - 21 % de IVA siempre. Hasta 150 €: además 3 € por partida arancelaria (hasta el 01-jul-2028) y la gestión del transportista (~5-15 €). Por encima: arancel de la partida (0-2,7 %).

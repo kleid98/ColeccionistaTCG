@@ -18,6 +18,9 @@ El perfil completo (presupuesto ilimitado, idiomas, canales, listón, horizonte)
 
 - **Listón del +15 %/año**: Ale lo bajó desde el 20 % el 13-dic.
 - **Se recomiendan tanto cartas como sellado** (Ale, 21-dic). El 80/20 es orientación para la cartera, no un filtro.
+- **Solo inglés y español, y todo EV con su idioma** (Ale, 21-dic por la noche). Se quitaron los 5 productos japoneses. Riftbound no existe en
+  español. En Pokémon el precio de Cardmarket mezcla idiomas (marcado con `*`). **Aún no hay ningún producto en español con EV**: faltan precios de
+  reventa en español en EUR; cuando los haya, se usa `precio_manual_eur` en `seguimiento.json`.
 - **La mejora 3 no se aplicó porque Ale la rechazó** ("quiero que me recomiendes tanto cartas como sellado"). Consistía en filtrar las cartas
   con precios sin movimiento y buscar ventas reales, también de gradeadas. No aplicarla sin que lo pida.
 - **Escenarios con precedentes en EUR, no de EE. UU.**: el EV anterior era demasiado optimista. Lorcana sets 2-6 están a 0,8-1,2 veces su PVP en
@@ -47,7 +50,7 @@ El perfil completo (presupuesto ilimitado, idiomas, canales, listón, horizonte)
 | Coleccionista TCG diario | `trig_01UJnNhHQMAUYuXJGVmyaS75` | Cada día, 8:37 |
 | Resumen semanal TCG | `trig_01BjwN9fDHtFKd7mMojuE7KC` | Domingos, 10:42 |
 
-Sus instrucciones remiten a `CLAUDE.md`: para cambiar la rutina, basta con cambiar ese archivo. Cada ejecución empieza una sesión nueva.
+Sus instrucciones remiten a `CLAUDE.md` (la diaria aún tenía el texto viejo del 20 %; corregida el 21-dic por la noche): para cambiar la rutina, basta con cambiar ese archivo. Cada ejecución empieza una sesión nueva.
 
 ## 4. Configuración y credenciales
 
@@ -58,7 +61,7 @@ añadiéndolo a cada tarea en claude.ai/code/routines.
 
 1. **Comprobar la ejecución del 22-dic**: que haya un `informes/2026-12-22.md`, que se haya subido a `main`, que haya estudiado 2 cartas y 2 productos
    sellados nuevos, y que el mensaje siga el formato nuevo.
-2. **Saber si Ale ha comprado algo**: se le ha preguntado dos veces y aún no ha contestado. Hacen falta producto, cantidad, fecha y precio total con envío.
+2. **Saber si Ale ha comprado algo**: se le ha preguntado dos veces y aún no ha contestado. Hacen falta producto, idioma, cantidad, fecha y precio total con envío.
 3. **Ampliar las cartas con escenarios**: solo hay 4, todas de Riftbound y ninguna de Pokémon. Lo irá haciendo la rutina.
 4. **Mediados de marzo de 2027**: primera revisión útil de las predicciones.
 

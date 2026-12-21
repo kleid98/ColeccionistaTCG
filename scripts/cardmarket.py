@@ -124,11 +124,11 @@ def main():
          "## Cambios de señal", ""]
     L += [f"- {c}" for c in cambios] or ["- Ninguno." if comparable else "- Sin día anterior con el que comparar."]
     L += ["", "## Seguimiento (ordenado por EV anual; detalle en watchlist.md)", "",
-          "| Producto | Tipo | Low | Trend | Δ1d | Δ7d | Δ30d | EV anual | EV prudente | Señal |", "|---|---|---|---|---|---|---|---|---|---|"]
+          "| Producto | Idioma | Tipo | Low | Trend | Δ1d | Δ7d | Δ30d | EV anual | EV prudente | Señal |", "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in res:
         t, k = r["trend"], (r["juego"], r["idProduct"])
         evs = f"{r['ev']:+.1%} | {r['ev_p']:+.1%}" if "ev" in r else "- | -"
-        L.append(f"| {r['nombre']} ({r['juego']}) | {r['tipo']} | {r['low'] or '-'} | {t or '-'} | {pct(t, hace[1].get(k))} | "
+        L.append(f"| {r['nombre']} ({r['juego']}) | {r['idioma_txt']} | {r['tipo']} | {r['low'] or '-'} | {t or '-'} | {pct(t, hace[1].get(k))} | "
                  f"{pct(t, hace[7].get(k))} | {pct(t, hace[30].get(k))} | {evs} | {r['senal']} |")
 
     # 2a) Riftbound: las 40 singles de más valor, con su variación (sirven para buscar candidatos con EV)
