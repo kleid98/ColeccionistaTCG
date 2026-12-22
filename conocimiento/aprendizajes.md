@@ -26,9 +26,10 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - **Pokémon en español**: parece valer menos que en inglés (una display de Surging Sparks, 219 $ frente a 254 $ del mismo vendedor de eBay; un solo dato, 21-dic-2026). Falta un precedente de reventa en EUR.
 - **Pokémon japonés**: los sets normales se estancan en 43-83 € tras el primer año porque TPC Japón reimprime. Los especiales suben más, despacio (Terastal Festival 87 €, Shiny Treasure 91 €, VSTAR Universe 140 €).
 - **Pokémon (Cardmarket, mezcla idiomas occidentales)**: displays con 2-4 años a 196-293 € (mediana ≈235); ETB normales a 74-210 € (mediana ≈100); bundles de 2-2,5 años a 49-61 €. Ojo: son precios tras un periodo muy alcista.
+- **Bundles de sets especiales** (Cardmarket, 22-dic-2026): 151 a 130 € y Paldean Fates a 127 € (~3 años), Prismatic Evolutions a 78 € (2 años), Black Bolt y White Flare a 65-70 € (1,5 años). El de 30th Celebration ya cotiza a 61 € (PVP 26,94 $), así que gran parte de la subida está pagada.
 
 ## Riftbound: oferta y producto
-- Display de 24 sobres; PVP 127,99 €. Vault: PVP 34,99 $. Los mazos preconstruidos no se revalorizan.
+- Display de 24 sobres; PVP 127,99 €. Vault: PVP 34,99 $ (6 sobres); solo ha subido el de Unleashed (80 €, y sigue subiendo), mientras que Vendetta (32 €), Radiance (26 €) y Legacy en preventa (34 €) llevan cayendo desde el 31-oct (Cardmarket, 22-dic). Los mazos preconstruidos no se revalorizan.
 - Riot seguirá reimprimiendo Origins. No hay reimpresiones anunciadas de los demás sets (03-ago-2026).
 - Promete no reimprimir una Overnumbered con el mismo arte y marco; no aclara si las nuevas tiradas de Origins traen las mismas.
 - Overnumbered: ~1 cada 3 displays (Origins y Radiance), ~1 cada 2 en Vendetta (muestra pequeña). 1 de cada 10 es Signature. Ultimate: 1 de cada 4.000 sobres.
@@ -41,13 +42,14 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - **Sorteo y evento**: se desploman mientras se entregan (K/DA de 454 a 172 €; T1 Signature de 3.119 a 1.229 €). Worlds Bundle 2025: PVP 105 €, 425 € a los 13 meses, y bajando desde 581 €.
 
 ## Riftbound: calendario
-- **2027**: Mundial en Shanghái (22-23 ene, 3 mazos sin dominios repetidos, Legacy legal) · Legacy (29-ene, pensado para draft; 346 cartas con variantes) · Proving Grounds 2.ª ed. (19-feb) · The Reckoning (30-abr) · set 8 (3T) · set 9 (4T).
+- **2027**: Mundial en Shanghái (22-23 ene, 3 mazos sin dominios repetidos, Legacy legal) · Legacy (29-ene, previews diarias del 5 al 16-ene, pensado para draft; 346 cartas con variantes) · Proving Grounds 2.ª ed. (19-feb) · The Reckoning (30-abr) · set 8 (3T) · set 9 (4T).
 - **Bans**: desde 2027 solo se anuncian el viernes 2 semanas antes y 2 semanas después de cada Continental. Mirarlo antes de comprar una carta jugable.
 
 ## Cartas de Riftbound
 - Un ban parte el precio por la mitad (Riven). Ganar torneos no sube una Signature si el mercado teme el ban: Kennen ganó los dos Regionales de 2026 y bajó.
 - Única Ultimate con recorrido (Baron Nashor): sube hasta el mes 3-4 y después devuelve ~45 %.
 - Una diferencia grande con EE. UU. no es una ganga: en Kennen y Ahri #227 se cerró porque cayó EE. UU. Antes de usar ese precio, mirar su dirección en las últimas 2 semanas.
+- **Signature frente a Overnumbered** (tcgindex, USA, 22-dic-2026): en Radiance la Signature vale 5-8 veces la Overnumbered del mismo personaje (Evelynn 879 y 115 $; Mordekaiser 552 y 101 $). En Cardmarket comparten nombre: el escalón de precio ayuda a distinguirlas, pero hay que confirmar la variante en la oferta.
 - Las cartas que solo existen en foil traen el precio en los campos `-foil` (el script ya lo hace). Sus Δ cuentan desde el 29-nov.
 - **El trend no se mueve si no hay ventas**: entre el 15 y el 21-dic, 319 de 427 cartas de Riftbound no cambiaron. Comparar siempre con low, avg7 y avg30, y decir si el precio es viejo.
 - Origins: no está claro qué idProduct es Overnumbered y cuál Signature. No recomendar ninguna sin confirmar la variante.
@@ -55,6 +57,9 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 ## Gradeadas
 - PSA 10 de Riftbound: entre 1 y 2 veces el precio sin gradear; PSA 9, casi igual que sin gradear. Mejor PSA que CGC. Tasa de PSA 10 posiblemente muy alta (572 de 591 en una carta; dato suelto).
 - Gradear para revender no compensa: PSA Frankfurt cuesta unos 50 € por carta (hasta 900 € de valor), más envíos y el 13 % de eBay.
+
+## Cartas chase de Pokémon
+- **Precios en EUR a los 2-3 años, muy dispersos** (Cardmarket, 22-dic-2026, mezcla idiomas): Umbreon ex de Prismatic 2.194 € (media de 30 días 1.434 €), Mew ex de Paldean Fates 459 €, Charizard ex de 151 304 €, Sylveon ex de Prismatic 242 €. Que hoy sea la carta más buscada no garantiza que suba.
 
 ## Pokémon: calendario
 - Flowing Fists (EN): 06-feb-2027. MEGA x MEGA Parade (JP, high-class): 19-feb-2027. Pokémon Day Collection: 29-ene-2027.
