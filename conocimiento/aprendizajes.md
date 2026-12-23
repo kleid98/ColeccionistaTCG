@@ -34,12 +34,12 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - Promete no reimprimir una Overnumbered con el mismo arte y marco; no aclara si las nuevas tiradas de Origins traen las mismas.
 - Overnumbered: ~1 cada 3 displays (Origins y Radiance), ~1 cada 2 en Vendetta (muestra pequeña). 1 de cada 10 es Signature. Ultimate: 1 de cada 4.000 sobres.
 - EV de apertura de Radiance: 0,65-0,9 del precio de la display (muestra pequeña). No pone suelo.
-- **Riftbound en chino** (Cardmarket, 21-dic-2026): displays Slim a 38-55 € y Jumbo a 49-69 €, planas entre sets (Origins, con más de un año: 40 y 69 €). Lunar Revel Bundle, de sorteo y solo en chino: PVP 39,99 $, 126,47 € hoy en Cardmarket (llegó a verse a 142,58 €).
+- **Riftbound en chino** (Cardmarket, 21-dic-2026): ningún set se ha revalorizado. Slim: Origins 40 €, Spiritforged 38 €, Unleashed 41 €, Vendetta 45 €, Radiance 55 € (recién salido). Jumbo: 69, 49, 57, 69 y 95 €. Los nuevos salen caros y bajan hacia los antiguos (Vendetta Jumbo, -13 % en 30 días; 23-dic). Lunar Revel Bundle, de sorteo y solo en chino: PVP 39,99 $, 126,47 € hoy en Cardmarket (llegó a verse a 142,58 €).
 - **Riftbound no existe en español**: Riot no lo ha anunciado, y en agosto de 2026 dijo que pausaba los idiomas nuevos (collexstash.com, dic-2026; sin confirmar en Riot).
 - Desde Radiance salen también en francés: el precio de las cartas en Cardmarket mezcla idiomas.
 - En Cardmarket la case sale más barata por display que la display suelta (salvo Origins); en EE. UU. es al revés.
 - El precio del primer mes no anticipa el posterior: Unleashed subió un 37 % después y Vendetta bajó un 36 %.
-- **Sorteo y evento**: se desploman mientras se entregan (K/DA de 454 a 172 €; T1 Signature de 3.119 a 1.229 €). Worlds Bundle 2025: PVP 105 €, 425 € a los 13 meses, y bajando desde 581 €.
+- **Sorteo y evento**: se desploman mientras se entregan (K/DA de 454 a 172 €; T1 Signature de 3.119 a 1.229 €). Worlds Bundle 2025: PVP 105 €, 425 € a los 13 meses, y bajando desde 581 €. Arcane Box Set (EN, PVP 69,99 $, retirado): 344 € en Cardmarket; en EE. UU. pasó de 193 $ (junio) a 757 $ (julio) y 340-375 $ (dic). Secret Garden: Cardmarket mezcla inglés y chino en la misma ficha, no usar su trend (23-dic).
 
 ## Riftbound: calendario
 - **2027**: Mundial en Shanghái (22-23 ene, 3 mazos sin dominios repetidos, Legacy legal) · Legacy (29-ene, previews diarias del 5 al 16-ene, pensado para draft; 346 cartas con variantes) · Proving Grounds 2.ª ed. (19-feb) · The Reckoning (30-abr) · set 8 (3T) · set 9 (4T).
@@ -59,10 +59,10 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - Gradear para revender no compensa: PSA Frankfurt cuesta unos 50 € por carta (hasta 900 € de valor), más envíos y el 13 % de eBay.
 
 ## Cartas chase de Pokémon
-- **Precios en EUR a los 2-3 años, muy dispersos** (Cardmarket, 22-dic-2026, mezcla idiomas): Umbreon ex de Prismatic 2.194 € (media de 30 días 1.434 €), Mew ex de Paldean Fates 459 €, Charizard ex de 151 304 €, Sylveon ex de Prismatic 242 €. Que hoy sea la carta más buscada no garantiza que suba.
+- **Precios en EUR a los 2-3 años, muy dispersos** (Cardmarket, 22-dic-2026, mezcla idiomas): Umbreon ex de Prismatic 2.194 € (media de 30 días 1.434 €), Mew ex de Paldean Fates 459 €, Charizard ex de 151 304 €, Sylveon ex de Prismatic 242 €, Pikachu ex de Surging Sparks 214 € (23-dic). Que hoy sea la carta más buscada no garantiza que suba.
 
 ## Pokémon: calendario
-- Flowing Fists (EN): 06-feb-2027. MEGA x MEGA Parade (JP, high-class): 19-feb-2027. Pokémon Day Collection: 29-ene-2027.
+- Flowing Fists (EN): 06-feb-2027. MEGA x MEGA Parade (JP, high-class): 19-feb-2027. Pokémon Day Collection: 29-ene-2027. Stacking Tins de Mega Evolution (3 sobres, sets sin anunciar): 06-mar-2027.
 - 30th Celebration JP: dos reimpresiones, con envíos en enero y abril de 2027. No entra antes de mayo.
 - Inferno X JP: reimpresión enviada en diciembre de 2026. En Japón el sobre sube de 200 a 230 yenes en mayo de 2027.
 

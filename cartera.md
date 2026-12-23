@@ -1,4 +1,4 @@
-# Cartera de Ale (2026-12-22)
+# Cartera de Ale (2026-12-23)
 
 _La genera `scripts/cardmarket.py` a partir de `datos/cartera.json`. Para añadir una compra o una venta, basta con decírselo a Claude._
 
