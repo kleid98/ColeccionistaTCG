@@ -22,15 +22,17 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 | Riftbound | Vendetta (5 m) / Radiance (2 m) | 113 / 95 € | 0,88 / 0,74 |
 
 - **Los precios de EE. UU. inflan los escenarios**: Lorcana sets 2-6 están a 0,8-1,2× el PVP en EE. UU. y a ≈0,6× en Cardmarket. Vendemos en Europa: los escenarios van con precios en EUR.
-- El éxito de One Piece vino de la escasez de cajas inglesas en 2023. Riot imprime en abundancia y reimprime Origins: no subir el escenario muy bueno sin datos de tirada corta.
+- El éxito de One Piece vino de la escasez de cajas inglesas en 2023. Riot imprime en abundancia y ha reimpreso Origins varias veces: no subir el escenario muy bueno sin datos de tirada corta.
 - **Pokémon en español**: parece valer menos que en inglés (una display de Surging Sparks, 219 $ frente a 254 $ del mismo vendedor de eBay; un solo dato, 21-dic-2026). Falta un precedente de reventa en EUR.
 - **Pokémon japonés**: los sets normales se estancan en 43-83 € tras el primer año porque TPC Japón reimprime. Los especiales suben más, despacio (Terastal Festival 87 €, Shiny Treasure 91 €, VSTAR Universe 140 €).
 - **Pokémon (Cardmarket, mezcla idiomas occidentales)**: displays con 2-4 años a 196-293 € (mediana ≈235); ETB normales a 74-210 € (mediana ≈100); bundles de 2-2,5 años a 49-61 €. Ojo: son precios tras un periodo muy alcista.
 - **Bundles de sets especiales** (Cardmarket, 22-dic-2026): 151 a 130 € y Paldean Fates a 127 € (~3 años), Prismatic Evolutions a 78 € (2 años), Black Bolt y White Flare a 65-70 € (1,5 años). El de 30th Celebration ya cotiza a 61 € (PVP 26,94 $), así que gran parte de la subida está pagada.
 
+- **Bundles normales de 1 año** (Cardmarket, 24-dic-2026): Mega Evolution 48 € (15 meses) y Phantasmal Flames 57 € (13 meses), casi planos desde octubre. Ya valen lo que los de 2-2,5 años: la subida llega en el primer año y luego se frena.
+
 ## Riftbound: oferta y producto
 - Display de 24 sobres; PVP 127,99 €. Vault: PVP 34,99 $ (6 sobres); solo ha subido el de Unleashed (80 €, y sigue subiendo), mientras que Vendetta (32 €), Radiance (26 €) y Legacy en preventa (34 €) llevan cayendo desde el 31-oct (Cardmarket, 22-dic). Los mazos preconstruidos no se revalorizan.
-- Riot seguirá reimprimiendo Origins. No hay reimpresiones anunciadas de los demás sets (03-ago-2026).
+- **Origins**: Riot no tiene más reimpresiones previstas por ahora, salvo que el precio vuelva a quedar fuera del alcance de los jugadores (Chengran Chai, productor ejecutivo, entrevista en YouTube del 16-dic-2026, vía riftbound.zone; sin confirmar por escrito). Quita oferta, pero también pone techo al precio. Los demás sets, sin reimpresiones anunciadas (03-ago-2026).
 - Promete no reimprimir una Overnumbered con el mismo arte y marco; no aclara si las nuevas tiradas de Origins traen las mismas.
 - Overnumbered: ~1 cada 3 displays (Origins y Radiance), ~1 cada 2 en Vendetta (muestra pequeña). 1 de cada 10 es Signature. Ultimate: 1 de cada 4.000 sobres.
 - EV de apertura de Radiance: 0,65-0,9 del precio de la display (muestra pequeña). No pone suelo.
@@ -47,7 +49,7 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 
 ## Cartas de Riftbound
 - Un ban parte el precio por la mitad (Riven). Ganar torneos no sube una Signature si el mercado teme el ban: Kennen ganó los dos Regionales de 2026 y bajó.
-- Única Ultimate con recorrido (Baron Nashor): sube hasta el mes 3-4 y después devuelve ~45 %.
+- Única Ultimate con recorrido (Baron Nashor): sube hasta el mes 3-4 y después devuelve ~45 %. En Cardmarket, el trend estuvo parado 25 días en 1.321 € y saltó de golpe a 986 € (24-dic), hacia el low (745 €): con un trend parado, el low avisa antes.
 - Una diferencia grande con EE. UU. no es una ganga: en Kennen y Ahri #227 se cerró porque cayó EE. UU. Antes de usar ese precio, mirar su dirección en las últimas 2 semanas.
 - **Signature frente a Overnumbered** (tcgindex, USA, 22-dic-2026): en Radiance la Signature vale 5-8 veces la Overnumbered del mismo personaje (Evelynn 879 y 115 $; Mordekaiser 552 y 101 $). En Cardmarket comparten nombre: el escalón de precio ayuda a distinguirlas, pero hay que confirmar la variante en la oferta.
 - Las cartas que solo existen en foil traen el precio en los campos `-foil` (el script ya lo hace). Sus Δ cuentan desde el 29-nov.
