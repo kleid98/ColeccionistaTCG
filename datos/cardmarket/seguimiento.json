@@ -27,6 +27,15 @@
       [0.2, 90, "Entre los de 2-2,5 años (49-61 €) y los de 3,5 años (100-142 €)"],
       [0.45, 53, "Bundles con 2-2,5 años hoy: Surging Sparks 49 €, Temporal Forces 53 €, Stellar Crown 61 €"],
       [0.35, 27, "Vuelve al PVP; Paradox Rift sigue a 36 € tras 3 años"]]},
+    "pkm_etb_pc": {
+      "confianza": "media-baja", "envio": 5,
+      "esc": [
+        [0.15, 260, "Surging Sparks Pokémon Center: 260 € a los 2 años (los sets especiales, 437-492 €, no se cuentan)"],
+        [0.45, 190, "Mediana de las 6 ETB Pokémon Center de sets corrientes con 2-3 años hoy en Cardmarket (150-260 €: Temporal Forces, Twilight Masquerade, Shrouded Fable, Stellar Crown, Surging Sparks)"],
+        [0.25, 110, "Se estanca cerca de su precio de hoy: Perfect Order sigue a 120 € a los 9 meses"],
+        [0.15, 60, "Vuelve al PVP (59,99 $ / 56,99 £): tirada mayor, reposiciones o enfriamiento (supuesto, sin precedente medido)"]
+      ]
+    },
     "jp_display": {"confianza": "media-baja", "envio": 4, "esc": [
       [0.2, 82, "Ruler of the Black Flame 83 €, Raging Surf 80 € (3 años)"],
       [0.45, 60, "Mediana de los sets japoneses normales con 2-4 años (43-83 €)"],
@@ -45,7 +54,7 @@
     {"juego": "pokemon", "idProduct": 877295, "nombre": "Chaos Rising Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 885545, "nombre": "Pitch Black Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 895561, "nombre": "30th Celebration Booster Bundle", "idioma": "EN", "tipo": "sellado", "nota": "Oleada de productos de Navidad", "envio": 3, "confianza": "baja", "esc": [[0.2, 130, "Bundles de sets especiales con 3 años: 151 a 130 €, Paldean Fates a 127 €"], [0.45, 78, "Prismatic Evolutions: 78 € a los 2 años"], [0.35, 38, "Reimpresión amplia; Paradox Rift sigue a 36 € a los 3 años"]], "revisado": "2026-12-22"},
-    {"juego": "pokemon", "idProduct": 895551, "nombre": "30th Celebration Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "nota": "Oleada de productos de Navidad", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 895551, "nombre": "30th Celebration Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "envio": 5, "confianza": "baja", "esc": [[0.2, 185, "Paldean Fates: 185 € a los 3 años"], [0.45, 130, "Entre Black Bolt / White Flare (111-116 €, 1,5 años) y Prismatic Evolutions (141 €, 2 años)"], [0.35, 60, "Sigue la oferta; Shrouded Fable está a 71 € a los 2,5 años"]], "nota": "Oleada de productos de Navidad", "revisado": "2026-12-25"},
     {"juego": "pokemon", "idProduct": 750403, "nombre": "Temporal Forces Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display_madura", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 805579, "nombre": "Journey Together Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display_madura", "nota": "El set maduro más barato; los precedentes son sets más fuertes", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 818574, "nombre": "Destined Rivals Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display_madura", "revisado": "2026-12-21"},
@@ -53,7 +62,7 @@
     {"juego": "pokemon", "idProduct": 865406, "nombre": "Perfect Order Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 885542, "nombre": "Pitch Black Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 860574, "nombre": "Ascended Heroes Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "envio": 5, "confianza": "baja", "esc": [[0.2, 260, "Crown Zenith 261 €; 151 388 €"], [0.4, 160, "Entre Prismatic Evolutions (142 €, 2 años) y Paldean Fates (180 €, 3 años)"], [0.4, 70, "Reimpresión; Shrouded Fable sigue a 73 € tras 2,5 años"]], "revisado": "2026-12-21"},
-    {"juego": "pokemon", "idProduct": 798930, "nombre": "Prismatic Evolutions Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "revisado": "2026-12-21"},
+    {"juego": "pokemon", "idProduct": 798930, "nombre": "Prismatic Evolutions Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "envio": 5, "confianza": "baja", "esc": [[0.15, 390, "151 (394 €, 3 años) y Hidden Fates (397 €)"], [0.45, 200, "Entre Paldean Fates (185 €, 3 años) y Crown Zenith (261 €, 4 años), más cerca del primero por su gran tirada"], [0.25, 118, "Shining Fates 115 € (6 años) y Pokémon GO 120 € (4 años)"], [0.15, 71, "Shrouded Fable: 71 € a los 2,5 años"]], "revisado": "2026-12-25"},
     {"juego": "pokemon", "idProduct": 903956, "nombre": "Delta Reign Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_display", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 903955, "nombre": "Delta Reign Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb", "revisado": "2026-12-21"},
     {"juego": "pokemon", "idProduct": 903945, "nombre": "Delta Reign Booster Bundle", "idioma": "EN", "tipo": "sellado", "clase": "pkm_bundle", "revisado": "2026-12-21"},
@@ -100,6 +109,12 @@
     {"juego": "pokemon", "idProduct": 857700, "nombre": "Mega Charizard X ex (#125, Phantasmal Flames)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 750, "≈ su precio en EE. UU. en 2026 (750-879 $)"], [0.45, 430, "Conserva más o menos su precio actual"], [0.35, 230, "Charizard ex de Obsidian Flames: 242 € a los 3 años"]], "nota": "Variante deducida por precio: confirmar #125 e inglés", "revisado": "2026-12-24"},
     {"juego": "riftbound", "idProduct": 927148, "nombre": "The Reckoning Booster Box", "idioma": "EN", "tipo": "sellado", "clase": "rb_display", "nota": "Preventa: sale el 30-abr-2027", "revisado": "2026-12-24"},
     {"juego": "pokemon", "idProduct": 834826, "nombre": "Mega Evolution Booster Bundle", "idioma": "EN", "tipo": "sellado", "clase": "pkm_bundle", "revisado": "2026-12-24"},
-    {"juego": "pokemon", "idProduct": 860578, "nombre": "Ascended Heroes Booster Bundle", "idioma": "EN", "tipo": "sellado", "envio": 3, "confianza": "baja", "esc": [[0.2, 130, "Bundles de sets especiales con 3 años: 151 a 129 €, Paldean Fates a 128 €"], [0.45, 78, "Prismatic Evolutions: 79 € a los 2 años"], [0.35, 40, "Reimpresión amplia; Shrouded Fable sigue a 44 € a los 2,5 años"]], "revisado": "2026-12-24"}
+    {"juego": "pokemon", "idProduct": 860578, "nombre": "Ascended Heroes Booster Bundle", "idioma": "EN", "tipo": "sellado", "envio": 3, "confianza": "baja", "esc": [[0.2, 130, "Bundles de sets especiales con 3 años: 151 a 129 €, Paldean Fates a 128 €"], [0.45, 78, "Prismatic Evolutions: 79 € a los 2 años"], [0.35, 40, "Reimpresión amplia; Shrouded Fable sigue a 44 € a los 2,5 años"]], "revisado": "2026-12-24"},
+    {"juego": "pokemon", "idProduct": 885543, "nombre": "Pitch Black Pokémon Center Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb_pc", "nota": "Solo la versión Pokémon Center (11 sobres y promo con el sello Pokémon Center), en inglés y precintada", "revisado": "2026-12-25"},
+    {"juego": "pokemon", "idProduct": 877293, "nombre": "Chaos Rising Pokémon Center Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb_pc", "nota": "Solo la versión Pokémon Center (11 sobres y promo con el sello Pokémon Center), en inglés y precintada", "revisado": "2026-12-25"},
+    {"juego": "pokemon", "idProduct": 865405, "nombre": "Perfect Order Pokémon Center Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "clase": "pkm_etb_pc", "nota": "Solo la versión Pokémon Center (11 sobres y promo con el sello Pokémon Center), en inglés y precintada", "revisado": "2026-12-25"},
+    {"juego": "pokemon", "idProduct": 895552, "nombre": "30th Celebration Pokémon Center Elite Trainer Box", "idioma": "EN", "tipo": "sellado", "nota": "Sin EV: precio no fiable. En Cardmarket cuesta como la ETB normal (≈110 €) y en EE. UU. 297 $: puede haber cajas normales mal anunciadas", "revisado": "2026-12-25"},
+    {"juego": "riftbound", "idProduct": 866972, "nombre": "Irelia, Fervent (Overnumbered #225, Spiritforged)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.15, 420, "El juego crece y recupera la caída reciente (supuesto)"], [0.4, 230, "≈ su precio en EE. UU. (264 $), que cae un 22 % en 30 días"], [0.3, 125, "El trend lleva parado desde el 09-dic; el low (125 €) avisa antes, como en Baron Nashor"], [0.15, 80, "El juego pierde fuerza (≈-68 %, supuesto)"]], "nota": "Variante deducida por precio: confirmar #225 e inglés", "revisado": "2026-12-25"},
+    {"juego": "pokemon", "idProduct": 869901, "nombre": "Mega Dragonite ex (#290, Ascended Heroes)", "idioma": "EN", "tipo": "carta", "envio": 5, "confianza": "baja", "esc": [[0.2, 460, "Mew ex de Paldean Fates: 461 € a los 3 años"], [0.45, 260, "Sylveon ex de Prismatic (261 €) y Charizard ex de 151 (304 €)"], [0.35, 150, "Corrige a la mitad; Greninja ex de Twilight Masquerade está a 185 €"]], "nota": "Variante deducida por orden de ficha y precio: confirmar #290 e inglés", "revisado": "2026-12-25"}
   ]
 }

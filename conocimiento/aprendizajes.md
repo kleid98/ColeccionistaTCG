@@ -30,6 +30,10 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 
 - **Bundles normales de 1 año** (Cardmarket, 24-dic-2026): Mega Evolution 48 € (15 meses) y Phantasmal Flames 57 € (13 meses), casi planos desde octubre. Ya valen lo que los de 2-2,5 años: la subida llega en el primer año y luego se frena.
 
+- **ETB de Pokémon Center** (EN, 11 sobres; Cardmarket, 25-dic-2026): los 6 productos de sets corrientes con 2-3 años están a 150-260 € (mediana 192 €) y los especiales a 437-492 €. Todas las de más de 15 meses valen ≥150 €; las de 5-9 meses, 94-120 €. En EE. UU. las mismas 6 están algo por debajo (142-235 $). Son precios tras un mercado muy alcista.
+- **Fichas contaminadas**: si la ETB de Pokémon Center cuesta en Cardmarket casi lo mismo que la normal y en EE. UU. mucho más, el precio no es fiable (Phantasmal Flames 95 y 92 €, frente a 221 y 161 $; 30th Celebration 111 y 105 €, frente a 297 y 121 $). Posible causa: cajas normales mal anunciadas (sin confirmar).
+- **ETB normales de sets especiales** (Cardmarket, 25-dic-2026): Black Bolt / White Flare 111-116 € (1,5 años), Prismatic 141 € (2), Paldean Fates 185 € (3), 151 394 € (3), Crown Zenith 261 € (4), Shining Fates 115 € (6), Shrouded Fable 71 € (2,5).
+
 ## Riftbound: oferta y producto
 - Display de 24 sobres; PVP 127,99 €. Vault: PVP 34,99 $ (6 sobres); solo ha subido el de Unleashed (80 €, y sigue subiendo), mientras que Vendetta (32 €), Radiance (26 €) y Legacy en preventa (34 €) llevan cayendo desde el 31-oct (Cardmarket, 22-dic). Los mazos preconstruidos no se revalorizan.
 - **Origins**: Riot no tiene más reimpresiones previstas por ahora, salvo que el precio vuelva a quedar fuera del alcance de los jugadores (Chengran Chai, productor ejecutivo, entrevista en YouTube del 16-dic-2026, vía riftbound.zone; sin confirmar por escrito). Quita oferta, pero también pone techo al precio. Los demás sets, sin reimpresiones anunciadas (03-ago-2026).
@@ -44,7 +48,7 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 - **Sorteo y evento**: se desploman mientras se entregan (K/DA de 454 a 172 €; T1 Signature de 3.119 a 1.229 €). Worlds Bundle 2025: PVP 105 €, 425 € a los 13 meses, y bajando desde 581 €. Arcane Box Set (EN, PVP 69,99 $, retirado): 344 € en Cardmarket; en EE. UU. pasó de 193 $ (junio) a 757 $ (julio) y 340-375 $ (dic). Secret Garden: Cardmarket mezcla inglés y chino en la misma ficha, no usar su trend (23-dic).
 
 ## Riftbound: calendario
-- **2027**: Mundial en Shanghái (22-23 ene, 3 mazos sin dominios repetidos, Legacy legal) · Legacy (29-ene, previews diarias del 5 al 16-ene, pensado para draft; 346 cartas con variantes) · Proving Grounds 2.ª ed. (19-feb) · The Reckoning (30-abr) · set 8 (3T) · set 9 (4T).
+- **2027**: Mundial en Shanghái (22-23 ene, 3 mazos sin dominios repetidos, Legacy legal) · Legacy (29-ene, previews a pleno ritmo desde el 4-ene, pensado para draft; 346 cartas con variantes) · Proving Grounds 2.ª ed. (19-feb) · The Reckoning (30-abr) · set 8 (3T) · set 9 (4T).
 - **Bans**: desde 2027 solo se anuncian el viernes 2 semanas antes y 2 semanas después de cada Continental. Mirarlo antes de comprar una carta jugable.
 
 ## Cartas de Riftbound

@@ -9,6 +9,7 @@ Precios en EUR (Cardmarket `trend`, salvo que se indique otra cosa). Horizonte: 
 | 2026-12-14 | Riftbound | Radiance Case EN (897516) | 566 € (trend 551,04 + 15) | 20 % → 1.260 · 45 % → 870 · 35 % → 540 | +16,3 % | -12,2 % | Media-baja | 2026-12-21: 520,68 €, -5,5 %. Escenarios corregidos ese día (ver abajo) |
 | 2026-12-14 | Pokémon | Delta Reign Booster Bundle EN (903945) | 35,5 € (trend 32,48 + 3) | 25 % → 70 · 45 % → 55 · 30 % → 33 | +16,3 % | -14,5 % | Baja | 2026-12-21: 34,80 €, +7,1 %. Escenarios corregidos ese día (ver abajo) |
 | 2026-12-14 | Riftbound | Radiance Booster Display EN (897515) | 95,6 € (trend 91,58 + 4) | 20 % → 210 · 45 % → 145 · 35 % → 90 | +15,6 % | -13,4 % | Media-baja | 2026-12-21: 94,74 €, +3,5 %. Escenarios corregidos ese día (ver abajo) |
+| 2026-12-25 | Pokémon | Pitch Black Pokémon Center Elite Trainer Box EN (885543) | 98,59 € (trend 93,59 + 5) | 15 % → 260 · 45 % → 190 · 25 % → 110 · 15 % → 60 | +22,6 % | -44,0 % | Media-baja | Pendiente (primera revisión: 2026-12-27) |
 
 **Cómo se usa**: se añade una fila solo cuando un producto pasa a 🟢 comprar. La revisión se hace los domingos y se sustituye la anterior,
 no se acumulan. El EV de cada día queda en `datos/ev_historico.csv`, así que no hace falta repetirlo aquí.
