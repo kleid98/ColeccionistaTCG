@@ -32,6 +32,9 @@ Archivos oficiales de precios de otros juegos: 18 = One Piece, 19 = Lorcana, 21 
 
 - **ETB de Pokémon Center** (EN, 11 sobres; Cardmarket, 25-dic-2026): los 6 productos de sets corrientes con 2-3 años están a 150-260 € (mediana 192 €) y los especiales a 437-492 €. Todas las de más de 15 meses valen ≥150 €; las de 5-9 meses, 94-120 €. En EE. UU. las mismas 6 están algo por debajo (142-235 $). Son precios tras un mercado muy alcista.
 - **Fichas contaminadas**: si la ETB de Pokémon Center cuesta en Cardmarket casi lo mismo que la normal y en EE. UU. mucho más, el precio no es fiable (Phantasmal Flames 95 y 92 €, frente a 221 y 161 $; 30th Celebration 111 y 105 €, frente a 297 y 121 $). Posible causa: cajas normales mal anunciadas (sin confirmar).
+- **ETB de Pokémon Center: Cardmarket frente a EE. UU.** (26-dic-2026, a ≈0,855 €/$): las nuevas cuestan lo mismo (Pitch Black 94 € y 109 $; Delta Reign 119 € y 148 $), pero las de más de un año están más caras en Cardmarket (Mega Evolution 208 € y 192 $; Journey Together 237 € y 173 $; Prismatic 440 € y 385 $). Esos precedentes en EUR pueden ser optimistas.
+- **La ficha de Cardmarket de estas ETB junta idiomas**: en la de Ascended Heroes (copia de la página en el buscador, de hace unos 300 días) predominaban copias en alemán, francés e italiano. Cuesta 151 € y en EE. UU. ≈300 $: ese precio no vale para el inglés.
+- **Ultra-Premium Collections** (Cardmarket, 26-dic-2026): Moltres 272 € (~1 año), Greninja 240 € y Terapagos 181 € (2 años), Charizard de Sword & Shield 465 € (4), 151 676 € (3). Mega Charizard X, 179 € y bajando (-17 % en 30 días).
 - **ETB normales de sets especiales** (Cardmarket, 25-dic-2026): Black Bolt / White Flare 111-116 € (1,5 años), Prismatic 141 € (2), Paldean Fates 185 € (3), 151 394 € (3), Crown Zenith 261 € (4), Shining Fates 115 € (6), Shrouded Fable 71 € (2,5).
 
 ## Riftbound: oferta y producto
